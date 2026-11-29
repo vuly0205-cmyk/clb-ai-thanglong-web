@@ -407,5 +407,29 @@ window.CLB_ARTICLES=[
     "url": "https://tuoitre.vn/tphcm-lan-dau-co-quy-dinh-dung-ai-trong-cuoc-thi-khoa-hoc-ky-thuat-hoc-sinh-100260714104915351.htm"
    }
   ]
+ },
+ {
+  "title": "5.400 sinh viên dân tộc thiểu số cùng học AI: cơ hội cho mọi vùng miền 🌏",
+  "summary": "Bộ GD&ĐT và RMIT mở lớp AI miễn phí cho hơn 5.400 người học dân tộc thiểu số, khai giảng tại ĐH Đà Lạt. Họ học gì và chúng mình học được gì?",
+  "body": "Hơn 5.400 sinh viên người dân tộc thiểu số cùng “lên lớp” học AI – và lễ khai giảng diễn ra ngay tại Trường Đại học Đà Lạt, gần nhà chúng mình! Chuyện gì đang diễn ra vậy?\n\n**📌 Một lớp học AI “phủ sóng” khắp cả nước**\nBộ GD&ĐT phối hợp với Trường Đại học RMIT Việt Nam mở Chương trình nâng cao năng lực ứng dụng AI cho người học dân tộc thiểu số. Chỉ khoảng một tuần sau khi phát động, đã có hơn 5.400 người đăng ký, thuộc trên 35 dân tộc như Tày, Thái, Mông, Khmer, Ê Đê, Gia Rai… Buổi học đầu tiên ngày 17/10 được kết nối trực tuyến tới 8 trường đại học, từ Tây Bắc, Tây Nguyên đến đồng bằng sông Cửu Long.\n\n**📌 Học gì trong 6 buổi?**\n• Hiểu AI tạo sinh là gì, cách viết câu lệnh hiệu quả.\n• Dùng AI để tìm kiếm và kiểm chứng thông tin, nhận diện tin giả, deepfake.\n• Làm bài trình bày, luyện nói tiếng Anh, phân tích dữ liệu, tạo ứng dụng đơn giản.\n• Dùng AI trung thực, có trách nhiệm và bảo vệ dữ liệu cá nhân.\nĐiều đặc biệt: không cần biết lập trình, ưu tiên công cụ AI miễn phí.\n\n**📌 Không phải “biết nhiều app” mới giỏi**\nĐại diện RMIT nhấn mạnh: quan trọng không phải dùng được bao nhiêu nền tảng AI, mà là biết giao đúng việc cho AI, tự đánh giá kết quả và chịu trách nhiệm với quyết định cuối cùng. Một bạn sinh viên Trường ĐH Đà Lạt chia sẻ rằng AI có thể giúp thu hẹp khoảng cách kỹ thuật số giữa các vùng miền.\n\n**✅ Bạn có thể làm gì?**\n1. Tự nghĩ trước – Hỏi AI sau: viết ra dàn ý hay cách giải của mình, rồi mới nhờ AI góp ý.\n2. Với mỗi thông tin AI đưa ra, tìm thêm ít nhất 1 nguồn chính thống để đối chiếu.\n3. Dùng AI thì khai báo: ghi rõ phần nào AI hỗ trợ khi nộp bài.\n4. Không cần máy xịn hay app trả phí – một chiếc điện thoại và công cụ miễn phí là đủ để bắt đầu.\n\n🌱 Thử ngay: nhờ AI đóng vai bạn nói chuyện bằng tiếng Anh 5 phút về quê hương Lâm Hà, rồi tự ghi lại 3 lỗi mình hay mắc!",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-11-29",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Giáo dục Việt Nam",
+    "url": "https://giaoduc.net.vn/hon-5400-sinh-vien-dtts-duoc-trang-bi-ky-nang-ung-dung-ai-co-hoi-binh-dang-khi-tiep-can-cong-nghe-post263443.gd"
+   },
+   {
+    "name": "Báo Giáo dục Việt Nam",
+    "url": "https://giaoduc.net.vn/hon-5400-sinh-vien-dan-toc-thieu-so-tham-gia-lop-hoc-tri-tue-nhan-tao-post263409.gd"
+   }
+  ]
  }
 ];
