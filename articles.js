@@ -383,5 +383,29 @@ window.CLB_ARTICLES=[
     "url": "https://baovanhoa.vn/bao-ve-tre-em-truoc-nhung-cai-bay-tren-moi-truong-mang.html"
    }
   ]
+ },
+ {
+  "title": "Thi KHKT được dùng AI không? Được – nhưng phải khai báo! 🔬",
+  "summary": "Lần đầu một cuộc thi KHKT có hướng dẫn riêng về AI: việc gì được nhờ AI, việc gì bị cấm và vì sao sổ nhật ký nghiên cứu lại quan trọng.",
+  "body": "Bạn đang ấp ủ một dự án khoa học kỹ thuật và định nhờ AI “phụ một tay”? Năm học 2026-2027, lần đầu tiên một cuộc thi KHKT cấp thành phố có hẳn bản hướng dẫn riêng về AI tạo sinh – rất đáng để chúng mình tham khảo.\n\n**📌 Chuyện gì mới?**\nSở GD&ĐT TP.HCM ban hành Kế hoạch số 6756/KH-SGDĐT tổ chức cuộc thi KHKT cho học sinh lớp 8 đến lớp 12, kèm phụ lục hướng dẫn dùng AI. Tinh thần chung: ý tưởng cốt lõi, quá trình nghiên cứu, cách giải thích dữ liệu và kết luận phải do chính học sinh thực hiện.\n\n**📌 AI được giúp những gì?**\n• Gợi ý ý tưởng, sửa ngữ pháp, gợi ý công cụ thống kê phù hợp.\n• Tóm tắt ý chính một bài báo trước khi bạn tự đọc kĩ tài liệu đó.\n• Tạo mã nguồn ban đầu, sơ đồ, hình ảnh – nhưng phải ghi rõ phần nào do AI tạo ra và tạo bằng cách nào.\n\n**📌 Những việc “cấm cửa”**\n• Để AI viết bản thảo kế hoạch nghiên cứu, phần tóm tắt, poster… rồi nộp dưới tên mình.\n• Nhờ AI đưa ra kết luận, thu thập dữ liệu, tìm trích dẫn hay lập danh mục tài liệu tham khảo.\n• Chép bản tóm tắt của AI vào phần tổng quan khi chưa tự đọc nguồn gốc.\n\n**📌 Sổ nhật ký nghiên cứu – “bằng chứng” của bạn**\nMỗi dự án phải có sổ ghi lại toàn bộ quá trình theo đúng thứ tự thời gian, giữ nguyên cả số liệu thô, lỗi sai và những lần thử thất bại. Nếu dùng AI viết code, bạn phải đính kèm nhật ký câu lệnh (prompt); hình ảnh do AI tạo phải được đánh dấu rõ ràng.\n\n**✅ Bạn có thể làm gì?**\n1. **Tự nghĩ trước – Hỏi AI sau:** viết ý tưởng của mình ra giấy rồi mới nhờ AI góp ý, phản biện.\n2. **Dùng AI thì khai báo:** lưu lại mọi câu lệnh đã dùng và ghi chú “phần này có AI hỗ trợ”.\n3. Luôn tự đọc tài liệu gốc, đừng tin bản tóm tắt của AI 100%.\n\n🌱 Thử ngay: mở một trang sổ, viết ý tưởng dự án của bạn, rồi hỏi AI “Ý tưởng này còn thiếu sót gì?” – và nhớ chép câu lệnh đó vào sổ nhé!",
+  "category": "Góc kỹ năng",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-11-29",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Giáo dục Việt Nam",
+    "url": "https://giaoduc.net.vn/so-gddt-tphcm-huong-dan-su-dung-ai-trong-cuoc-thi-khoa-hoc-ky-thuat-nam-hoc-2026-2027-post261367.gd"
+   },
+   {
+    "name": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/tphcm-lan-dau-co-quy-dinh-dung-ai-trong-cuoc-thi-khoa-hoc-ky-thuat-hoc-sinh-100260714104915351.htm"
+   }
+  ]
  }
 ];
