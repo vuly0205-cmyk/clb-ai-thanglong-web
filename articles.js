@@ -461,5 +461,35 @@ window.CLB_ARTICLES=[
    "ans": 2,
    "explain": "AI hay chiều lòng người dùng, nên yêu cầu AI chỉ ra điểm yếu giúp bạn nhận được phản biện thay vì lời khen."
   }
+ },
+ {
+  "title": "Tin nhắn “cô chủ nhiệm” đòi chuyển tiền gấp? Gọi lại kiểm tra ngay! 📵",
+  "summary": "Kẻ gian giả danh giáo viên, nhà trường để đòi tiền hay xin mã OTP. Nhận diện 3 dấu hiệu và cách kiểm tra qua kênh chính thức.",
+  "body": "Một tin nhắn từ “cô chủ nhiệm” báo đóng tiền gấp trong hôm nay, kèm mã QR và logo trường y như thật. Khoan đã, liệu đó có đúng là cô không?\n\n**📌 Kẻ gian “đóng vai” thầy cô như thế nào?**\nTheo cảnh báo của Công an TP Quảng Ninh (tháng 9/2026), đối tượng thu thập thông tin học sinh, phụ huynh từ mạng xã hội hoặc nhóm lớp. Sau đó chúng dùng tên, ảnh giáo viên, logo trường để lập tài khoản và nhóm chat giả, tự xưng là giáo viên chủ nhiệm, kế toán hay cán bộ văn phòng.\n\n**📌 Những “lý do” nghe rất hợp lý**\nChúng gửi thông báo về học phí, sách vở, bảo hiểm, đồng phục, hoạt động ngoại khóa… rồi yêu cầu chuyển tiền vào tài khoản cá nhân, quét mã QR, hoặc xin số căn cước, mã OTP, mật khẩu. Chiêu quen thuộc là tạo cảm giác gấp gáp: “quá hạn sẽ không được đăng ký”.\n\n**📌 Ba dấu hiệu cần dừng lại ngay**\n• Tài khoản nhận tiền là tên một cá nhân lạ, không phải của trường.\n• Bị hối thúc, không cho thời gian hỏi lại.\n• Bị xin OTP, mật khẩu hoặc ảnh giấy tờ tùy thân.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: thấy tin lạ, tự đặt câu hỏi “Ai gửi? Vì sao gấp thế?” trước khi làm gì.\n• Gọi trực tiếp cho thầy cô hoặc văn phòng trường qua số đã biết từ trước, không dùng số hay link trong tin nhắn lạ.\n• Không gửi OTP, mật khẩu cho bất kỳ ai, kể cả người xưng là thầy cô.\n• Hạn chế đăng công khai họ tên đầy đủ, lớp, lịch học, số điện thoại lên mạng.\n• Nếu nghi ngờ: ngừng trò chuyện, chụp lại tin nhắn, số tài khoản, link rồi báo ngay cho bố mẹ và thầy cô.\n• Có nhờ AI phân tích một tin nhắn đáng ngờ thì cứ khai báo khi kể lại với lớp – và nhớ AI chỉ gợi ý, người xác minh cuối cùng là thầy cô thật.\n\n🌱 Thử ngay: Lưu sẵn số điện thoại của giáo viên chủ nhiệm và văn phòng trường vào danh bạ, đặt tên rõ ràng để luôn có “kênh chính thức” mà kiểm tra.",
+  "category": "An toàn mạng",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-11-30",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Luật sư Việt Nam (theo Công an TP Quảng Ninh)",
+    "url": "https://lsvn.vn/canh-bao-thu-doan-gia-danh-nha-truong-giao-vien-lua-dao-dau-nam-hoc-moi-a178868.html"
+   }
+  ],
+  "quiz": {
+   "q": "Nhận tin nhắn “giáo viên” yêu cầu chuyển tiền gấp, bạn nên làm gì trước tiên?",
+   "options": [
+    "Chuyển ngay cho kịp hạn để khỏi bị trừ tên",
+    "Gọi lại cho thầy cô qua số điện thoại đã biết từ trước",
+    "Gửi mã OTP để “cô” kiểm tra giúp tài khoản"
+   ],
+   "ans": 1,
+   "explain": "Kiểm tra qua kênh chính thức có sẵn giúp phát hiện tài khoản giả trước khi mất tiền hay lộ thông tin."
+  }
  }
 ];
