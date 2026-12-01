@@ -521,5 +521,35 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "Nghiên cứu được dẫn cho thấy AI làm bài tập hiệu quả hơn nhưng kết quả thi thật giảm tới 24%."
   }
+ },
+ {
+  "title": "Đừng “tâm sự” mọi thứ với chatbot: giữ kín thông tin của bạn 🔐",
+  "summary": "Gõ ảnh, ngày sinh, số điện thoại vào chatbot có thể khiến bạn lộ thông tin. Cùng CLB điểm những thứ tuyệt đối không nên chia sẻ với AI.",
+  "body": "Bạn có từng dán cả ảnh, ngày sinh, số điện thoại vào chatbot chỉ để… nhờ AI “xem bói” cho vui? Có những cái “cho vui” ấy lại để lộ thông tin quý nhất của chính bạn đấy!\n\n**📌 Chuyện thật: hỏi AI cho tiện, ai ngờ “hại mình”**\nBáo Thanh Niên kể chuyện một bạn nhân viên văn phòng trẻ ở TP.HCM đã nhập dữ liệu của khách hàng vào ChatGPT để làm việc cho nhanh, rồi bị công ty kỷ luật. Một bạn sinh viên khác từng gửi ảnh, ngày sinh và số điện thoại cho chatbot để đoán vận mệnh – sau này bạn ấy đã bỏ thói quen đó.\n\n**📌 Vì sao không nên “tâm sự” mọi thứ với AI?**\nNhững gì bạn gõ vào chatbot được gửi lên máy chủ của công ty khác, không còn nằm trong tay bạn nữa. Hệ thống nào cũng có thể bị tấn công, rò rỉ. Thông tin cá nhân lọt ra ngoài là “nguyên liệu” để kẻ xấu giả danh, lừa đảo bạn và người thân.\n\n**📌 Những thứ tuyệt đối không gõ vào chatbot**\n• Mật khẩu, mã OTP, mã PIN, tài khoản đăng nhập.\n• Số căn cước, số tài khoản ngân hàng, ngày sinh đầy đủ.\n• Địa chỉ nhà, số điện thoại – của mình và của người khác.\n• Ảnh, bài làm, tin nhắn riêng của bạn bè khi chưa được cho phép.\n\n**✅ Bạn có thể làm gì?**\n1. Trước khi bấm gửi, tự hỏi: “Nếu câu này bị cả lớp đọc được thì sao?”\n2. Cần AI góp ý đơn, bài văn, hồ sơ? Xóa tên, số điện thoại, địa chỉ trước, thay bằng “[đã xóa]”.\n3. Tự nghĩ trước – Hỏi AI sau: tự viết dàn ý, chỉ nhờ AI góp ý phần còn băn khoăn, và luôn kiểm chứng câu trả lời.\n4. Dùng AI thì khai báo – nhưng khai báo việc đã dùng AI, không phải khai báo thông tin riêng tư cho AI!\n\n🌱 Thử ngay: mở lịch sử trò chuyện với chatbot của bạn, tìm và xóa những đoạn có lỡ chứa thông tin cá nhân nhé!",
+  "category": "An toàn mạng",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-12-01",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Thanh Niên",
+    "url": "https://thanhnien.vn/cai-gi-cung-hoi-ai-den-luc-hai-minh-moi-giat-minh-185260809121841517.htm"
+   }
+  ],
+  "quiz": {
+   "q": "Khi muốn nhờ AI góp ý một lá đơn có thông tin cá nhân, bạn nên làm gì?",
+   "options": [
+    "Dán nguyên văn để AI hiểu rõ nhất",
+    "Gửi kèm cả mật khẩu và mã OTP cho chắc",
+    "Xóa tên, số điện thoại, địa chỉ rồi mới gửi"
+   ],
+   "ans": 2,
+   "explain": "Xóa thông tin cá nhân trước khi gửi giúp bạn vẫn được AI góp ý mà không để lộ dữ liệu riêng tư."
+  }
  }
 ];
