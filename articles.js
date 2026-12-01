@@ -491,5 +491,35 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "Kiểm tra qua kênh chính thức có sẵn giúp phát hiện tài khoản giả trước khi mất tiền hay lộ thông tin."
   }
+ },
+ {
+  "title": "Australia cấm AI trong giờ học: vì sao điểm thi lại giảm? 🇦🇺",
+  "summary": "Australia hạn chế học sinh dùng AI tạo sinh trong lớp và bài kiểm tra sau khi thấy điểm thi thật giảm. Chúng mình rút ra bài học gì?",
+  "body": "Làm bài tập về nhà nhanh hơn nhờ AI, nhưng điểm thi thật lại thấp đi? Đó chính là điều khiến Australia vừa ra một quyết định gây chú ý với học sinh cả nước.\n\n**📌 Australia quyết định gì?**\nTháng 11/2026, các bộ trưởng giáo dục liên bang, bang và vùng lãnh thổ của Australia đã thống nhất: học sinh tiểu học không được dùng AI tạo sinh trong lớp, còn học sinh trung học bị hạn chế dùng AI trong bài kiểm tra. Kỳ thi NAPLAN cấp tiểu học cũng sẽ quay lại thi trên giấy thay vì thi trực tuyến.\n\n**📌 Vì sao lại “siết” như vậy?**\nBộ trưởng Giáo dục Liên bang Jason Clare dẫn một nghiên cứu trên 26.000 học sinh: AI giúp làm bài tập về nhà hiệu quả hơn, nhưng lại làm kết quả thi thực tế giảm tới 24%. Học sinh Australia trung bình ngồi trước màn hình ở trường hơn 2,5 giờ mỗi ngày, và việc xao nhãng vì thiết bị số được cho là một nguyên nhân khiến kết quả học tập đi xuống.\n\n**📌 Bài học cho chúng mình**\nAI không “có lỗi”. Vấn đề là khi AI làm thay, não mình không được luyện tập. Đến lúc ngồi một mình với tờ giấy thi, không có chatbot nào ngồi cạnh cả! Việt Nam thì chọn cách dạy học sinh hiểu và dùng AI có trách nhiệm, nên phần “tự giác” càng quan trọng.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: làm xong bài bằng sức mình rồi mới nhờ AI nhận xét.\n• Mỗi tuần dành ít nhất một buổi tự ôn “không màn hình”, chỉ có sách, vở và bút.\n• Nhờ AI đặt câu hỏi kiểm tra mình, đừng nhờ AI viết đáp án.\n• Dùng AI thì khai báo: ghi rõ phần nào có AI hỗ trợ khi nộp bài.\n\n🌱 Thử ngay: Chọn một bài tập hôm nay, tự giải trong 15 phút không dùng AI, rồi mới hỏi AI xem mình sai ở đâu.",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-12-01",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Tạp chí Luật sư Việt Nam (theo TTXVN)",
+    "url": "https://lsvn.vn/australia-cam-su-dung-ai-trong-lop-hoc-a182312.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài, vì sao Australia hạn chế học sinh dùng AI trong lớp và bài kiểm tra?",
+   "options": [
+    "Vì AI tạo sinh quá đắt, trường không đủ tiền mua",
+    "Vì AI giúp làm bài tập nhanh hơn nhưng điểm thi thực tế lại giảm",
+    "Vì học sinh Australia không biết cách dùng máy tính"
+   ],
+   "ans": 1,
+   "explain": "Nghiên cứu được dẫn cho thấy AI làm bài tập hiệu quả hơn nhưng kết quả thi thật giảm tới 24%."
+  }
  }
 ];
