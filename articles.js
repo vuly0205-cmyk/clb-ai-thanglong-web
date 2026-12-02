@@ -581,5 +581,39 @@ window.CLB_ARTICLES=[
    "ans": 2,
    "explain": "Video mẫu là dữ liệu giúp AI học đặc trưng cử chỉ, nhờ đó thích ứng với từng người và từng vùng miền."
   }
+ },
+ {
+  "title": "Nhãn “do AI tạo ra”: vì sao cần và đọc nhãn thế nào? 🏷️",
+  "summary": "Luật Trí tuệ nhân tạo yêu cầu gắn nhãn với nội dung AI mô phỏng người thật, sự kiện thật. Cùng tìm hiểu để xem mạng tỉnh táo hơn và tự khai báo khi dùng AI.",
+  "body": "Lướt mạng gặp một video người nổi tiếng nói điều lạ, hay một bức ảnh “đẹp như mơ”? Có thể bạn đang xem nội dung do AI tạo ra – và giờ đây pháp luật Việt Nam đã có quy định về việc ghi rõ điều đó.\n\n**📌 Luật nói gì về nhãn AI?**\nLuật Trí tuệ nhân tạo 2025 có hiệu lực từ 1/3/2026. Nghị định 142/2026/NĐ-CP hướng dẫn chi tiết, trong đó Điều 18 quy định việc thông báo và gắn nhãn với nội dung do AI tạo ra hoặc chỉnh sửa. Video, hình ảnh, âm thanh mô phỏng giọng nói, khuôn mặt người thật hay tái hiện sự kiện có thật phải có nhãn dễ nhận biết, xuất hiện trước hoặc ngay khi người xem tiếp cận.\n\n**📌 Ai phải gắn nhãn?**\nNghĩa vụ này dành cho tổ chức, cá nhân dùng AI trong hoạt động nghề nghiệp, kinh doanh, dịch vụ. Một số trường hợp không cần gắn nhãn, ví dụ chỉ dùng AI sửa chính tả, dịch hay tóm tắt mà không làm sai nội dung gốc. Nhãn có thể nằm ngay trên nội dung, trong tiêu đề, phần mô tả hoặc giao diện nền tảng.\n\n**📌 Mạng xã hội đang làm gì?**\nTheo VnEconomy, Meta đã áp dụng tại Việt Nam các nhãn như “AI info” cho video, hình ảnh, âm thanh. Người dùng tự khai báo thì việc gắn nhãn thuận lợi hơn; nếu không, hệ thống vẫn có thể tự phát hiện.\n\n**✅ Bạn có thể làm gì?**\n• Thấy nhãn AI: hiểu đó là nội dung tạo bằng máy, đừng coi như bằng chứng thật.\n• Không thấy nhãn: chưa chắc là thật! Vẫn kiểm tra nguồn đăng và tìm báo chính thống đối chiếu.\n• Khi bạn dùng AI làm ảnh, video cho bài tập hay đăng lên mạng, hãy tự ghi “Có sử dụng AI” – đúng tinh thần “Dùng AI thì khai báo”.\n• Tự nghĩ trước – Hỏi AI sau: tự đánh giá nội dung trước, rồi mới nhờ AI giải thích thêm.\n\n🌱 Thử ngay: Lần tới đăng ảnh chỉnh bằng AI, bạn hãy thêm dòng “Ảnh có sử dụng AI” vào chú thích nhé!",
+  "category": "Góc kiến thức",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-12-02",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Tạp chí Luật sư Việt Nam",
+    "url": "https://lsvn.vn/thong-bao-va-gan-nhan-nhan-biet-noi-dung-do-ai-tao-ra-the-nao-a172678.html"
+   },
+   {
+    "name": "VnEconomy",
+    "url": "https://vneconomy.vn/meta-tuan-thu-quy-dinh-gan-nhan-noi-dung-ai-tai-viet-nam-ra-sao.htm"
+   }
+  ],
+  "quiz": {
+   "q": "Nếu một video trên mạng KHÔNG có nhãn AI, bạn nên làm gì?",
+   "options": [
+    "Tin ngay vì không có nhãn nghĩa là video thật",
+    "Vẫn kiểm tra nguồn đăng và đối chiếu với báo chính thống",
+    "Chia sẻ ngay để mọi người cùng xem"
+   ],
+   "ans": 1,
+   "explain": "Không có nhãn chưa chắc là thật, nên vẫn cần kiểm tra nguồn và đối chiếu với báo chính thống."
+  }
  }
 ];
