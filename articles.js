@@ -551,5 +551,35 @@ window.CLB_ARTICLES=[
    "ans": 2,
    "explain": "Xóa thông tin cá nhân trước khi gửi giúp bạn vẫn được AI góp ý mà không để lộ dữ liệu riêng tư."
   }
+ },
+ {
+  "title": "Học sinh Hà Nội dùng AI “phiên dịch” ngôn ngữ ký hiệu 🤟",
+  "summary": "Nhóm học sinh THPT Yên Hòa làm ứng dụng AI chuyển cử chỉ tay thành chữ và giọng nói, giúp người khiếm thính giao tiếp dễ hơn.",
+  "body": "Nếu bạn không nghe được, việc hỏi đường hay mua một cốc nước có khi cũng thành thử thách. Một nhóm học sinh Hà Nội đã nghĩ: “Sao không để AI làm phiên dịch viên?”\n\n**📌 Ý tưởng từ một rào cản có thật**\nNhóm 5 bạn ở Trường THPT Yên Hòa, do bạn Phạm Diệu Chi (lớp 12) làm trưởng nhóm, nhận thấy người khiếm thính còn thiếu công cụ để giao tiếp với mọi người trong học tập và công việc. Từ đó, nhóm bắt tay làm một ứng dụng AI nhận diện ngôn ngữ ký hiệu.\n\n**📌 AI “đọc” cử chỉ tay như thế nào?**\nCamera ghi lại cử chỉ tay, AI phân tích hình ảnh rồi chuyển thành chữ hoặc giọng nói gần như ngay lập tức. Ứng dụng xử lý ngay trên máy, không cần mạng. Người dùng còn có thể tải lên video ký hiệu mẫu để máy học thêm, hợp với cách ra hiệu của từng người, từng vùng. Nhóm dùng Python và các thư viện mã nguồn mở để tiết kiệm chi phí.\n\n**📌 Đang trên đường thử thách**\nDự án lọt vào Bán kết cuộc thi Khởi nghiệp Sáng tạo miền Bắc – NIE 2026, là 1 trong 30 đội đi tiếp từ 80 đội vòng Sơ khảo. Nhóm vẫn đang thử với những câu giao tiếp ngắn hằng ngày và thừa nhận còn thiếu kinh phí, kỹ năng lập trình, lại phải cân bằng với việc ôn thi cuối cấp.\n\n**✅ Bạn có thể làm gì?**\n• Bắt đầu từ một vấn đề thật quanh mình: ở trường, ở xóm, trong gia đình bạn có ai đang gặp khó khăn?\n• Tự nghĩ trước – Hỏi AI sau: tự phác thảo ý tưởng, rồi nhờ AI góp ý hoặc gợi ý công cụ phù hợp.\n• Dữ liệu quyết định độ chính xác: AI chỉ “giỏi” khi được học từ dữ liệu tốt và đủ đa dạng.\n• Dùng AI thì khai báo: khi làm dự án, ghi rõ phần nào có AI hỗ trợ.\n\n🌱 Thử ngay: viết ra 1 khó khăn bạn thấy quanh mình và 1 cách AI có thể giúp giải quyết nó – mang đến buổi sinh hoạt CLB nhé!",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-12-02",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Tiền Phong",
+    "url": "https://tienphong.vn/hoc-sinh-ha-noi-dung-ai-phien-dich-ngon-ngu-ky-hieu-cho-nguoi-khiem-thinh-post1899050.tpo"
+   }
+  ],
+  "quiz": {
+   "q": "Vì sao người dùng được tải lên video ký hiệu mẫu cho ứng dụng?",
+   "options": [
+    "Để ứng dụng chạy nhanh hơn khi có mạng",
+    "Để chia sẻ video lên mạng xã hội",
+    "Để AI học thêm, hợp với cách ra hiệu của từng người, từng vùng"
+   ],
+   "ans": 2,
+   "explain": "Video mẫu là dữ liệu giúp AI học đặc trưng cử chỉ, nhờ đó thích ứng với từng người và từng vùng miền."
+  }
  }
 ];
