@@ -645,5 +645,39 @@ window.CLB_ARTICLES=[
    "ans": 2,
    "explain": "Kênh chính thức giúp tránh tiền có nguồn gốc gian lận, còn giữ kín mật khẩu, OTP bảo vệ tài khoản của bạn."
   }
+ },
+ {
+  "title": "Nhờ AI ôn thi, chọn ngành: trợ lý giỏi, nhưng bạn mới là người quyết 🎯",
+  "summary": "AI có thể chấm bài, tạo đề luyện, gợi ý ngành học. Nhưng nó không biết điểm chuẩn năm nay – quyết định cuối cùng vẫn là của bạn.",
+  "body": "Sắp tới mùa ôn thi và chọn ngành, nhiều anh chị lớp 12 đã rủ AI làm “bạn học”. Nhưng AI giúp được tới đâu, và đâu là chỗ chỉ bạn mới tự quyết được?\n\n**📌 AI làm “gia sư” ôn tập**\nBáo Đại biểu Nhân dân kể chuyện vài bạn lớp 12 ở Hà Nội: có bạn nhờ AI chấm bài viết tiếng Anh và chỉ lỗi; có bạn ở vùng ít trung tâm luyện thi nhờ AI ôn lại bài trên lớp và tạo đề luyện theo cấu trúc đề thi tốt nghiệp. Điều đáng học là một bạn từng quá dựa vào AI để lấy ý tưởng, rồi tự đổi cách: tự nghĩ dàn ý trước, chỉ dùng AI để kiểm tra bài đã viết xong.\n\n**📌 Nhờ AI gợi ý ngành học, cần nói rõ mình**\nTheo báo Tiền Phong, muốn AI gợi ý sát hơn, ngoài điểm số bạn nên cho biết ngành yêu thích, khu vực muốn học, mức học phí gia đình lo được, loại trường và phương thức xét tuyển dự định. Tuyệt đối không nhập số định danh hay địa chỉ nhà.\n\n**📌 AI không biết điểm chuẩn năm nay**\nAI có thể dùng dữ liệu cũ, bỏ sót thay đổi tuyển sinh mới, nên gợi ý của nó chỉ để tham khảo. Thầy cô cũng nhắc: phải có kiến thức nền vững mới nhận ra AI nói đúng hay sai, và những quyết định quan trọng thì nên bàn với thầy cô, gia đình.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: tự làm đề, tự viết bài, rồi mới nhờ AI chỉ lỗi và giải thích.\n• Khi hỏi về ngành học, mô tả sở thích, điểm mạnh của bạn, nhưng giữ kín thông tin cá nhân.\n• Đối chiếu mọi gợi ý với đề án tuyển sinh chính thức của trường và hướng dẫn của Bộ GD&ĐT.\n• Bàn với bố mẹ, thầy cô chủ nhiệm trước khi chốt lựa chọn.\n• Dùng AI thì khai báo khi nộp bài cho thầy cô.\n\n🌱 Thử ngay: Viết ra 3 môn bạn thích nhất và 3 việc bạn làm tốt nhất, sau đó mới hỏi AI: “Những ngành nào phù hợp với mình, và mỗi ngành cần chuẩn bị gì?”",
+  "category": "Góc kỹ năng",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-12-03",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Đại biểu Nhân dân",
+    "url": "https://daibieunhandan.vn/si-tu-lop-12-dung-ai-tro-giup-on-tap-chon-nganh-hoc-giai-toa-ap-luc-10405605.html"
+   },
+   {
+    "name": "Báo Tiền Phong",
+    "url": "https://tienphong.vn/muon-ai-goi-y-nguyen-vong-dai-hoc-sat-hon-nen-nhap-nhung-gi-ngoai-diem-thi-post1856513.tpo"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài, vì sao gợi ý chọn ngành của AI chỉ nên dùng để tham khảo?",
+   "options": [
+    "Vì AI luôn cố tình đưa lời khuyên sai",
+    "Vì AI có thể dùng dữ liệu cũ và không biết điểm chuẩn năm nay",
+    "Vì Bộ GD&ĐT cấm học sinh hỏi AI về chọn ngành"
+   ],
+   "ans": 1,
+   "explain": "AI có thể dựa trên dữ liệu cũ, bỏ sót thay đổi tuyển sinh mới, nên cần đối chiếu với thông tin chính thức."
+  }
  }
 ];
