@@ -615,5 +615,35 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "Không có nhãn chưa chắc là thật, nên vẫn cần kiểm tra nguồn và đối chiếu với báo chính thống."
   }
+ },
+ {
+  "title": "Nạp game giá rẻ: hời trước mắt, mất tài khoản sau lưng 🎮",
+  "summary": "Công an Hà Nội cảnh báo dịch vụ nạp game, “thanh toán hộ” giá rẻ 30–70%: dễ bị khóa tài khoản, lộ mật khẩu và mất tiền thật.",
+  "body": "Thấy quảng cáo “nạp game rẻ hơn 50%” trên mạng, bạn có thấy hơi… hấp dẫn không? Khoan đã, vì món hời này có thể khiến bạn mất trắng cả tài khoản lẫn tiền thật đấy!\n\n**📌 Chiêu trò đang lan trên mạng**\nNgày 1/11/2026, Công an TP Hà Nội cảnh báo: trên nhiều hội nhóm, diễn đàn xuất hiện các bài rao nạp tiền game, mua ứng dụng giá rẻ, chiết khấu từ 30% đến 70% so với giá gốc. Kèm theo đó là những lời mời “thanh toán hộ”, bán thẻ quà tặng giá rẻ hay bán tài khoản có sẵn tiền ảo.\n\n**📌 Vì sao lại rẻ đến vậy?**\nTheo chuyên gia an ninh mạng, kẻ gian thường lợi dụng chính sách hoàn tiền của kho ứng dụng, hoặc dùng thẻ thanh toán bị đánh cắp để mua vật phẩm rồi bán lại kiếm lời. Nói cách khác, cái “rẻ” ấy có nguồn gốc không minh bạch.\n\n**📌 Cái giá phải trả**\n• Khi bị phát hiện gian lận, vật phẩm và tiền ảo đã nạp có thể bị thu hồi, tài khoản bị khóa vĩnh viễn.\n• Dịch vụ “thanh toán hộ” thường đòi bạn đưa tài khoản, mật khẩu – cơ hội để kẻ xấu xâm nhập ví điện tử, tài khoản ngân hàng.\n• Người mua còn có thể vô tình dính vào việc tiêu thụ tài sản do phạm tội mà có.\n\n**✅ Bạn có thể làm gì?**\n1. Tự nghĩ trước: rẻ bất thường thì hỏi ngay “vì sao người ta chịu lỗ?”. Sau đó mới hỏi AI để tìm hiểu thêm về chiêu lừa, và nhớ kiểm chứng lại bằng tin từ báo chính thống.\n2. Chỉ nạp qua kênh chính thức của nhà phát hành, kho ứng dụng, ngân hàng hoặc ví điện tử uy tín – và hỏi ý kiến bố mẹ trước khi chi tiền.\n3. Không bao giờ đưa mật khẩu, mã OTP cho bất kỳ ai, kể cả “người bán uy tín”.\n4. Lỡ dính bẫy: đổi mật khẩu ngay, báo bố mẹ, liên hệ ngân hàng khóa thẻ nếu cần, lưu bằng chứng và trình báo công an.\nNếu bạn nhờ AI viết bài tuyên truyền về chủ đề này cho lớp, nhớ ghi rõ “có sử dụng AI hỗ trợ” nhé – dùng AI thì khai báo!\n\n🌱 Thử ngay: Lướt lại các nhóm game bạn đang tham gia, tìm 1 bài quảng cáo “nạp rẻ” và chỉ ra ít nhất 2 dấu hiệu đáng ngờ, rồi chia sẻ với bạn bè cùng lớp.",
+  "category": "An toàn mạng",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-12-03",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Sức khỏe & Đời sống (Gia đình và Xã hội)",
+    "url": "https://giadinh.suckhoedoisong.vn/ham-nap-tien-game-gia-re-nhieu-tai-khoan-bi-khoa-vinh-vien-tien-trong-ngan-hang-boc-hoi-172261101190708984.htm"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài viết, cách nạp game an toàn nhất là gì?",
+   "options": [
+    "Nhờ người lạ “thanh toán hộ” để được giảm giá",
+    "Mua thẻ quà tặng giá rẻ trên các hội nhóm",
+    "Nạp qua kênh chính thức và không đưa mật khẩu, OTP cho ai"
+   ],
+   "ans": 2,
+   "explain": "Kênh chính thức giúp tránh tiền có nguồn gốc gian lận, còn giữ kín mật khẩu, OTP bảo vệ tài khoản của bạn."
+  }
  }
 ];
