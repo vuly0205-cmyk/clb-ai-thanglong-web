@@ -679,5 +679,35 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "AI có thể dựa trên dữ liệu cũ, bỏ sót thay đổi tuyển sinh mới, nên cần đối chiếu với thông tin chính thức."
   }
+ },
+ {
+  "title": "Trung Quốc dạy AI cho mọi học sinh: bài học “15 phút tự nghĩ” ⏱️",
+  "summary": "Trung Quốc đặt mục tiêu mọi học sinh am hiểu AI vào năm 2030. Nhưng nghiên cứu cho thấy dùng AI sai cách có thể khiến điểm thi đi xuống.",
+  "body": "Đến năm 2030, Trung Quốc muốn mọi học sinh đều được trang bị kiến thức AI. Nghe rất “hoành tráng”, nhưng câu chuyện phía sau lại có một bài học rất gần với chúng mình!\n\n**📌 AI vào trường học trên diện rộng**\nTheo Báo Đại biểu Nhân dân (dẫn Reuters), gần một nửa số tỉnh, thành của Trung Quốc đã có kế hoạch giáo dục AI bắt buộc. Thượng Hải yêu cầu mỗi khối lớp học ít nhất 30 giờ kỹ năng AI mỗi năm; Bắc Kinh xây 100 trường thí điểm; Ninh Hạ và Cam Túc dự kiến đưa kiến thức AI vào các kỳ thi tuyển sinh quan trọng từ năm 2027.\n\n**📌 Điểm bài tập tăng, điểm thi lại giảm?**\nMột nghiên cứu khảo sát khoảng 27.000 thanh thiếu niên cho thấy: dùng AI đi kèm điểm bài tập về nhà tăng 18%, nhưng điểm thi hàng tháng lại giảm 20% sau sáu tháng, giảm mạnh nhất ở nhóm môn khoa học xã hội. Các nhà nghiên cứu lưu ý kết quả này chưa chứng minh AI là nguyên nhân trực tiếp, nhưng đó là một lời nhắc đáng suy nghĩ: bài làm đẹp chưa chắc là đầu óc đã hiểu.\n\n**📌 Quy tắc “15 phút” của một phụ huynh**\nMột người mẹ ở Bắc Kinh yêu cầu con gái tự giải bài toán khó ít nhất 15 phút rồi mới được dùng AI, sau đó tự kiểm tra lại mà không cần công nghệ. Mục tiêu rất rõ: con phải thật sự hiểu cách giải.\n\n**✅ Bạn có thể làm gì?**\n• Áp dụng phương châm “Tự nghĩ trước – Hỏi AI sau”: đặt hẹn giờ 15 phút tự làm, ghi lại chỗ mình bí.\n• Khi hỏi AI, xin gợi ý từng bước thay vì xin đáp án.\n• Sau khi hiểu, gập máy lại và tự làm một bài tương tự để kiểm tra.\n• Với các môn như Sử, Địa, Giáo dục công dân, hãy tự tóm tắt bằng lời của mình trước khi nhờ AI góp ý.\n• Bài nào có dùng AI thì ghi rõ: “Dùng AI thì khai báo”.\n\n🌱 Thử ngay: Chọn một bài tập khó tối nay, bấm hẹn giờ 15 phút tự giải trước, rồi mới hỏi AI phần còn vướng!",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-12-04",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Đại biểu Nhân dân",
+    "url": "https://daibieunhandan.vn/xay-dung-the-he-am-hieu-ai-tam-nhin-giao-duc-moi-cua-trung-quoc-10444506.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài, một phụ huynh ở Bắc Kinh yêu cầu con làm gì trước khi dùng AI?",
+   "options": [
+    "Hỏi AI ngay để tiết kiệm thời gian",
+    "Tự giải bài khó ít nhất 15 phút",
+    "Chép lời giải trên mạng rồi đối chiếu với AI"
+   ],
+   "ans": 1,
+   "explain": "Người mẹ muốn con tự nghĩ ít nhất 15 phút để thật sự hiểu cách giải, đúng tinh thần “Tự nghĩ trước – Hỏi AI sau”."
+  }
  }
 ];
