@@ -1,12 +1,30 @@
-/* Trang chủ "/": chèn v9.js (Mầm AI, tìm bạn chuỗi đôi, thống kê ẩn danh) và đổi tên hiển thị "Thăng Long" → "Trường T" */
+/* Trang chủ "/": chèn v9.js + v10.js, đổi tên hiển thị "Thăng Long" → "Trường T", và đếm lượt truy cập (ẩn danh) */
 const PAIRS = [['CLB AI Thăng Long – Trường THCS&amp;THPT Thăng Long', 'CLB AI Trường T'], ['Trường THCS&amp;THPT Thăng Long', 'Trường T'], ['Trường THCS&THPT Thăng Long', 'Trường T'], ['THĂNG LONG', 'TRƯỜNG T'], ['Thăng Long', 'Trường T']];
-export async function onRequestGet({ next }) {
+const today = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
+async function countVisit(env, request) {
+  const DB = env.DB; if (!DB) return;
+  const ua = request.headers.get('user-agent') || '';
+  if (!ua || /bot|crawl|spider|slurp|preview|facebookexternalhit|zalo|headless|lighthouse/i.test(ua)) return;
+  const d = today(); const ip = request.headers.get('cf-connecting-ip') || 'x';
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(ip + '|' + ua + '|' + d + '|visit'));
+  const k = [...new Uint8Array(buf)].slice(0, 12).map((b) => b.toString(16).padStart(2, '0')).join('') + d;
+  await DB.batch([
+    DB.prepare('CREATE TABLE IF NOT EXISTS visits (day TEXT PRIMARY KEY, views INTEGER DEFAULT 0, uniq INTEGER DEFAULT 0)'),
+    DB.prepare('CREATE TABLE IF NOT EXISTS visit_seen (k TEXT PRIMARY KEY)'),
+  ]);
+  const r = await DB.prepare('INSERT OR IGNORE INTO visit_seen (k) VALUES (?)').bind(k).run();
+  const isNew = r && r.meta && r.meta.changes > 0 ? 1 : 0;
+  await DB.prepare('INSERT INTO visits (day, views, uniq) VALUES (?, 1, ?) ON CONFLICT(day) DO UPDATE SET views = views + 1, uniq = uniq + ?').bind(d, isNew, isNew).run();
+  if (Math.random() < 0.02) await DB.prepare('DELETE FROM visit_seen WHERE substr(k, 25) < ?').bind(new Date(Date.now() + 7 * 3600e3 - 2 * 86400e3).toISOString().slice(0, 10)).run();
+}
+export async function onRequestGet({ request, env, next, waitUntil }) {
   const res = await next();
   const type = res.headers.get('content-type') || '';
   if (!res.ok || !type.includes('text/html')) return res;
+  try { waitUntil(countVisit(env, request).catch(() => {})); } catch (_) {}
   let html = await res.text();
   PAIRS.forEach(([a, b]) => { html = html.split(a).join(b); });
-  if (!html.includes('v9.js')) html = html.replace('<script src="articles.js"></script>', '<script src="articles.js"></script>\n<script src="v9.js?v=1"></script>');
+  if (!html.includes('v9.js')) html = html.replace('<script src="articles.js"></script>', '<script src="articles.js"></script>\n<script src="v9.js?v=2"></script>\n<script src="v10.js?v=1"></script>');
   const headers = new Headers(res.headers); headers.delete('content-length'); headers.set('cache-control', 'no-cache');
   return new Response(html, { status: res.status, headers });
 }
