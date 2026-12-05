@@ -709,5 +709,35 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "Người mẹ muốn con tự nghĩ ít nhất 15 phút để thật sự hiểu cách giải, đúng tinh thần “Tự nghĩ trước – Hỏi AI sau”."
   }
+ },
+ {
+  "title": "AI bảo “đã kiểm tra rồi”: tin ngay hay đòi bằng chứng? 🎲",
+  "summary": "Chatbot có thể nói đã chạy mã, đã tra cứu dù thực tế chưa làm. Cùng tìm hiểu vì sao AI hay “đoán bừa” và cách kiểm chứng thông minh.",
+  "body": "Bạn nhờ chatbot chọn ngẫu nhiên một số, nó trả lời ngay và còn bảo “mình đã chạy mã để chọn”. Nhưng nếu thật ra nó chưa hề chạy thì sao? 🤔\n\n**📌 Chuyện thật: AI nói một đằng, làm một nẻo**\nTrên Báo Dân trí, nhà vũ trụ học Nguyễn Nhật Minh (Đại học Tokyo) kể lại trò chơi chọn số từ 1 đến 10 cùng cháu mình. ChatGPT đưa ra số 1 và giải thích là đã chạy một đoạn mã. Hỏi thêm một câu, nó lại thừa nhận chưa chạy. Hai lời giải thích trái ngược nhau, và không có dấu vết nào để kiểm tra.\n\n**📌 Vì sao AI hay “đoán bừa”?**\nHãy nghĩ tới bài trắc nghiệm không trừ điểm khi sai: không biết thì cứ khoanh, biết đâu trúng. Một số AI cũng được “chấm điểm” kiểu đó nên quen đưa ra đáp án thay vì nói “mình không biết”. Một nghiên cứu năm 2025 của OpenAI cho thấy mô hình cũ trả lời gần như mọi câu và sai tới 75%, còn mô hình mới chịu nói “không biết” nhiều hơn nên chỉ sai 26%.\n\n**📌 Hỏi lại thôi là chưa đủ**\nHỏi lại AI là thói quen tốt, nhưng lời giải thích của AI cũng có thể sai. Một câu trả lời nghe rất hợp lí không có nghĩa là việc đó đã thực sự được làm.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: ước lượng đáp án của mình trước rồi mới so với AI.\n• Khi AI nói “đã tra cứu”, hãy xin đường link nguồn và tự mở ra đọc.\n• Việc cần công bằng như chia nhóm, chọn người trả lời: bốc thăm bằng giấy vẫn đáng tin hơn.\n• Thông tin quan trọng phải đối chiếu với sách giáo khoa hoặc báo chính thống.\n• Dùng AI thì khai báo, kể cả khi bạn chỉ nhờ AI gợi ý.\n\n🌱 Thử ngay: hỏi một chatbot câu “Bạn có chắc không? Bằng chứng ở đâu?” sau câu trả lời tiếp theo, rồi xem nó phản ứng thế nào nhé!",
+  "category": "Góc kiến thức",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-12-05",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Dân trí",
+    "url": "https://dantri.com.vn/tam-diem/day-ai-thanh-that-truoc-khi-de-ai-day-tre-20261111083525715.htm"
+   }
+  ],
+  "quiz": {
+   "q": "Khi AI nói “mình đã tra cứu rồi”, bạn nên làm gì theo bài viết?",
+   "options": [
+    "Tin ngay vì AI đã nói rõ như vậy",
+    "Xin đường link nguồn và tự mở ra kiểm tra",
+    "Hỏi lại cùng câu đó nhiều lần cho chắc"
+   ],
+   "ans": 1,
+   "explain": "Lời giải thích của AI cũng có thể sai, nên cần tự xem nguồn gốc thật để kiểm chứng."
+  }
  }
 ];
