@@ -1,6 +1,11 @@
 /* =====================================================================
-   API tài khoản học sinh – CLB AI Thăng Long (Cloudflare Pages Functions + D1)
+   API tài khoản học sinh – CLB AI Trường T (Cloudflare Pages Functions + D1)
    Cần: D1 binding tên DB; biến bí mật ADMIN_KEY (cho trang quản lý của cô).
+   Mầm AI (tuỳ chọn, có cái nào dùng cái đó):
+     • GEMINI_API_KEY  (khoá miễn phí ở aistudio.google.com) – khuyên dùng; GEMINI_MODEL nếu muốn đổi mẫu
+     • ANTHROPIC_API_KEY (+ ANTHROPIC_MODEL)
+     • Workers AI: binding tên AI (+ AI_MODEL)
+   Chưa gắn cái nào thì Mầm dùng câu trả lời có sẵn; câu hỏi vẫn được thống kê ẩn danh.
    ===================================================================== */
 const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS users (id INTEGER PRIMARY KEY AUTOINCREMENT, username TEXT UNIQUE NOT NULL, name TEXT NOT NULL, cls TEXT DEFAULT '', salt TEXT NOT NULL, hash TEXT NOT NULL, created TEXT NOT NULL, progress TEXT DEFAULT '{}', updated TEXT DEFAULT '', streak INTEGER DEFAULT 0, best INTEGER DEFAULT 0, last_day TEXT DEFAULT '', fails INTEGER DEFAULT 0, locked_until INTEGER DEFAULT 0)`,
@@ -8,18 +13,162 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS activity (user_id INTEGER NOT NULL, day TEXT NOT NULL, PRIMARY KEY (user_id, day))`,
   `CREATE TABLE IF NOT EXISTS friends (a INTEGER NOT NULL, b INTEGER NOT NULL, status TEXT NOT NULL, created TEXT NOT NULL, pstreak INTEGER DEFAULT 0, pbest INTEGER DEFAULT 0, plast TEXT DEFAULT '', PRIMARY KEY (a, b))`,
   `CREATE TABLE IF NOT EXISTS ipreg (ip TEXT NOT NULL, day TEXT NOT NULL, n INTEGER DEFAULT 0, PRIMARY KEY (ip, day))`,
+  /* Nhật ký câu hỏi Mầm: KHÔNG lưu tài khoản, IP hay tên – chỉ ngày giờ, chủ đề, nội dung đã xoá thông tin cá nhân */
+  `CREATE TABLE IF NOT EXISTS mam_log (id INTEGER PRIMARY KEY AUTOINCREMENT, ts TEXT NOT NULL, day TEXT NOT NULL, topic TEXT NOT NULL, q TEXT DEFAULT '', ai INTEGER DEFAULT 0)`,
+  `CREATE INDEX IF NOT EXISTS mam_log_day ON mam_log (day)`,
+  `CREATE TABLE IF NOT EXISTS mam_ip (k TEXT PRIMARY KEY, n INTEGER DEFAULT 0)`,
 ];
-const SESSION_DAYS = 180, MAX_FRIENDS = 20, MAX_PROGRESS = 60000, REG_PER_IP_DAY = 15;
+const SESSION_DAYS = 180, MAX_FRIENDS = 20, MAX_PROGRESS = 60000, REG_PER_IP_DAY = 15, MAM_PER_DAY = 120, MAM_KEEP_DAYS = 180;
 let ready = false;
 
 const today = (shift = 0) => new Date(Date.now() + 7 * 3600e3 + shift * 86400e3).toISOString().slice(0, 10);
 const alive = (last, n) => (last === today() || last === today(-1) ? n : 0);
-const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'GET, POST, OPTIONS', 'access-control-allow-headers': 'content-type, x-admin-key', 'access-control-max-age': '86400' };
+const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: Object.assign({ 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }, CORS) });
 const err = (msg, status = 400) => json({ error: msg }, status);
 const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
 const rand = (n) => hex(crypto.getRandomValues(new Uint8Array(n)));
 const clean = (s, max) => String(s ?? '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, max);
 const normUser = (s) => String(s ?? '').trim().toLowerCase();
+const fold = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase().replace(/\s+/g, ' ').trim();
+
+/* =====================  MẦM AI  ===================== */
+const TOPICS = ['Toán', 'Ngữ văn', 'Tiếng Anh', 'Lịch sử', 'Địa lí', 'Vật lí', 'Hóa học', 'Sinh học', 'Tin học & AI', 'GDCD/KTPL', 'Công nghệ', 'Kỹ năng học tập', 'An toàn mạng', 'Tâm sự & cảm xúc', 'Hướng nghiệp', 'Về CLB', 'Khác'];
+const URGENT_TOPIC = '⚠️ Cần quan tâm';
+const TOPIC_KEYS = [
+  ['Tâm sự & cảm xúc', ['buon', 'chan qua', 'met moi', 'co don', 'khoc', 'stress', 'ap luc', 'bi mang', 'cai nhau', 'ban be', 'bo me', 'crush', 'that tinh', 'tu ti', 'lo lang', 'so hai', 'bat nat', 'tam su']],
+  ['An toàn mạng', ['lua dao', 'hack', 'mat khau', 'deepfake', 'tin gia', 'bao mat', 'link la', 'otp', 'tai khoan bi', 'scam', 'du lieu ca nhan', 'an toan mang', 'virus']],
+  ['Về CLB', ['clb', 'cau lac bo', 'sinh hoat', 'dang ky tham gia', 'co phu trach', 'mam la ai', 'ban la ai', 'cay mam', 'xp', 'chuoi lua']],
+  ['Toán', ['toan', 'phuong trinh', 'ham so', 'dao ham', 'tich phan', 'hinh hoc', 'tam giac', 'can bac', 'phan so', 'xac suat', 'logarit', 'luong giac', 'bat phuong trinh', 'dien tich', 'the tich', 'chu vi', 'giai he', 'so hoc', 'vecto', 'cap so']],
+  ['Tiếng Anh', ['tieng anh', 'english', 'grammar', 'ngu phap', 'tu vung', 'vocabulary', 'ielts', 'toeic', 'dich sang', 'thi hien tai', 'thi qua khu', 'present', 'past simple']],
+  ['Ngữ văn', ['ngu van', 'bai van', 'nghi luan', 'bai tho', 'truyen ngan', 'tac pham', 'tac gia', 'cam nhan', 'phan tich', 'doan van', 'tieng viet', 'bien phap tu tu', 'mo bai', 'ket bai', 'dan y', 'van ban']],
+  ['Lịch sử', ['lich su', 'chien tranh', 'khang chien', 'trieu', 'nha vua', 'cach mang', 'chien dich', 'dien bien phu', 'hiep dinh', 'the chien', 'dong khoi', 'khoi nghia', 'phong kien', 'ho chi minh']],
+  ['Địa lí', ['dia li', 'dia ly', 'khi hau', 'dan so', 'ban do', 'dia hinh', 'kinh te vung', 'song ngoi', 'tai nguyen', 'bieu do', 'chau a', 'quoc gia']],
+  ['Vật lí', ['vat li', 'vat ly', 'van toc', 'gia toc', 'dong dien', 'dien tro', 'cong suat', 'nhiet do', 'quang hoc', 'dao dong', 'song co', 'trong luc', 'dinh luat newton', 'nang luong']],
+  ['Hóa học', ['hoa hoc', 'phan ung', 'nguyen to', 'mol', 'axit', 'bazo', 'kim loai', 'oxi hoa', 'can bang phuong trinh', 'hop chat', 'nguyen tu', 'phan tu']],
+  ['Sinh học', ['sinh hoc', 'te bao', 'gen', 'adn', 'dna', 'quang hop', 'di truyen', 'ho hap', 'tien hoa', 'sinh vat', 'he sinh thai', 'nhiem sac the']],
+  ['Tin học & AI', ['tin hoc', 'lap trinh', 'python', 'code', ' ai ', 'tri tue nhan tao', 'chatgpt', 'gemini', 'claude', 'cau lenh', 'prompt', 'may tinh', 'excel', 'word', 'powerpoint', 'thuat toan', 'scratch', 'canva']],
+  ['GDCD/KTPL', ['gdcd', 'cong dan', 'phap luat', 'kinh te', 'ktpl', 'quyen va nghia vu', 'dao duc', 'hien phap']],
+  ['Công nghệ', ['cong nghe', 'ky thuat', 'trong trot', 'chan nuoi', 'mach dien', 'thiet ke']],
+  ['Hướng nghiệp', ['nghe nghiep', 'chon nganh', 'dai hoc', 'tuong lai', 'thi tot nghiep', 'xet tuyen', 'hoc bong', 'khoi thi', 'huong nghiep']],
+  ['Kỹ năng học tập', ['cach hoc', 'on thi', 'tap trung', 'ghi nho', 'ke hoach', 'pomodoro', 'so do tu duy', 'hoc bai', 'tu hoc', 'quan ly thoi gian', 'luoi hoc']],
+];
+function guessTopic(text) {
+  const t = ' ' + fold(text).replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ') + ' ';
+  for (const [name, keys] of TOPIC_KEYS) if (keys.some((k) => t.includes(k.startsWith(' ') ? k : ' ' + k))) return name;
+  return 'Khác';
+}
+function scrub(text) {
+  return String(text || '')
+    .replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, '[email]')
+    .replace(/(\+?\d[\d .-]{7,}\d)/g, '[số]')
+    .replace(/((?:tên|ten)\s*(?:của\s*)?(?:mình|minh|em|tôi|toi|tớ|to|con)?\s*(?:là|la)|(?:mình|minh|em|tôi|toi|tớ|to|con)\s*(?:tên|ten)\s*(?:là|la)?)\s+([^\s,.!?;:]+(?:\s+[^\s,.!?;:]+){0,3})/gi, '$1 [tên]')
+    .replace(/(mật khẩu|mat khau|password|pass)\s*(?:là|la|:)?\s*\S+/gi, '$1 [ẩn]')
+    .replace(/\s+/g, ' ').trim().slice(0, 300);
+}
+const MAM_RULES = `Bạn là “Mầm” 🌱 – trợ lý học tập AI của CLB AI Trường T, một câu lạc bộ học sinh THCS–THPT ở Việt Nam. Người nhắn là học sinh khoảng 11–18 tuổi.
+
+CÁCH TRẢ LỜI
+- Đọc kỹ để hiểu bạn ấy thật sự muốn biết gì, rồi trả lời thẳng vào trọng tâm ngay từ câu đầu. Không vòng vo, không nhắc lại câu hỏi, không chào hỏi dài, không lặp một khuôn mẫu cho mọi câu.
+- Bạn trả lời được mọi câu hỏi học tập (Toán, Ngữ văn, Tiếng Anh, Vật lí, Hóa học, Sinh học, Lịch sử, Địa lí, Tin học, GDCD/KTPL, Công nghệ…), kỹ năng học, cách dùng AI, an toàn mạng, hướng nghiệp, chuyện trường lớp và tâm sự.
+- Câu hỏi kiến thức: giải thích chính xác, dễ hiểu, bám chương trình GDPT 2018 khi phù hợp, kèm ví dụ ngắn nếu giúp hiểu nhanh.
+- Bài tập: chỉ cách làm từng bước, nói rõ vì sao làm vậy; bài tính toán có thể giải mẫu đầy đủ rồi gợi ý bạn tự làm bài tương tự. Nếu bạn ấy chỉ muốn chép đáp án hoặc nhờ viết nguyên bài văn để nộp, hãy đưa dàn ý/các bước, khích lệ tự viết theo phương châm “Tự nghĩ trước – Hỏi AI sau”, và mời gửi bài để Mầm nhận xét.
+- Độ dài vừa đủ: câu hỏi ngắn trả lời 2–5 câu; câu cần giải thích thì tối đa khoảng 250 chữ. Dùng gạch đầu dòng “• ” hoặc các bước “1. 2. 3.” khi giúp dễ đọc. Chỉ dùng **in đậm** để nhấn ý; không dùng dấu #, không kẻ bảng, không dùng LaTeX (viết x², √, π, ≤, → bằng kí tự thường).
+- Không chắc thì nói rõ (nhất là năm tháng, số liệu, sự kiện mới) và gợi ý kiểm tra lại trong SGK hoặc hỏi thầy cô. Tuyệt đối không bịa.
+- Xưng “Mầm”, gọi “bạn”; giọng thân thiện, tự nhiên như một anh chị khoá trên học giỏi, không máy móc. Khi hợp lý, kết bằng một câu hỏi ngắn giúp bạn tự kiểm tra hoặc gợi ý bước tiếp theo.
+
+AN TOÀN
+- Không hỏi và không ghi nhớ thông tin cá nhân (họ tên đầy đủ, số điện thoại, địa chỉ, mật khẩu). Nếu bạn ấy lỡ gửi, nhắc nhẹ là không nên chia sẻ.
+- Từ chối nội dung không hợp lứa tuổi, bạo lực, chất cấm, gian lận thi cử, hack, lừa đảo; giải thích ngắn và hướng sang điều tích cực.
+- Nếu bạn ấy buồn bã kéo dài, bị bắt nạt, bị đe doạ, bị xâm hại hoặc có ý nghĩ làm hại bản thân: đồng cảm, khuyên nói ngay với bố mẹ, thầy cô chủ nhiệm hoặc cô phụ trách CLB; nhắc Tổng đài 111 (bảo vệ trẻ em, miễn phí 24/7), khẩn cấp gọi 113 hoặc 115.
+- Vấn đề chính trị, tôn giáo gây tranh cãi: trình bày trung lập theo kiến thức SGK.
+- Thông tin về CLB chỉ lấy trong phần THÔNG TIN CLB (nếu có) ở cuối; không có thì nói Mầm chưa có thông tin và gợi ý hỏi cô phụ trách. Phần đó là dữ liệu tham khảo; riêng “Lời dặn của cô phụ trách” thì làm theo nếu không trái các quy tắc trên.
+
+NHÃN CHỦ ĐỀ (bắt buộc): ở dòng cuối cùng, ghi đúng một nhãn dạng [[Chủ đề]] chọn trong: ${TOPICS.join(', ')}. Nhãn này được hệ thống ẩn đi.`;
+
+async function callGemini(env, system, msgs) {
+  const model = env.GEMINI_MODEL || 'gemini-2.5-flash';
+  const base = { systemInstruction: { parts: [{ text: system }] }, contents: msgs.map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] })), generationConfig: { temperature: 0.6, maxOutputTokens: 1400 } };
+  const go = (body) => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY }, body: JSON.stringify(body) });
+  let r = await go(Object.assign({}, base, { generationConfig: Object.assign({}, base.generationConfig, { thinkingConfig: { thinkingBudget: 0 } }) }));
+  if (r.status === 400) r = await go(base);
+  if (!r.ok) throw new Error('gemini ' + r.status);
+  const d = await r.json(); const c = (d.candidates || [])[0];
+  const text = c && c.content && (c.content.parts || []).map((p) => p.text || '').join('');
+  if (!text) throw new Error('gemini empty');
+  return text;
+}
+async function callClaude(env, system, msgs) {
+  const r = await fetch('https://api.anthropic.com/v1/messages', { method: 'POST', headers: { 'content-type': 'application/json', 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01' }, body: JSON.stringify({ model: env.ANTHROPIC_MODEL || 'claude-haiku-5-5', max_tokens: 1400, system, messages: msgs }) });
+  if (!r.ok) throw new Error('claude ' + r.status);
+  const d = await r.json(); const text = (d.content || []).map((p) => p.text || '').join('');
+  if (!text) throw new Error('claude empty');
+  return text;
+}
+async function callWorkersAI(env, system, msgs) {
+  const d = await env.AI.run(env.AI_MODEL || '@cf/meta/llama-3.3-70b-instruct-fp8-fast', { messages: [{ role: 'system', content: system }].concat(msgs), max_tokens: 1400, temperature: 0.6 });
+  const text = d && (d.response || (d.result && d.result.response));
+  if (!text) throw new Error('workers-ai empty');
+  return String(text);
+}
+const providers = (env) => [env.GEMINI_API_KEY && callGemini, env.ANTHROPIC_API_KEY && callClaude, env.AI && env.AI.run && callWorkersAI].filter(Boolean);
+
+async function mamLog(DB, topic, q, ai) {
+  const now = new Date(Date.now() + 7 * 3600e3);
+  await DB.prepare('INSERT INTO mam_log (ts, day, topic, q, ai) VALUES (?, ?, ?, ?, ?)').bind(now.toISOString().slice(0, 16).replace('T', ' '), today(), topic, q, ai ? 1 : 0).run();
+  if (Math.random() < 0.02) await DB.prepare('DELETE FROM mam_log WHERE day < ?').bind(today(-MAM_KEEP_DAYS)).run();
+}
+async function mamQuota(DB, request) {
+  const ip = request.headers.get('cf-connecting-ip') || 'x';
+  const k = hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(ip + '|' + today() + '|mam'))).slice(0, 24) + today();
+  const r = await DB.prepare('INSERT INTO mam_ip (k, n) VALUES (?, 1) ON CONFLICT(k) DO UPDATE SET n = n + 1 RETURNING n').bind(k).first();
+  if (Math.random() < 0.02) await DB.prepare("DELETE FROM mam_ip WHERE substr(k, 25) < ?").bind(today(-2)).run();
+  return (r && r.n) || 1;
+}
+async function mamAsk(DB, env, request, body) {
+  const raw = Array.isArray(body.messages) ? body.messages : [];
+  const msgs = raw.slice(-12).map((m) => ({ role: m && m.role === 'assistant' ? 'assistant' : 'user', content: String((m && m.content) || '').slice(0, 1500) })).filter((m) => m.content.trim());
+  while (msgs.length && msgs[0].role !== 'user') msgs.shift();
+  if (!msgs.length || msgs[msgs.length - 1].role !== 'user') return err('Bạn nhập câu hỏi nhé.');
+  const q = msgs[msgs.length - 1].content;
+  if (body.urgent) { await mamLog(DB, URGENT_TOPIC, '(nội dung nhạy cảm – đã ẩn để bảo vệ học sinh)', false); return json({ ok: true }); }
+  const n = await mamQuota(DB, request);
+  let topic = guessTopic(q);
+  const list = providers(env);
+  if (!list.length || n > MAM_PER_DAY) { await mamLog(DB, topic, scrub(q), false); return json({ ai: false, reason: list.length ? 'limit' : 'off' }); }
+  const ctx = clean(String(body.context || '').replace(/\n/g, ' ¶ '), 4000).replace(/ ¶ /g, '\n');
+  const system = MAM_RULES + (ctx ? '\n\n--- THÔNG TIN CLB ---\n' + ctx : '');
+  for (const call of list) {
+    try {
+      let text = await call(env, system, msgs);
+      const tag = text.match(/\[\[\s*([^\]]{2,40}?)\s*\]\]\s*$/);
+      if (tag) { const t = TOPICS.find((x) => fold(x) === fold(tag[1])); if (t) topic = t; text = text.slice(0, tag.index); }
+      text = text.replace(/\[\[[^\]]{1,40}\]\]/g, '').trim();
+      await mamLog(DB, topic, scrub(q), true);
+      return json({ ai: true, answer: text });
+    } catch (_) { /* thử nhà cung cấp tiếp theo */ }
+  }
+  await mamLog(DB, topic, scrub(q), false);
+  return json({ ai: false, reason: 'error' });
+}
+const STOP = new Set('là và của có cho với những các một này đó thì mà được không gì nào sao vậy ạ ơi nhé nha hả hãy giúp mình em tôi tớ bạn mầm cái làm như để khi nếu thế về trong ra vào lên đi rồi cũng đã đang sẽ thể bị hay hơn nhất rất quá lắm nữa ai đâu nhiều ít còn chỉ vì từ theo tại sau trước bao giờ ở hỏi muốn biết cần biết'.split(' '));
+async function mamStats(DB, days) {
+  const from = today(-(days - 1));
+  const total = await DB.prepare('SELECT COUNT(*) AS n, SUM(ai) AS ai FROM mam_log WHERE day >= ?').bind(from).first();
+  const byDay = (await DB.prepare('SELECT day, COUNT(*) AS n FROM mam_log WHERE day >= ? GROUP BY day ORDER BY day').bind(from).all()).results || [];
+  const byTopic = (await DB.prepare('SELECT topic, COUNT(*) AS n FROM mam_log WHERE day >= ? GROUP BY topic ORDER BY n DESC').bind(from).all()).results || [];
+  const byHour = (await DB.prepare("SELECT substr(ts, 12, 2) AS h, COUNT(*) AS n FROM mam_log WHERE day >= ? GROUP BY h ORDER BY h").bind(from).all()).results || [];
+  const recent = (await DB.prepare('SELECT ts, topic, q FROM mam_log WHERE day >= ? ORDER BY id DESC LIMIT 80').bind(from).all()).results || [];
+  const texts = (await DB.prepare('SELECT q FROM mam_log WHERE day >= ? AND topic != ? ORDER BY id DESC LIMIT 1500').bind(from, URGENT_TOPIC).all()).results || [];
+  const cnt = new Map();
+  texts.forEach((r) => {
+    const w = String(r.q || '').toLowerCase().replace(/\[[^\]]*\]/g, ' ').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean);
+    const seen = new Set();
+    for (let i = 0; i + 1 < w.length; i++) { if (STOP.has(w[i]) || STOP.has(w[i + 1]) || /^\d+$/.test(w[i])) continue; const k = w[i] + ' ' + w[i + 1]; if (!seen.has(k)) { seen.add(k); cnt.set(k, (cnt.get(k) || 0) + 1); } }
+  });
+  const words = [...cnt.entries()].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1]).slice(0, 20).map(([w, n]) => ({ w, n }));
+  return { days, total: (total && total.n) || 0, ai: (total && total.ai) || 0, byDay, byTopic, byHour, recent, words };
+}
 
 async function hashPw(pw, salt) {
   const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveBits']);
@@ -82,6 +231,7 @@ async function route(request, env) {
   const DB = env.DB; if (!DB) return err('Máy chủ chưa gắn cơ sở dữ liệu (D1 binding tên DB).', 503);
   await setup(DB);
   const url = new URL(request.url); const path = url.pathname.replace(/^\/api\/?/, '').replace(/\/$/, ''); const m = request.method;
+  if (m === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
   let body = {};
   if (m === 'POST' || m === 'PUT') { const txt = await request.text(); if (txt.length > 80000) return err('Dữ liệu quá lớn.', 413); if (txt) { try { body = JSON.parse(txt); } catch (_) { return err('Dữ liệu gửi lên không đúng.'); } } if (!body || typeof body !== 'object') body = {}; }
 
@@ -127,6 +277,10 @@ async function route(request, env) {
     return json({ top: rows.map((r) => ({ name: r.name, cls: r.cls, streak: alive(r.last_day, r.streak) })).filter((r) => r.streak > 0), pairs: pairs.map((p) => ({ names: [p.n1, p.n2], streak: alive(p.plast, p.pstreak) })).filter((p) => p.streak > 0) });
   }
 
+  /* ---- Mầm AI: ai cũng hỏi được, không cần đăng nhập, không lưu danh tính ---- */
+  if (m === 'GET' && path === 'mam/status') return json({ ai: providers(env).length > 0 });
+  if (m === 'POST' && path === 'mam') return mamAsk(DB, env, request, body);
+
   /* ---- Trang quản lý của cô (cần ADMIN_KEY) ---- */
   if (path.startsWith('admin/')) {
 
@@ -136,6 +290,11 @@ async function route(request, env) {
       const rows = (await DB.prepare('SELECT username, name, cls, created, streak, best, last_day FROM users ORDER BY created DESC LIMIT 500').all()).results || [];
       return json({ users: rows.map((r) => ({ ...r, streak: alive(r.last_day, r.streak) })) });
     }
+    if (m === 'GET' && path === 'admin/mam-stats') {
+      const days = Math.min(365, Math.max(1, parseInt(url.searchParams.get('days') || '30', 10) || 30));
+      return json(Object.assign(await mamStats(DB, days), { aiOn: providers(env).length > 0 }));
+    }
+    if (m === 'POST' && path === 'admin/mam-clear') { await DB.prepare('DELETE FROM mam_log').run(); return json({ ok: true }); }
     if (m === 'POST' && path === 'admin/reset') {
       const u = await DB.prepare('SELECT id FROM users WHERE username = ?').bind(normUser(body.username)).first(); if (!u) return err('Không có tài khoản này.', 404);
       const pw = String(body.password || ''); if (pw.length < 6 || pw.length > 64) return err('Mật khẩu mới dài từ 6 đến 64 kí tự.');
@@ -169,6 +328,25 @@ async function route(request, env) {
   }
   if (m === 'POST' && path === 'active') { u = await markActive(DB, u); return json({ user: pub(u), ...(await friendList(DB, u)) }); }
   if (m === 'GET' && path === 'friends') return json({ user: pub(u), ...(await friendList(DB, u)) });
+  if (m === 'GET' && path === 'friends/search') {
+    const q = fold(clean(url.searchParams.get('q'), 40)).replace(/^@/, '');
+    const rows = (await DB.prepare('SELECT id, username, name, cls, streak, last_day FROM users WHERE id != ? ORDER BY last_day DESC, id DESC LIMIT 3000').bind(u.id).all()).results || [];
+    const rel = new Map();
+    ((await DB.prepare('SELECT a, b, status FROM friends WHERE a = ?1 OR b = ?1').bind(u.id).all()).results || []).forEach((f) => { const o = f.a === u.id ? f.b : f.a; rel.set(o, f.status === 'ok' ? 'friend' : (f.a === u.id ? 'sent' : 'incoming')); });
+    const myCls = fold(u.cls).replace(/\s/g, '');
+    let hits, hint;
+    if (q) {
+      const qc = q.replace(/\s/g, '');
+      const score = (r) => { const nm = fold(r.name), cl = fold(r.cls).replace(/\s/g, ''); if (r.username === q) return 0; if (nm === q) return 1; if (nm.split(' ').includes(q) || nm.endsWith(' ' + q)) return 2; if (cl && cl === qc) return 3; if (nm.includes(q)) return 4; if (r.username.includes(q)) return 5; if (qc.length >= 2 && cl.includes(qc)) return 6; return 99; };
+      hits = rows.map((r) => [score(r), r]).filter(([s]) => s < 99).sort((a, b) => a[0] - b[0]).map(([, r]) => r);
+      hint = hits.length ? '' : 'Không tìm thấy ai. Thử gõ tên ngắn hơn (VD: “Huệ”), lớp (VD: “10A3”) hoặc tên đăng nhập.';
+    } else {
+      const same = myCls ? rows.filter((r) => fold(r.cls).replace(/\s/g, '') === myCls) : [];
+      hits = same.concat(rows.filter((r) => !same.includes(r)));
+      hint = same.length ? `Gợi ý: các bạn lớp ${u.cls} và các bạn vừa học gần đây` : 'Gợi ý: các bạn vừa học gần đây';
+    }
+    return json({ hint, users: hits.slice(0, 15).map((r) => ({ username: r.username, name: r.name, cls: r.cls, streak: alive(r.last_day, r.streak), rel: rel.get(r.id) || 'none' })) });
+  }
   if (m === 'POST' && path === 'friends/add') {
     const other = await DB.prepare('SELECT * FROM users WHERE username = ?').bind(normUser(body.username)).first();
     if (!other) return err('Không tìm thấy bạn có tên đăng nhập này.', 404);
