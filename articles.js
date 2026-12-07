@@ -837,5 +837,39 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "Thông tư 77/2026/TT-BGDĐT đưa ngành Trí tuệ nhân tạo vào danh mục đào tạo trình độ cao đẳng, trung cấp."
   }
+ },
+ {
+  "title": "“Chơi thử cho vui” – cái bẫy cờ bạc online rình học sinh 🎰",
+  "summary": "Học sinh bị rủ tải app, nhận quà in tên trang cá cược: nhận diện bẫy cờ bạc trực tuyến và cách tự bảo vệ mình.",
+  "body": "Một bạn rủ: “Tải app này chơi thử, nạp ít thôi, thắng là có tiền tiêu Tết!” Nghe vui tai, nhưng đó có thể là cửa vào một trang cờ bạc trực tuyến.\n\n**📌 Chuyện có thật, ngay tuổi học trò**\nĐầu tháng 12/2026, Công an TP Đà Nẵng cảnh báo một nhóm học sinh THPT rủ rê nhau tải ứng dụng, vào website đánh bạc và góp tiền chơi. Công an phường đã phải làm việc cùng phụ huynh và nhà trường.\n\n**📌 Mồi nhử khoác áo “quà tặng”**\nBáo Công an TP Đà Nẵng cũng ghi nhận chiêu mới: dụ học sinh tải game để nhận quà “miễn phí” như áo phông in tên, đường link trang cá cược. Kẻ xấu vừa thu thập họ tên, địa chỉ, số điện thoại, vừa biến chính các bạn thành “biển quảng cáo di động”.\n\n**📌 Vì sao nguy hiểm?**\n• Đánh bạc trực tuyến là vi phạm pháp luật, kể cả khi “chỉ chơi cho vui”.\n• Thông tin cá nhân lọt ra ngoài có thể bị dùng để lừa đảo tiếp.\n• Thua thì muốn gỡ, dễ sa vào nợ nần và mất tập trung học hành.\n\n**✅ Bạn có thể làm gì?**\n1. Không bấm link lạ, không cài ứng dụng không rõ nguồn gốc, dù là bạn thân gửi.\n2. Không đổi thông tin cá nhân lấy quà không rõ ai tặng.\n3. Không chia sẻ, quảng cáo hay mặc đồ in tên trang cá cược.\n4. Thấy quảng cáo, nhóm chat đáng ngờ: chụp lại và báo bố mẹ, thầy cô hoặc công an.\n5. Tự nghĩ trước – Hỏi AI sau: tự đặt câu hỏi “Ai được lợi nếu mình bấm vào?”, rồi mới nhờ Mầm hay AI phân tích giúp. Khi dùng AI để kiểm tra, nhớ khai báo với thầy cô nếu đưa vào bài tập.\n\n🌱 Thử ngay: Mở danh sách ứng dụng trên điện thoại, xóa những app bạn không nhớ đã cài từ đâu, và nhắc một người bạn cùng làm nhé!",
+  "category": "An toàn mạng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-07",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "VTV",
+    "url": "https://vtv.vn/canh-bao-tinh-trang-hoc-sinh-bi-loi-keo-danh-bac-truc-tuyen-100261206111254246.htm"
+   },
+   {
+    "name": "Báo Công an TP Đà Nẵng",
+    "url": "https://cadn.com.vn/canh-bao-thu-doan-dung-qua-tang-de-loi-keo-hoc-sinh-quang-cao-co-bac-truc-tuyen-post347346.html"
+   }
+  ],
+  "quiz": {
+   "q": "Một bạn tặng áo “miễn phí” in đường link trang cá cược, chỉ cần tải game và để lại địa chỉ. Bạn nên làm gì?",
+   "options": [
+    "Nhận áo vì quà miễn phí thì không mất gì",
+    "Từ chối, không cài app và báo bố mẹ, thầy cô",
+    "Nhận áo nhưng chỉ khai số điện thoại thôi"
+   ],
+   "ans": 1,
+   "explain": "Quà “miễn phí” là mồi nhử để lấy thông tin cá nhân và biến bạn thành người quảng cáo cờ bạc."
+  }
  }
 ];
