@@ -871,5 +871,35 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "Quà “miễn phí” là mồi nhử để lấy thông tin cá nhân và biến bạn thành người quảng cáo cờ bạc."
   }
+ },
+ {
+  "title": "Quán quân Olympia mách nhỏ: “đảo vai” với AI để học thật 🔄",
+  "summary": "Nhờ AI ra đề thay vì giải đề, giải thích được từng bước mới là hiểu: gợi ý dùng AI mà vẫn “học thật” từ quán quân Olympia 2010.",
+  "body": "Một quán quân Đường lên đỉnh Olympia sẽ khuyên học sinh dùng AI thế nào? Câu trả lời của anh Phan Minh Đức (quán quân năm thứ 10, 2010) chia sẻ với báo Tiền Phong khá bất ngờ: hãy “đảo vai” với AI!\n\n**📌 Nhờ AI ra đề, đừng nhờ AI giải đề**\nThay vì dán bài tập vào và chờ đáp án, bạn hãy đề nghị AI ra bài cho mình làm. Chỗ nào khó, AI giải thích thêm, còn phần suy nghĩ vẫn là của bạn. Đó mới là “học thật”.\n\n**📌 Giải thích được mới là hiểu**\nAnh Đức gợi ý một cách kiểm tra: học sinh tự trình bày bài làm, người nghe hỏi lại “Vì sao sai ở đây?”, “Vì sao từ bước A sang được bước B?”. Ai thật sự tự làm thì sẽ giải thích được.\n\n**📌 Mỗi bước đều cần lý do**\nĐặc biệt với môn Toán, mỗi bước biến đổi phải có căn cứ. Câu trả lời kiểu “em thấy thế” hay “cảm giác là đúng” thì chưa được tính.\n\n**📌 Hỏi sâu thêm một tầng**\nĐừng dừng ở “làm thế nào”. Hãy hỏi tiếp: vì sao bước này đúng, người ra đề muốn kiểm tra điều gì ở câu hỏi này?\n\n**✅ Bạn có thể làm gì?**\n1. Tự nghĩ trước – Hỏi AI sau: làm bài bằng sức mình rồi mới nhờ AI nhận xét.\n2. Thử câu lệnh: “Hãy ra cho mình 3 bài tập về … từ dễ đến khó, chưa cho đáp án.”\n3. Học xong, giảng lại cho bạn bè hoặc cho chính AI nghe, rồi nhờ AI đặt câu hỏi “vì sao” để vặn lại bạn.\n4. Với Lịch sử, hãy tự hỏi: “Vì sao sự kiện này xảy ra? Nó dẫn tới điều gì?” thay vì chỉ học thuộc mốc năm.\n5. Dùng AI thì khai báo: ghi rõ phần nào bạn đã hỏi AI khi nộp bài.\n\n🌱 Thử ngay: nhờ Mầm ra cho bạn một câu hỏi ôn tập, tự trả lời, rồi giải thích từng bước lập luận của mình!",
+  "category": "Góc kỹ năng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-09",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Tiền Phong",
+    "url": "https://tienphong.vn/quan-quan-olympia-2010-phan-minh-duc-goi-y-cach-dung-ai-ma-van-hoc-that-post1898160.tpo"
+   }
+  ],
+  "quiz": {
+   "q": "Theo gợi ý trong bài, cách “đảo vai” với AI để học thật là gì?",
+   "options": [
+    "Dán đề vào AI và chép lại đáp án thật nhanh",
+    "Nhờ AI ra bài cho mình làm, AI chỉ giải thích chỗ khó",
+    "Chỉ dùng AI để kiểm tra lỗi chính tả trong bài"
+   ],
+   "ans": 1,
+   "explain": "Khi AI ra đề và chỉ giải thích chỗ khó, phần suy nghĩ vẫn là của bạn – đó mới là “học thật”."
+  }
  }
 ];
