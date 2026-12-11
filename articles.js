@@ -901,5 +901,99 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "Khi AI ra đề và chỉ giải thích chỗ khó, phần suy nghĩ vẫn là của bạn – đó mới là “học thật”."
   }
+ },
+ {
+  "title": "Chiếm SIM, “mượn” khuôn mặt: chiêu lừa mới dịp cuối năm 📱",
+  "summary": "Bộ Công an cảnh báo thủ đoạn chiếm quyền SIM, dùng ảnh và video khuôn mặt để vượt xác thực, rút tiền. Nhận diện dấu hiệu và cách tự bảo vệ.",
+  "body": "Chỉ một đường link lạ và vài giây quay video khuôn mặt, kẻ gian có thể “mượn” luôn chiếc điện thoại của bạn để rút tiền. Nghe như phim, nhưng đây là cảnh báo có thật dịp cuối năm 2026!\n\n**📌 Cảnh báo mới từ Bộ Công an**\nNgày 8/12/2026, Cục Cảnh sát phòng, chống tội phạm sử dụng công nghệ cao (A05, Bộ Công an) cảnh báo thủ đoạn chiếm quyền SIM kết hợp vượt qua xác thực khuôn mặt. Tháng 12, sát Tết Dương lịch và Tết Nguyên đán, là lúc tội phạm mạng hoạt động mạnh nhất.\n\n**📌 Kẻ gian làm thế nào?**\n1. Dụ bạn bấm link lạ hoặc tải ứng dụng giả mạo ngân hàng, cơ quan nhà nước.\n2. Phần mềm độc hại theo dõi màn hình, đọc tin nhắn OTP, lấy mật khẩu.\n3. Chiếm quyền SIM, rồi dùng ảnh, video khuôn mặt nạn nhân (gom từ mạng xã hội hoặc các cuộc gọi lừa) để thử vượt qua bước xác thực khuôn mặt và rút tiền.\n\n**📌 Dấu hiệu cần để ý**\n• Điện thoại bỗng bị “đơ” màn hình.\n• SIM tự nhiên mất sóng.\n• Tài khoản xuất hiện giao dịch lạ.\n\n**✅ Bạn có thể làm gì?**\n• Chỉ cài ứng dụng từ Google Play hoặc App Store; không cấp quyền “Trợ năng” cho phần mềm lạ.\n• Không mở link lạ gửi qua tin nhắn, Zalo, Facebook, Telegram.\n• Giữ kín mã PIN SIM và mã OTP – kể cả với người tự xưng công an, thuế hay ngân hàng.\n• Không quay video khuôn mặt theo yêu cầu của người lạ; hạn chế đăng ảnh mặt rõ nét ở chế độ công khai.\n• Nếu thấy dấu hiệu bất thường: ngắt mạng, gọi tổng đài ngân hàng để khóa tài khoản và báo ngay cho bố mẹ, công an gần nhất.\n• Đúng tinh thần “Tự nghĩ trước – Hỏi AI sau”: gặp tin nhắn đáng ngờ, hãy tự dừng lại xem xét trước, rồi mới hỏi Mầm hoặc người lớn để kiểm chứng.\n\n🌱 Thử ngay: Tối nay, cùng bố mẹ kiểm tra lại các ứng dụng trên điện thoại và xóa những app không rõ nguồn gốc nhé!",
+  "category": "An toàn mạng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-10",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "HTV",
+    "url": "https://htv.vn/bo-cong-an-canh-bao-chiem-quyen-sim-be-khoa-sinh-trac-hoc-22226120812342114.htm"
+   }
+  ],
+  "quiz": {
+   "q": "Khi người lạ tự xưng công an, ngân hàng yêu cầu bạn quay video khuôn mặt, bạn nên làm gì?",
+   "options": [
+    "Quay ngay để hợp tác cho nhanh",
+    "Gửi kèm mã OTP để họ xác minh",
+    "Từ chối và báo cho bố mẹ, gọi tổng đài chính thức"
+   ],
+   "ans": 2,
+   "explain": "Bài viết khuyên không quay video khuôn mặt theo yêu cầu người lạ vì kẻ gian có thể dùng nó để vượt xác thực và rút tiền."
+  }
+ },
+ {
+  "title": "Thi sáng tạo AI toàn quốc: làm sản phẩm thật, hiểu thật từng dòng 🏆",
+  "summary": "Lần đầu có Cuộc thi Sáng tạo trẻ quốc gia về AI cho học sinh THCS, THPT. Bí quyết của các đội: giải bài toán thật và hiểu thật sản phẩm của mình.",
+  "body": "Làm một ứng dụng AI giúp người bệnh “gõ chữ bằng mắt” chỉ với camera điện thoại – nghe như phim khoa học viễn tưởng, nhưng đó là sản phẩm của ba bạn học sinh lớp 12 đấy! 👀\n\n**📌 Sân chơi AI lần đầu tiên dành cho học sinh**\nNăm 2026, Trung ương Đoàn lần đầu tổ chức Cuộc thi Sáng tạo trẻ quốc gia về trí tuệ nhân tạo. Vòng loại có 359 đội với 839 thí sinh từ 31/34 tỉnh, thành, chia ba bảng: THCS, THPT và sinh viên. Sau vòng khu vực, 43 đội xuất sắc nhất vào chung kết tại Hà Nội ngày 27–28/11.\n\n**📌 6 giờ hackathon và màn “bảo vệ” trước giám khảo**\nChung kết là hackathon kéo dài 6 giờ liên tục: các đội hoàn thiện sản phẩm rồi thuyết trình, trả lời câu hỏi của hội đồng. Điều đáng chú ý: ban tổ chức có vòng phỏng vấn chuyên môn để kiểm tra xem thí sinh có thật sự hiểu và làm chủ sản phẩm hay không. Nghĩa là nhờ máy làm hộ thì rất khó qua được!\n\n**📌 Ý tưởng xuất phát từ cuộc sống**\nGiải Nhất bảng THPT thuộc về đội AI4Youth (THPT Chuyên Lê Quý Đôn, Đà Nẵng). Đội Hải Phòng đạt giải Nhì với EYEAI: dùng camera thường nhận diện cái chớp mắt để người khó cử động có thể gõ chữ, nhắn tin, gửi vị trí hay gọi cứu trợ. Nhóm còn cho 200 người dân dùng thử, hơn 93% đánh giá hữu ích.\n\n**✅ Bạn có thể làm gì?**\n• Bắt đầu từ một khó khăn có thật quanh mình, chưa cần nghĩ ngay đến công nghệ.\n• “Tự nghĩ trước – Hỏi AI sau”: tự phác ý tưởng, rồi mới nhờ AI góp ý, chỉ ra điểm yếu.\n• Hiểu được từng phần mình làm, vì giám khảo (và thầy cô) sẽ hỏi “Vì sao em chọn cách này?”.\n• “Dùng AI thì khai báo”: ghi rõ phần nào AI hỗ trợ trong hồ sơ dự án.\n\n🌱 Thử ngay: Viết ra 1 vấn đề nhỏ ở trường mà bạn muốn giải quyết, rồi hỏi Mầm: “Hãy đặt cho mình 5 câu hỏi để làm rõ vấn đề này” – đừng xin lời giải vội nhé!",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-10",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Tiền Phong",
+    "url": "https://tienphong.vn/lan-dau-tien-tu-doan-to-chuc-cuoc-thi-sang-tao-tre-quoc-gia-ve-ai-post1898468.tpo"
+   },
+   {
+    "name": "Báo Hải Phòng",
+    "url": "https://baohaiphong.vn/hoc-sinh-fpt-school-hai-phong-gianh-giai-nhi-cuoc-thi-sang-tao-tre-quoc-gia-ve-ai-2026-560134.html"
+   }
+  ],
+  "quiz": {
+   "q": "Ở vòng phỏng vấn chuyên môn, ban tổ chức muốn kiểm tra điều gì ở thí sinh?",
+   "options": [
+    "Thí sinh dùng máy tính đắt tiền đến mức nào",
+    "Thí sinh có thật sự hiểu và làm chủ sản phẩm của mình không",
+    "Thí sinh có thuộc lòng tên các phần mềm AI không"
+   ],
+   "ans": 1,
+   "explain": "Bài viết cho biết vòng phỏng vấn nhằm xác minh thí sinh hiểu và làm chủ sản phẩm, nên nhờ máy làm hộ thì khó qua."
+  }
+ },
+ {
+  "title": "Học sinh giỏi Hà Nội làm chủ AI: hỏi gợi ý, tự giải lấy 🧑‍🎓",
+  "summary": "Bốn học sinh lớp 12 đội tuyển học sinh giỏi quốc gia ở Hà Nội chia sẻ cách dùng AI như người bạn đồng hành: xin gợi ý, tự giải và luôn kiểm chứng.",
+  "body": "Học sinh đội tuyển học sinh giỏi quốc gia có dùng AI không? Có đấy – nhưng cách các bạn ấy dùng có thể khiến bạn bất ngờ! 🤔\n\n**📌 Hỏi hướng đi, tự giải lấy**\nBốn học sinh lớp 12 ở Hà Nội đang ôn thi học sinh giỏi quốc gia các môn Tin, Vật lí và Văn vừa chia sẻ “bí kíp” làm chủ AI. Một bạn đội Tin kể đã dùng AI khoảng một năm: gặp bài khó thì hỏi AI gợi ý ý tưởng, cách tiếp cận, rồi tự mình giải và luôn kiểm tra lại câu trả lời của máy.\n\n**📌 Mỗi môn một cách dùng**\nVới Toán, Lí, Hoá, các bạn nhờ AI tìm và tóm tắt kiến thức nhanh, nhưng vẫn chú trọng logic và tự giải thích từng bước. Với môn xã hội, các bạn dè dặt hơn vì câu trả lời của AI đôi khi cứng nhắc, khó kiểm chứng – nên cần đặt vào bối cảnh, đối chiếu nhiều tài liệu và tự hình thành quan điểm riêng.\n\n**📌 Nỗi lo “mất giọng văn”**\nBạn nữ đội Văn chỉ nhờ AI tìm tài liệu, từ khoá, nguồn tham khảo. Bạn lo rằng nếu lạm dụng, khả năng lập luận và phản xạ sẽ yếu đi, còn bài viết theo “khuôn mẫu” của AI sẽ xoá mất cá tính của người viết.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: thử giải 10–15 phút rồi mới xin gợi ý, không xin đáp án.\n• Viết câu lệnh rõ ràng: nói rõ bạn đang học gì, vướng ở đâu, muốn AI gợi ý từng bước.\n• Kiểm chứng mọi câu trả lời, nhất là với Sử, Địa, Văn: đối chiếu sách giáo khoa và nguồn tin cậy.\n• Dùng AI thì khai báo: ghi rõ phần nào có AI hỗ trợ khi nộp bài.\n\n🌱 Thử ngay: chọn một bài tập khó tuần này, tự làm trước, rồi nhờ Mầm đặt cho bạn 3 câu hỏi gợi mở thay vì cho lời giải!",
+  "category": "Góc kỹ năng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-11",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Doanh nghiệp & Cuộc sống (theo Người Đưa Tin)",
+    "url": "https://doanhnghiepcuocsong.vn/hoc-sinh-gioi-ha-noi-chia-se-ve-cach-lam-chu-ai-trong-hoc-tap-a287733.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài viết, các bạn học sinh giỏi dùng AI thế nào khi gặp bài khó?",
+   "options": [
+    "Chép nguyên lời giải AI đưa ra để tiết kiệm thời gian",
+    "Không bao giờ dùng AI vì sợ bị phát hiện",
+    "Hỏi AI gợi ý hướng đi, rồi tự giải và kiểm tra lại"
+   ],
+   "ans": 2,
+   "explain": "Các bạn coi AI là người bạn đồng hành: xin ý tưởng, tự giải lấy và luôn kiểm chứng câu trả lời của máy."
+  }
  }
 ];
