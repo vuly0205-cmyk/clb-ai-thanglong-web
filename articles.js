@@ -995,5 +995,35 @@ window.CLB_ARTICLES=[
    "ans": 2,
    "explain": "Các bạn coi AI là người bạn đồng hành: xin ý tưởng, tự giải lấy và luôn kiểm chứng câu trả lời của máy."
   }
+ },
+ {
+  "title": "Sáng tác nhạc cùng AI: bài hay, nhưng ai mới là tác giả? 🎵",
+  "summary": "Cuộc thi sáng tác ca khúc cùng AI cho học sinh, sinh viên chấm cả ý thức bản quyền. AI hỗ trợ, nhưng ý tưởng và cảm xúc phải là của bạn!",
+  "body": "Một bài hát được AI hỗ trợ phối nhạc, làm giai điệu – vậy ai mới là “tác giả”? Câu hỏi này vừa được học sinh, sinh viên trả lời bằng chính sản phẩm của mình! 🎶\n\n**📌 Cuộc thi sáng tác ca khúc cùng AI**\nTrường Đại học Thủ Dầu Một vừa tổ chức cuộc thi sáng tác ca khúc “AI – Âm nhạc và quyền tác giả”, dành cho học sinh THPT (bảng A) và sinh viên (bảng B). Ban tổ chức nhận 112 tác phẩm từ 28 trường THPT và 8 trường đại học, cao đẳng; 10 đội vào chung kết. Giải Nhất bảng THPT thuộc về nhóm học sinh với ca khúc “Make It Ours”.\n\n**📌 Giám khảo chấm cả “ý thức bản quyền”**\nĐiều thú vị: bài dự thi không chỉ được chấm về giai điệu hay khả năng trình diễn. Giám khảo còn xem xét mức độ ứng dụng AI, trách nhiệm sáng tạo và hiểu biết về quyền tác giả. Nhiều đội dùng AI để tạo đoạn nhạc tương phản, kết hợp nhạc cụ truyền thống với rap, pop.\n\n**📌 AI mở rộng, con người quyết định**\nCác chuyên gia nhắn nhủ: AI giúp mở rộng cách thể hiện, nhưng ý tưởng, cảm xúc và quyết định sáng tạo vẫn phải thuộc về con người. Người sáng tác cần hiểu dữ liệu AI lấy từ đâu, mình có được phép dùng hay không và tác phẩm có thật sự là của mình.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: tự viết ý tưởng, vài câu lời hoặc dàn ý trước, rồi mới nhờ AI gợi ý phối khí, vần điệu.\n• Dùng AI thì khai báo: ghi rõ phần nào do AI hỗ trợ khi nộp bài, đăng mạng hay đi thi.\n• Không nhờ AI “nhái” giọng ca sĩ hay chép giai điệu bài hát có sẵn của người khác.\n• Đọc điều khoản của công cụ AI để biết sản phẩm được dùng vào việc gì.\n\n🌱 Thử ngay: viết 4 câu thơ về mái trường của bạn, rồi hỏi Mầm: “Gợi ý giúp mình cách phổ nhạc nhưng đừng sửa lời của mình nhé!”",
+  "category": "Góc kiến thức",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-11",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Giáo dục Việt Nam",
+    "url": "https://giaoduc.net.vn/hoc-sinh-sinh-vien-tranh-tai-sang-tac-ca-khuc-bang-tri-tue-nhan-tao-post264511.gd"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài viết, khi sáng tác cùng AI, điều gì vẫn phải thuộc về con người?",
+   "options": [
+    "Toàn bộ việc phối nhạc và hòa âm",
+    "Ý tưởng, cảm xúc và quyết định sáng tạo",
+    "Việc chọn công cụ AI đắt tiền nhất"
+   ],
+   "ans": 1,
+   "explain": "Các chuyên gia nhấn mạnh AI chỉ mở rộng cách thể hiện, còn ý tưởng, cảm xúc và quyết định sáng tạo là của người sáng tác."
+  }
  }
 ];
