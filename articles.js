@@ -1025,5 +1025,39 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "Các chuyên gia nhấn mạnh AI chỉ mở rộng cách thể hiện, còn ý tưởng, cảm xúc và quyết định sáng tạo là của người sáng tác."
   }
+ },
+ {
+  "title": "Dùng AI cho tử tế: AI càng giỏi, mình càng phải tỉnh táo 🤝",
+  "summary": "Một hội thảo về AI ngày 8/12 chỉ ra những “vùng xám” khi dùng AI. Chúng mình cùng tìm hiểu cách dùng AI vừa thông minh, vừa tử tế nhé!",
+  "body": "Chỉ cần vài câu lệnh, AI đã viết được bài, vẽ được tranh, thậm chí bắt chước khuôn mặt và giọng nói của một người. Vậy khi AI giỏi đến thế, điều gì cần giữ lại ở chính chúng mình? 🤔\n\n**📌 “Vùng xám” là gì?**\nNgày 8/12/2026, Hiệp hội An ninh mạng quốc gia tổ chức hội thảo “Giữ điều tử tế trong thế giới AI”. Các chuyên gia cho rằng công nghệ đang chạy nhanh hơn ý thức của người dùng và các quy định, tạo ra những “vùng xám”: thật hay giả, có nên tin không, dữ liệu của ai, và ai chịu trách nhiệm khi có sai sót.\n\n**📌 Học sinh phổ thông dễ bị ảnh hưởng nhất**\nGS.TSKH Hồ Tú Bảo nhận định học sinh cấp 3 là nhóm chịu rủi ro lớn nhất, vì các bạn đang trong giai đoạn rèn khả năng suy luận. Nếu để AI làm hộ, bạn sẽ bỏ qua đúng phần luyện tập giúp mình giỏi lên, lại chưa đủ kiến thức để biết câu trả lời của AI đúng hay sai.\n\n**📌 Viết hay chưa chắc đã đúng**\nChuyên gia an ninh mạng lưu ý: AI có thể viết rất thuyết phục ngay cả khi thông tin sai, trong khi người dùng lại ít kiểm tra nguồn. Một luật sư của Hiệp hội cũng nhấn mạnh: không thể đổ lỗi cho AI để né trách nhiệm, người dùng phải chịu trách nhiệm với những gì mình tạo ra và chia sẻ.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: đọc kĩ đề, tự thử giải rồi mới đối chiếu với AI.\n• Không dùng AI để ghép mặt, giả giọng, chế ảnh trêu chọc bạn bè hay thầy cô.\n• Thấy video, đoạn ghi âm “gây sốc”? Kiểm tra nguồn trước khi bấm chia sẻ.\n• Dùng AI thì khai báo: ghi rõ phần nào có AI hỗ trợ trong bài làm, sản phẩm của bạn.\n\n🌱 Thử ngay: viết ra 3 “luật tử tế khi dùng AI” của riêng bạn, rồi hỏi Mầm xem có nên bổ sung điều gì không nhé!",
+  "category": "Góc kiến thức",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-12",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Dân trí",
+    "url": "https://dantri.com.vn/cong-nghe/van-nan-ai-doc-de-cho-ngay-loi-giai-hoc-sinh-bo-ngang-tu-tu-duy-giai-bai-20261208162820637.htm"
+   },
+   {
+    "name": "Báo Văn hóa",
+    "url": "https://baovanhoa.vn/giu-dieu-tu-te-trong-the-gioi-ai.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài viết, khi thấy một video “gây sốc” trên mạng, bạn nên làm gì?",
+   "options": [
+    "Chia sẻ ngay để mọi người cùng biết",
+    "Kiểm tra nguồn trước khi chia sẻ",
+    "Nhờ AI ghép thêm hiệu ứng cho vui"
+   ],
+   "ans": 1,
+   "explain": "AI có thể tạo nội dung giả rất thuyết phục, nên cần kiểm tra nguồn trước khi chia sẻ để không lan truyền tin giả."
+  }
  }
 ];
