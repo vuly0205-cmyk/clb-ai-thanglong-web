@@ -1,4 +1,4 @@
-/* Trang chủ "/": chèn v9.js + v10.js + v11.js + v12.js (chuông thông báo), đổi tên hiển thị "Thăng Long" → "Trường T", và đếm lượt truy cập (ẩn danh) */
+/* Trang chủ "/": chèn v9.js + v10.js + v11.js + v12.js (chuông thông báo) + assets/v13.js (Ngôi nhà Mầm), đổi tên hiển thị "Thăng Long" → "Trường T", và đếm lượt truy cập (ẩn danh) */
 const PAIRS = [['Kiên trì 5, 10, 15 ngày để nhận quà! 🎁', '<b>7 ngày</b> nhận giấy khen 🏅 · <b>10 ngày</b> được tuyên dương trước CLB 📣 · <b>15 ngày</b> nhận phần thưởng lớn 🏆'], ['CLB AI Thăng Long – Trường THCS&amp;THPT Thăng Long', 'CLB AI Trường T'], ['Trường THCS&amp;THPT Thăng Long', 'Trường T'], ['Trường THCS&THPT Thăng Long', 'Trường T'], ['THĂNG LONG', 'TRƯỜNG T'], ['Thăng Long', 'Trường T']];
 const today = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
 async function countVisit(env, request) {
@@ -24,7 +24,7 @@ export async function onRequestGet({ request, env, next, waitUntil }) {
   try { waitUntil(countVisit(env, request).catch(() => {})); } catch (_) {}
   let html = await res.text();
   PAIRS.forEach(([a, b]) => { html = html.split(a).join(b); });
-  if (!html.includes('v9.js')) html = html.replace('<script src="articles.js"></script>', '<script src="articles.js"></script>\n<script src="v9.js?v=2"></script>\n<script src="v10.js?v=1"></script>\n<script src="v11.js?v=1"></script>\n<script src="v12.js?v=1"></script>');
+  if (!html.includes('v9.js')) html = html.replace('<script src="articles.js"></script>', '<script src="articles.js"></script>\n<script src="v9.js?v=2"></script>\n<script src="v10.js?v=1"></script>\n<script src="v11.js?v=1"></script>\n<script src="v12.js?v=1"></script>\n<script src="assets/v13.js?v=1"></script>');
   const headers = new Headers(res.headers); headers.delete('content-length'); headers.set('cache-control', 'no-cache');
   return new Response(html, { status: res.status, headers });
 }
