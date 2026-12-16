@@ -1243,5 +1243,35 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "Thầy Quý yêu cầu khai báo minh bạch phần do học sinh làm và phần AI can thiệp, và đây là căn cứ quan trọng khi chấm."
   }
+ },
+ {
+  "title": "Săn vé Tết giá rẻ trên mạng: coi chừng vé “ảo”, mất tiền thật 🎫",
+  "summary": "Cuối năm, kẻ gian lập trang nhái nhà xe, hãng bay để bán vé Tết “giá hời”. Nhận diện dấu hiệu lừa và cách mua vé an toàn cho cả nhà.",
+  "body": "Tết sắp đến, nhà bạn đã có vé về quê chưa? Cuối năm cũng là mùa kẻ gian rải bẫy “vé giá rẻ” khắp mạng xã hội – mà nhiều bạn học sinh lại đang là người giúp bố mẹ tìm vé online đấy!\n\n**📌 Kẻ gian giăng bẫy thế nào?**\nTheo cảnh báo của cơ quan công an được Báo Lào Cai đưa tin ngày 14/12/2026, kẻ gian lập website, fanpage nhái tên, logo, hình ảnh của các hãng xe, tàu, máy bay uy tín, kèm lịch chạy, bảng giá và cả “đánh giá khách hàng” giả. Chúng quảng cáo vé rẻ bất thường, hoặc vẫn “còn chỗ” cho chuyến đã hết vé, rồi giục chuyển tiền thật nhanh để “giữ chỗ”.\n\n**📌 Chuyển tiền xong thì sao?**\nNạn nhân có thể chỉ nhận về ảnh vé không có giá trị, bị đòi thêm phí, hoặc bị chặn liên lạc luôn. Lưu ý: có mã đặt chỗ chưa chắc vé đã được xuất. Một chiêu khác là giả danh công đoàn, công ty, nhà xe để “tặng vé miễn phí”, rồi xin tiền cọc, thông tin ngân hàng hay mã OTP.\n\n**📌 Dấu hiệu cần dừng lại ngay**\n• Giá rẻ bất thường, giục chuyển khoản gấp.\n• Tài khoản mạng xã hội mới lập, hay đổi tên.\n• Tên chủ tài khoản nhận tiền không khớp với người bán.\n• Bị hỏi mã OTP hoặc mật khẩu.\n\n**✅ Bạn có thể làm gì?**\n1. Mua vé qua kênh chính thức của hãng hoặc đại lý đã kiểm chứng; kiểm tra lại tên hành khách, ngày, tuyến trực tiếp với hãng.\n2. Không đăng ảnh vé hay mã đặt chỗ lên mạng; không bao giờ đưa mã OTP cho ai.\n3. Lỡ bị lừa: dừng giao dịch, báo ngân hàng qua kênh chính thức, lưu lại tin nhắn, số điện thoại, đường link, biên lai để trình báo công an. Ai hứa “lấy lại tiền” nhưng đòi phí thì thường là cú lừa thứ hai.\n4. “Tự nghĩ trước – Hỏi AI sau”: tự soát các dấu hiệu trên trước, rồi mới nhờ Mầm hoặc AI phân tích thêm. Nhưng AI không thay được một cuộc gọi tới tổng đài chính thức của hãng để xác minh nhé!\n\n🌱 Thử ngay: Cùng bố mẹ lập “danh sách kênh mua vé chính thức” của nhà xe, hãng tàu, hãng bay mà gia đình hay đi, dán lên tủ lạnh trước Tết!",
+  "category": "An toàn mạng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-16",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/canh-bao-lua-dao-khi-mua-ve-tau-xe-may-bay-dip-tet-2027-post917063.html"
+   }
+  ],
+  "quiz": {
+   "q": "Có người nhắn “tặng vé Tết miễn phí” nhưng xin tiền cọc và mã OTP. Theo bài, bạn nên làm gì?",
+   "options": [
+    "Gửi mã OTP, vì vé miễn phí thì chẳng mất gì",
+    "Từ chối: không đưa OTP hay tiền cọc cho người lạ",
+    "Chuyển một khoản cọc nhỏ để thử xem thật hay giả"
+   ],
+   "ans": 1,
+   "explain": "Bài nêu rõ: xin tiền cọc, thông tin ngân hàng hay mã OTP là dấu hiệu lừa đảo, không bao giờ đưa OTP cho ai."
+  }
  }
 ];
