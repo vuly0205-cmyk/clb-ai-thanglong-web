@@ -1273,5 +1273,249 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "Bài nêu rõ: xin tiền cọc, thông tin ngân hàng hay mã OTP là dấu hiệu lừa đảo, không bao giờ đưa OTP cho ai."
   }
+ },
+ {
+  "title": "94% học sinh dùng AI để học: bài tập về nhà còn là của bạn? 📚",
+  "summary": "Khảo sát PISA cho thấy gần như học sinh nào cũng dùng AI để học. Làm sao để AI là gia sư, không phải “người làm hộ”?",
+  "body": "Theo khảo sát PISA mà Bộ GD&ĐT công bố tháng 9/2026, có tới 94% học sinh THCS tham gia cho biết đã dùng chatbot AI để học. Vậy “bài tập về nhà” còn là của ai: của bạn hay của AI? 🤔\n\n**📌 Con số đáng suy nghĩ**\nKhảo sát với khoảng 7.500 học sinh từ 194 trường THCS cho thấy: 86% dùng AI để tóm tắt văn bản, 88% dùng để soạn nháp bài viết. Thế nhưng chỉ khoảng 70% nói rằng mình từng được hướng dẫn cách đánh giá nội dung do AI tạo ra. Nghĩa là nhiều bạn dùng AI rất nhiều, nhưng chưa chắc đã biết khi nào AI đúng, khi nào AI sai.\n\n**📌 Phụ huynh lo, thầy cô cũng nhận ra**\nNhiều phụ huynh lo con “ôm máy” cả tối để lấy lời giải nhanh. Thầy cô dạy Văn cũng nhận ra những bài viết trau chuốt bất thường so với sức học của học sinh. Vì vậy, nhiều thầy cô chuyển sang kiểm tra bằng hỏi đáp trực tiếp, thuyết trình, tranh luận – chép đáp án từ AI sẽ khó “qua mặt”.\n\n**📌 Không cấm, nhưng phải dùng đúng**\nCác nhà giáo dục đều cho rằng cấm AI là không thực tế. Điều quan trọng là học cách đặt câu hỏi hay, kiểm chứng thông tin và chịu trách nhiệm với bài làm của mình. Hà Nội đã yêu cầu học sinh khai báo trung thực mục đích và phạm vi dùng AI trong bài làm. Từ năm học 2026–2027, học sinh phổ thông cả nước cũng được học về AI.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: làm bài trong 15 phút đầu, chỗ nào bí mới hỏi AI giải thích, không xin đáp án.\n• Sau khi hỏi, gập máy lại và tự viết lại lời giải bằng lời của mình.\n• Kiểm chứng: đối chiếu với sách giáo khoa hoặc hỏi thầy cô khi AI trả lời “nghe hay quá”.\n• Dùng AI thì khai báo: ghi rõ bạn đã nhờ AI làm phần nào.\n\n🌱 Thử ngay: tối nay chọn 1 bài tập khó, tự làm trước, rồi nhờ Mầm chỉ ra chỗ bạn còn vướng thay vì đưa lời giải!",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-17",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Tiền Phong",
+    "url": "https://tienphong.vn/con-om-may-tinh-ca-toi-phu-huynh-lo-qua-le-thuoc-ai-post1890191.tpo"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài viết, cách dùng AI nào giúp bài tập về nhà vẫn thật sự là của bạn?",
+   "options": [
+    "Chụp đề gửi AI rồi chép nguyên lời giải",
+    "Tự làm trước, chỗ bí mới nhờ AI giải thích và khai báo khi dùng",
+    "Không bao giờ dùng AI vì AI luôn sai"
+   ],
+   "ans": 1,
+   "explain": "Bài viết khuyên “Tự nghĩ trước – Hỏi AI sau”, nhờ AI giải thích chứ không xin đáp án, và khai báo trung thực khi dùng."
+  }
+ },
+ {
+  "title": "Hai sân chơi STEM, AI và Toán tiếng Anh: làm thật, hiểu thật 🤖",
+  "summary": "Cuộc thi VSAR (STEM, AI, Robotics) và AIMO (Toán bằng tiếng Anh) vừa phát động cho học sinh cả nước. Luật chơi đề cao làm thật, hiểu thật.",
+  "body": "Bạn mê lắp robot, phóng tên lửa nước hay thích giải Toán bằng tiếng Anh? Giữa tháng 12/2026, hai sân chơi toàn quốc vừa được phát động, và vòng trường đã có thể bắt đầu ngay từ bây giờ! 🚀\n\n**📌 VSAR: STEM, AI và Robotics cho học sinh lớp 1–12**\nCuộc thi Vô địch Quốc gia STEM, AI và Robotics (VSAR) do Báo Tiền Phong, Hội đồng Đội Trung ương, Đại học Bách khoa Hà Nội và Trung tâm Đổi mới sáng tạo Quốc gia tổ chức. Chủ đề mùa này là “Năng lượng cho tương lai”, gồm 13 nội dung thi thuộc 4 nhóm: robot, tên lửa nước, thiết bị bay (drone) và lập trình/AI. Vòng trường, cụm thi diễn ra từ tháng 12/2026 đến tháng 2/2027, vòng tỉnh từ tháng 1 đến tháng 3/2027, chung kết dự kiến tháng 5/2027 tại Hà Nội.\n\n**📌 Luật chơi “trung thực”: phải giải thích được sản phẩm của mình**\nĐiểm chúng mình thấy rất hay: các đội phải lưu lại bản vẽ, các phiên bản thiết kế, mã nguồn hoặc nhật ký thử nghiệm. Ban tổ chức có thể yêu cầu chạy lại hoặc giải thích sản phẩm. Nghĩa là nếu nhờ AI viết hộ toàn bộ mà không hiểu, bạn sẽ rất khó “qua cửa”.\n\n**📌 AIMO: thi Toán hoàn toàn bằng tiếng Anh**\nĐấu trường Toán học châu Á (AIMO) dành cho học sinh lớp 2–12, tham gia tự nguyện, xếp giải theo từng khối lớp. Vòng trải nghiệm gồm 6 thử thách trực tuyến, kéo dài đến 31/1/2027; vòng toàn quốc dự kiến thi trực tiếp vào tháng 4/2027. Đây là dịp tốt để làm quen thuật ngữ Toán tiếng Anh và rèn cách đọc đề, lập luận.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: tự phác ý tưởng, tự viết đoạn code đầu tiên; bí chỗ nào mới nhờ AI giải thích chỗ đó.\n• Lập “nhật ký dự án”: ghi ngày, việc đã làm, lần thử nào hỏng và vì sao. Đây chính là bằng chứng bạn làm thật.\n• Dùng AI thì khai báo: ghi rõ phần nào có AI hỗ trợ và bạn đã kiểm tra lại ra sao.\n• Học Toán tiếng Anh: nhờ AI giải nghĩa thuật ngữ, nhưng tự giải bài trước rồi mới so đáp án.\n• Hỏi thầy cô phụ trách để biết trường mình đăng kí thế nào nhé!\n\n🌱 Thử ngay: Mở một cuốn sổ nhỏ, đặt tên “Nhật ký sáng tạo” và ghi ý tưởng đầu tiên của bạn cho chủ đề “Năng lượng cho tương lai”. Bí ý tưởng? Hỏi Mầm gợi ý câu hỏi, đừng xin đáp án! 💡",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-17",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Tin tức (TTXVN)",
+    "url": "https://baotintuc.vn/phat-dong-hai-cuoc-thi-toan-quoc-ve-stem-tri-tue-nhan-tao-va-toan-hoc-bang-tieng-anh-cho-hoc-sinh-post1411212.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài viết, cuộc thi VSAR yêu cầu các đội làm gì để chứng minh sản phẩm do mình làm thật?",
+   "options": [
+    "Chỉ cần nộp video sản phẩm chạy đẹp",
+    "Nhờ AI viết toàn bộ mã nguồn cho nhanh",
+    "Lưu bản vẽ, mã nguồn, nhật ký thử nghiệm và sẵn sàng giải thích"
+   ],
+   "ans": 2,
+   "explain": "Bài viết nêu các đội phải lưu bản vẽ, phiên bản thiết kế, mã nguồn hoặc nhật ký thử nghiệm, và có thể bị yêu cầu chạy lại, giải thích."
+  }
+ },
+ {
+  "title": "Ảnh AI “tái hiện” lịch sử: sinh động nhưng phải soi kỹ 🖼️",
+  "summary": "Thầy cô vùng cao Lai Châu dùng hình ảnh AI làm giờ Lịch sử sinh động hơn. Nhưng ảnh AI chỉ để minh họa – chi tiết nào cũng cần đối chiếu với tư liệu chính thống.",
+  "body": "Một bức ảnh vua quan thời xưa, một đoạn video trận đánh dựng bằng AI… nhìn rất “như thật”. Nhưng thật đến đâu mới là câu hỏi đáng giá!\n\n**📌 Giờ Lịch sử ở vùng cao có thêm “trợ giảng” AI**\nTheo Báo Giáo dục & Thời đại, một số thầy cô dạy Lịch sử ở vùng cao Lai Châu đã dùng AI để tìm ý tưởng, tạo hình ảnh, video tái hiện bối cảnh, nhân vật, trang phục gắn với bài học. Học sinh chú ý hơn, nhiều bạn ít phát biểu cũng mạnh dạn trao đổi khi thầy cô đặt câu hỏi từ hình ảnh.\n\n**📌 Mục tiêu bài học đi trước, AI đi sau**\nĐiều chúng mình thấy hay nhất: thầy cô xác định mục tiêu tiết học trước, rồi mới xem AI giúp được phần nào. AI chỉ là công cụ hỗ trợ, người dạy vẫn làm chủ bài giảng, và không lạm dụng công nghệ.\n\n**📌 Ảnh AI chỉ để minh họa, không phải tư liệu gốc**\nThầy cô nhấn mạnh phải kiểm tra kỹ nhân vật, sự kiện, thời gian, địa điểm. Nội dung do AI tạo ra không thay thế sách giáo khoa hay tư liệu lịch sử chính thống. AI có thể vẽ nhầm trang phục, kiến trúc hay vũ khí của thời khác mà nhìn vẫn rất thuyết phục.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: đọc kỹ bài trong sách, ghi ra 3 chi tiết quan trọng (thời gian, địa điểm, nhân vật) trước khi nhờ AI minh họa.\n• Soi ảnh AI như một nhà sử học: đối chiếu trang phục, công trình, đồ vật với sách giáo khoa hoặc tư liệu bảo tàng.\n• Dùng AI thì khai báo: ghi rõ “Ảnh minh họa do AI tạo” khi đưa vào bài thuyết trình hay sản phẩm học tập.\n• Thấy chỗ nghi ngờ? Hỏi thầy cô hoặc hỏi Mầm để được gợi ý cách tìm nguồn chính thống.\n\n🌱 Thử ngay: chọn một sự kiện trong bài Lịch sử tuần này, nhờ AI vẽ minh họa, rồi tìm ra ít nhất 1 chi tiết cần sửa so với sách giáo khoa!",
+  "category": "Góc kỹ năng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-18",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Giáo dục & Thời đại (Giáo dục Thủ đô)",
+    "url": "https://giaoducthudo.giaoducthoidai.vn/dua-ai-vao-gio-lich-su-o-vung-cao-lai-chau-222362.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài viết, nên dùng hình ảnh lịch sử do AI tạo ra như thế nào?",
+   "options": [
+    "Dùng thay sách giáo khoa vì ảnh AI sinh động hơn",
+    "Chỉ để minh họa, và kiểm tra kỹ với tư liệu chính thống",
+    "Tin ngay nếu bức ảnh trông thật và đẹp"
+   ],
+   "ans": 1,
+   "explain": "Ảnh AI có thể sai chi tiết, nên chỉ dùng minh họa và phải đối chiếu nhân vật, sự kiện, thời gian với nguồn chính thống."
+  }
+ },
+ {
+  "title": "Nhân vật AI kể chuyện thương tâm để bán hàng: cẩn thận lòng tốt bị lợi dụng 🎭",
+  "summary": "Một “cậu bé” do AI tạo ra kể chuyện cảm động để dụ người xem mua hàng giá cao. Cùng học cách nhận diện và giúp ông bà, bố mẹ tránh bẫy.",
+  "body": "Một cậu bé mặc đồng phục kể chuyện bị bắt nạt, nhờ mọi người mua hàng giúp bố… và hàng nghìn người thương cảm đặt mua. Chỉ có điều: cậu bé ấy không hề tồn tại!\n\n**📌 “Cậu bé” do AI tạo ra, câu chuyện cũng dựng sẵn**\nTheo Báo Tiền Phong, trên mạng video ngắn ở Trung Quốc từng nổi lên một nhân vật thiếu niên tên “Xiaohai” hoàn toàn do AI tạo ra. Các video kể chuyện thương tâm như không có tiền học phí, bị bạn bè bỏ rơi, rồi mời người xem mua mỹ phẩm, thực phẩm chức năng, đồ gia dụng với giá cao hơn thị trường nhiều. Chủ đề này đạt hơn 620 triệu lượt xem.\n\n**📌 Người lớn tuổi dễ “mắc bẫy” nhất**\nNạn nhân chủ yếu là phụ nữ trung niên và cao tuổi. Chuyên gia giải thích: cảm giác thân quen, gần gũi khiến người lớn tuổi ít nghi ngờ và ít kiểm chứng. Có cụ bà 79 tuổi còn định một mình đi tàu thật xa để gặp “cháu trai” ảo, may được công an kịp thời ngăn lại. Hiện phần lớn video của nhân vật này đã bị gỡ.\n\n**📌 Chiêu cũ, công cụ mới**\nLợi dụng lòng tốt để bán hàng, xin tiền không phải chuyện mới. Điểm mới là AI giúp kẻ xấu tạo ra hàng loạt nhân vật “trông rất thật”, nói chuyện rất cảm động, chẳng tốn mấy chi phí.\n\n**✅ Bạn có thể làm gì?**\n• Gặp câu chuyện quá xúc động kèm lời mời mua hàng, chuyển tiền: dừng lại, tự hỏi “Ai được lợi nếu mình tin?”.\n• Tìm thêm nguồn khác: nhân vật có thật không, có báo chính thống nào đưa tin không.\n• Để ý dấu hiệu ảnh, video AI: gương mặt quá hoàn hảo, khẩu hình lệch tiếng, chi tiết nền lạ.\n• Ngồi xem điện thoại cùng ông bà, bố mẹ và kể cho họ nghe về chiêu này – bạn chính là “lá chắn số” của gia đình!\n• Tự nghĩ trước – Hỏi AI sau: bạn có thể hỏi Mầm “Làm sao nhận biết video do AI tạo?” rồi đối chiếu với điều mình đã quan sát.\n\n🌱 Thử ngay: Tối nay, hãy chỉ cho một người lớn trong nhà 3 dấu hiệu của video AI và cùng nhau đặt quy tắc “thấy lạ – hỏi lại – không chuyển tiền”.",
+  "category": "An toàn mạng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-18",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Tiền Phong",
+    "url": "https://tienphong.vn/canh-bao-chieu-tro-lua-tien-tu-video-nhan-vat-ai-tren-mang-post1889024.tpo"
+   }
+  ],
+  "quiz": {
+   "q": "Khi gặp video kể chuyện cảm động kèm lời mời mua hàng, bạn nên làm gì trước?",
+   "options": [
+    "Mua ngay để giúp đỡ vì câu chuyện rất thật",
+    "Dừng lại, tìm thêm nguồn khác để kiểm chứng nhân vật",
+    "Chia sẻ video cho thật nhiều người cùng mua"
+   ],
+   "ans": 1,
+   "explain": "Nhân vật và câu chuyện có thể do AI dựng nên, nên cần kiểm chứng trước khi tin, mua hay chuyển tiền."
+  }
+ },
+ {
+  "title": "Nhờ AI chấm bài Văn theo rubric: tự viết trước, soi nhận xét sau 📝",
+  "summary": "Rubric giúp bạn tự đánh giá bài nghị luận. AI có thể góp ý theo tiêu chí, nhưng bạn phải viết trước và tự kiểm chứng từng nhận xét.",
+  "body": "Viết xong bài nghị luận, bạn có bao giờ muốn biết “bài mình được mấy điểm, hổng chỗ nào” ngay lập tức? AI có thể giúp – nhưng chỉ khi bạn biết cách dùng nó như một người góp ý, chứ không phải người viết hộ.\n\n**📌 Rubric là gì mà thầy cô hay nhắc?**\nRubric là bảng tiêu chí chấm bài: mỗi tiêu chí (luận điểm, lí lẽ, dẫn chứng, diễn đạt…) có mô tả rõ thế nào là tốt, đạt hay chưa đạt. Theo VOV, kì thi tốt nghiệp THPT 2026 đã đưa rubric vào hướng dẫn chấm môn Ngữ văn. Hiểu rubric, bạn sẽ tự biết bài mình đang mạnh và yếu ở đâu.\n\n**📌 Một tiết học Văn có AI ở TP.HCM**\nTại một chuyên đề của các trường THPT ở TP.HCM, học sinh chia nhóm thử nhờ nhiều trợ lý AI khác nhau nhận xét bài văn. Điều thầy cô nhấn mạnh: học sinh phải tự lập dàn ý và viết bài trước, rồi mới dùng AI để đối chiếu, tìm chỗ cần sửa. Giáo viên vẫn là người thẩm định cuối cùng.\n\n**📌 Đừng tin mọi lời nhận xét của AI**\nAI có thể khen sai, chê nhầm. Với mỗi nhận xét, bạn hãy tự hỏi: căn cứ ở đâu? Nhận xét này đúng, sai hay chưa đủ cơ sở? Câu nào giữ, đoạn nào sửa là quyết định của chính bạn – đó mới là giọng văn của bạn.\n\n**✅ Bạn có thể làm gì?**\n1. Tự nghĩ trước – Hỏi AI sau: viết xong bài hoàn chỉnh rồi mới mở AI.\n2. Đưa cho AI tiêu chí chấm (rubric) và yêu cầu “chỉ nhận xét theo từng tiêu chí, không viết lại bài”.\n3. Hỏi qua nhiều vòng: “Luận điểm 2 của mình yếu ở đâu? Gợi ý hướng sửa, đừng sửa hộ.”\n4. Ẩn tên, lớp, trường trước khi dán bài vào AI để bảo vệ thông tin cá nhân.\n5. Dùng AI thì khai báo: ghi rõ phần nào có AI hỗ trợ khi nộp bài.\n\n🌱 Thử ngay: lấy bài văn gần nhất của bạn, tự chấm theo 3 tiêu chí (luận điểm – dẫn chứng – diễn đạt), rồi nhờ Mầm nhận xét và so xem hai bên khác nhau chỗ nào!",
+  "category": "Góc kỹ năng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-19",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "VOV",
+    "url": "http://vov.vn/xa-hoi/day-ngu-van-trong-thoi-dai-ai-hoc-sinh-can-phai-biet-phan-bien-tri-tue-nhan-tao-post1356016.vov"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài, khi nhờ AI góp ý bài văn, bạn nên làm gì trước tiên?",
+   "options": [
+    "Nhờ AI viết một bài mẫu rồi chép lại cho nhanh",
+    "Tự lập dàn ý và viết xong bài của mình",
+    "Dán bài kèm họ tên, lớp, trường để AI chấm chính xác hơn"
+   ],
+   "ans": 1,
+   "explain": "Bài nhấn mạnh “Tự nghĩ trước – Hỏi AI sau”: tự viết bài trước, rồi mới dùng AI để đối chiếu và tìm chỗ cần sửa."
+  }
+ },
+ {
+  "title": "Học sinh học nhận diện deepfake: trường có “nơi báo sự cố” cho bạn 🛡️",
+  "summary": "TP.HCM đưa kỹ năng an toàn mạng vào học kỳ II năm học 2026–2027: nhận diện lừa đảo, giả mạo bằng AI, bảo vệ tài khoản và biết báo sự cố ở đâu.",
+  "body": "Nếu một ngày bạn nhận tin nhắn từ “bạn thân” mượn mật khẩu, hay thấy ảnh mình bị cắt ghép trong nhóm chat, bạn sẽ làm gì đầu tiên? Đó chính là kỹ năng mà học sinh TP.HCM sắp được học bài bản.\n\n**📌 Chuyện gì đang diễn ra?**\nNgày 11/12/2026, Sở GD&ĐT TP.HCM hướng dẫn đưa kỹ năng an toàn mạng vào kế hoạch giáo dục từ học kỳ II năm học 2026–2027. Không thêm môn mới: nội dung được lồng vào các môn học, sinh hoạt lớp và hoạt động trải nghiệm.\n\n**📌 Học sinh THCS, THPT học gì?**\n• Nhận diện lừa đảo và các kiểu giả mạo bằng AI như deepfake.\n• Bảo vệ tài khoản cá nhân.\n• Dùng AI có trách nhiệm.\nCác bạn tiểu học thì bắt đầu từ việc giữ kín thông tin, mật khẩu và kể ngay với người lớn tin cậy.\n\n**📌 Trường phải có “nơi tiếp nhận sự cố”**\nMỗi trường cần chỉ rõ người tiếp nhận khi học sinh gặp rủi ro trên mạng. Việc vượt quá khả năng của trường thì phải báo công an. Tại hội thảo của Bộ GD&ĐT cùng ngày, các đại biểu nhận xét: mâu thuẫn trong nhóm chat thường chỉ đến tai nhà trường khi đã lan ra ngoài đời. Vì vậy, người tiếp nhận phải là người học sinh thật sự dám tìm đến.\n\n**✅ Bạn có thể làm gì?**\n1. Tự nghĩ trước: ai xin mật khẩu, mã OTP, kể cả “người quen”, hãy dừng lại và gọi điện kiểm tra.\n2. Thấy ảnh, video lạ về mình hay bạn bè: không chia sẻ tiếp, chụp màn hình làm bằng chứng và báo thầy cô.\n3. Hỏi AI sau: nhờ AI liệt kê dấu hiệu nhận biết deepfake, rồi tự đối chiếu với tình huống thật.\n4. Dùng AI thì khai báo: ảnh, video bạn tạo bằng AI nên ghi rõ để không ai hiểu nhầm là thật.\n\n🌱 Thử ngay: hỏi thầy cô chủ nhiệm xem ở trường mình, khi gặp sự cố trên mạng thì nên báo ai, rồi ghi tên người đó vào sổ tay. Muốn luyện thêm tình huống, hãy hỏi Mầm nhé!",
+  "category": "An toàn mạng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-19",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Văn Hóa",
+    "url": "https://baovanhoa.vn/hoc-sinh-tp-hcm-se-hoc-nhan-dien-deepfake-truong-phai-co-noi-tiep-nhan-su-co.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài, khi thấy ảnh cắt ghép về bạn bè trong nhóm chat, bạn nên làm gì?",
+   "options": [
+    "Chia sẻ tiếp để mọi người cùng biết",
+    "Không chia sẻ, chụp màn hình làm bằng chứng và báo thầy cô",
+    "Lặng lẽ bỏ qua vì không phải chuyện của mình"
+   ],
+   "ans": 1,
+   "explain": "Bài khuyên không lan truyền, giữ bằng chứng và báo người tiếp nhận sự cố ở trường để được hỗ trợ kịp thời."
+  }
+ },
+ {
+  "title": "Dự thảo môn Văn: dùng AI phải được phép và ghi rõ phần nào ✍️",
+  "summary": "Dự thảo điều chỉnh chương trình Ngữ văn yêu cầu học sinh lớp 9 chỉ dùng AI khi thầy cô cho phép và nêu rõ phần có gợi ý của AI.",
+  "body": "Nếu một ngày thầy cô Văn hỏi: “Đoạn nào trong bài này bạn có nhờ AI gợi ý?”, bạn sẽ trả lời thế nào? Câu hỏi đó có thể sắp trở thành chuyện bình thường trong giờ Ngữ văn đấy!\n\n**📌 Chuyện gì đang diễn ra?**\nBộ GD&ĐT đang lấy ý kiến góp ý cho dự thảo điều chỉnh chương trình môn Ngữ văn (chương trình 2018). Dự thảo giảm bớt một số yêu cầu ở cả ba cấp học, nhưng vẫn giữ nguyên 6 tác phẩm bắt buộc. Lưu ý: đây mới là dự thảo, chưa phải quy định chính thức.\n\n**📌 AI được nhắc tới ra sao?**\n• Lớp 9: học sinh chỉ dùng AI khi giáo viên cho phép, và phải nêu rõ phần nào có dùng gợi ý của AI.\n• THPT: học sinh cần biết kiểm chứng thông tin, biết chọn hoặc bác bỏ những gợi ý không phù hợp.\n• Giáo viên sẽ xác định nhiệm vụ nào học sinh tự làm, nhiệm vụ nào được AI hỗ trợ.\n\n**📌 Đọc ít hơn, nhưng đọc kĩ hơn**\nTheo dự thảo, tổng số văn bản đọc mở rộng tối thiểu của 12 lớp giảm từ 661 xuống 476. Với lớp 6–9 là từ 62 xuống 45 văn bản mỗi năm. Ít văn bản hơn là cơ hội để chúng mình đọc chậm, nghĩ sâu, thay vì lướt cho xong.\n\n**✅ Bạn có thể làm gì?**\n1. Tự nghĩ trước – Hỏi AI sau: tự lập dàn ý, viết đoạn mở bài của riêng bạn rồi mới nhờ AI góp ý.\n2. Dùng AI thì khai báo: cuối bài ghi một dòng kiểu “Mình nhờ AI gợi ý ý số 2, phần còn lại tự viết”.\n3. Gặp gợi ý của AI, hãy tự hỏi: “Ý này có đúng với văn bản không? Mình đồng ý hay bác bỏ, vì sao?”\n4. Không dán bài AI viết sẵn vào vở – thầy cô cần thấy giọng văn của chính bạn.\n\n🌱 Thử ngay: chọn một bài Văn gần đây, ghi lại phần nào bạn tự làm, phần nào có AI hỗ trợ – hoặc hỏi Mầm cách viết dòng khai báo sao cho rõ ràng.",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-20",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "VietnamPlus",
+    "url": "https://www.vietnamplus.vn/dieu-chinh-chuong-trinh-mon-ngu-van-du-kien-giam-yeu-cau-can-dat-post1155268.vnp"
+   }
+  ],
+  "quiz": {
+   "q": "Theo dự thảo, học sinh lớp 9 dùng AI trong môn Ngữ văn cần lưu ý điều gì?",
+   "options": [
+    "Được dùng AI viết cả bài, miễn là nộp đúng hạn",
+    "Chỉ dùng khi thầy cô cho phép và nêu rõ phần có gợi ý của AI",
+    "Hoàn toàn không được dùng AI trong mọi trường hợp"
+   ],
+   "ans": 1,
+   "explain": "Dự thảo cho dùng AI khi giáo viên cho phép, và học sinh phải nêu rõ phần nào có dùng gợi ý của AI."
+  }
+ },
+ {
+  "title": "Bị lộ mật khẩu, tài khoản lạ đăng nhập: 3 bước xử lý ngay 🔑",
+  "summary": "Tài khoản bỗng bị đổi mật khẩu hay tự nhắn tin vay tiền? Đừng hoảng – làm ngay 3 bước: khóa tài khoản, giữ bằng chứng, cảnh giác “người giải cứu”.",
+  "body": "Một sáng bạn thấy tài khoản mạng xã hội của mình tự nhắn tin vay tiền bạn bè, hay mật khẩu bỗng “không đúng nữa”? Đừng hoảng – chúng mình cùng xem cần làm gì ngay để giữ an toàn nhé!\n\n**📌 Lộ thông tin: chuyện không của riêng ai**\nMật khẩu, số điện thoại, email… có thể bị lộ qua đường link lạ, ứng dụng không rõ nguồn gốc hoặc do dùng một mật khẩu cho mọi nơi. Phòng An ninh mạng, Công an TP. Huế đã đưa ra khuyến cáo những việc cần làm ngay khi phát hiện mình bị lộ thông tin.\n\n**📌 Bước 1: Khóa chặt tài khoản quan trọng**\n• Đổi mật khẩu email trước, rồi đến mạng xã hội và tài khoản ngân hàng (nếu có).\n• Mật khẩu nào bạn dùng lại ở nhiều nơi thì đổi hết.\n• Bật xác thực hai lớp và đăng xuất các phiên đăng nhập lạ.\n• Kiểm tra email khôi phục, số điện thoại liên kết xem có bị đổi không.\n\n**📌 Bước 2: Giữ bằng chứng, đừng xóa vội**\nChụp màn hình tin nhắn lạ, cảnh báo đăng nhập, đường link đáng ngờ và ghi lại thời điểm phát hiện. Không đăng lại thông tin bị lộ lên mạng để “bóc phốt”. Nếu không lấy lại được tài khoản, hãy dùng đúng quy trình khôi phục chính thức của nền tảng.\n\n**📌 Bước 3: Cảnh giác “người giải cứu”**\nKẻ gian có thể biết vài thông tin của bạn rồi giả danh ngân hàng, công an hay nhân viên kỹ thuật, đòi mã OTP hoặc hứa “lấy lại tiền” nếu bạn chuyển phí trước. Tuyệt đối không đưa OTP, mật khẩu cho bất kỳ ai.\n\n**✅ Bạn có thể làm gì?**\n1. Tự nghĩ trước: liệt kê những tài khoản bạn đang dùng chung một mật khẩu – đó là “cửa hở” cần vá trước.\n2. Hỏi AI sau: nhờ Mầm hoặc chatbot gợi ý cách đặt mật khẩu mạnh, nhưng KHÔNG bao giờ gõ mật khẩu thật vào khung chat.\n3. Gặp chuyện thì báo ngay cho bố mẹ, thầy cô – người lớn tin cậy sẽ giúp bạn liên hệ ngân hàng hoặc công an khi cần.\n4. Dùng AI viết bài chia sẻ kinh nghiệm thì nhớ khai báo rõ.\n\n🌱 Thử ngay: hôm nay bật xác thực hai lớp cho ít nhất 1 tài khoản của bạn!",
+  "category": "An toàn mạng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-20",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Tạp chí Luật sư Việt Nam (theo Công an TP. Huế)",
+    "url": "https://lsvn.vn/nhung-viec-can-lam-ngay-de-bao-ve-tai-khoan-va-tai-san-khi-bi-lo-lot-thong-tin-ca-nhan-a182511.html"
+   },
+   {
+    "name": "VietTimes",
+    "url": "https://viettimes.vn/pho-cuc-truong-a05-neu-3-nguyen-tac-giup-hoc-sinh-an-toan-tren-mang-post207209.html"
+   }
+  ],
+  "quiz": {
+   "q": "Có người tự xưng nhân viên ngân hàng, hứa “lấy lại tiền” và xin mã OTP của bạn. Bạn nên làm gì?",
+   "options": [
+    "Đọc mã OTP để được hỗ trợ nhanh hơn",
+    "Không đưa OTP, báo ngay cho bố mẹ, thầy cô",
+    "Chuyển trước một khoản phí nhỏ cho chắc ăn"
+   ],
+   "ans": 1,
+   "explain": "OTP và mật khẩu tuyệt đối không đưa cho ai; kẻ gian hay giả danh “người giải cứu” để lừa lần hai."
+  }
  }
 ];
