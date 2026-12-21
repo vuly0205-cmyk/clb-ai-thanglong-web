@@ -1517,5 +1517,65 @@ window.CLB_ARTICLES=[
    "ans": 1,
    "explain": "OTP và mật khẩu tuyệt đối không đưa cho ai; kẻ gian hay giả danh “người giải cứu” để lừa lần hai."
   }
+ },
+ {
+  "title": "Học sinh tiểu học sắp học AI: 3 thói quen bạn cũng cần có 🧒",
+  "summary": "Dự thảo đưa 12 tiết AI vào môn Tin học tiểu học: các em học rằng máy có thể sai, không để máy làm thay. Bạn đã có những thói quen ấy chưa?",
+  "body": "Các em lớp 3 sắp được học rằng “máy thông minh” có thể sai và không phải bạn thật. Nghe đơn giản, nhưng không ít anh chị THCS, THPT vẫn quên điều này mỗi ngày đấy!\n\n**📌 Dự thảo mới: AI vào môn Tin học tiểu học**\nBộ GD&ĐT vừa đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông 2018, tích hợp AI vào môn Tin học cấp Tiểu học chứ không tách thành môn riêng. Thời lượng môn tăng từ 35 lên 52 tiết mỗi năm, trong đó có 12 tiết về AI và 5 tiết thực hành năng lực số, an toàn mạng. Lưu ý: đây vẫn là dự thảo, chưa phải chương trình chính thức.\n\n**📌 Lớp 3, 4, 5 sẽ học gì?**\n• Lớp 3: máy làm được gì, máy có thể sai nên cần kiểm tra, không kể chuyện riêng tư với máy, không dùng máy để bắt nạt.\n• Lớp 4: máy giúp người nhưng không suy nghĩ, cảm nhận như người và không chịu trách nhiệm thay người; máy có thể ghi lại những gì mình nhập.\n• Lớp 5: AI do con người tạo ra, học từ ví dụ; các em thử lập trình trực quan một “máy phân loại” đơn giản.\n\n**📌 Mục tiêu: thói quen đúng, không phải thành thạo công cụ**\nĐiều đáng chú ý là chương trình không nhằm dạy các em dùng thạo công cụ AI, mà hình thành thói quen ban đầu: nhờ máy hỗ trợ nhưng không để máy làm thay, kiểm tra kết quả và bảo vệ thông tin cá nhân.\n\n**✅ Bạn có thể làm gì?**\n1. Tự soi lại: bạn đã có đủ 3 thói quen “nhỏ mà có võ” ấy chưa?\n2. Tự nghĩ trước – Hỏi AI sau: viết ý của mình ra giấy rồi mới mở chatbot.\n3. Không nhập họ tên, số điện thoại, ảnh riêng vào AI.\n4. Dùng AI thì khai báo, và luôn đối chiếu với sách giáo khoa.\n5. Có em nhỏ trong nhà? Hãy làm “gia sư AI” cho em bằng chính 3 thói quen này!\n\n🌱 Thử ngay: Hỏi Mầm “Kể 3 lần AI có thể trả lời sai”, rồi tự kiểm chứng từng ví dụ nhé!",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-21",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Đại biểu Nhân dân",
+    "url": "https://daibieunhandan.vn/hoc-sinh-tieu-hoc-duoc-hoc-nhung-gi-ve-ai-10448295.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo dự thảo, mục tiêu chính khi dạy AI cho học sinh tiểu học là gì?",
+   "options": [
+    "Giúp các em dùng thành thạo nhiều công cụ AI",
+    "Hình thành thói quen đúng: không để máy làm thay, kiểm tra kết quả",
+    "Thay môn Tin học bằng một môn AI riêng"
+   ],
+   "ans": 1,
+   "explain": "Bài viết nêu rõ chương trình nhằm hình thành thói quen đúng, không nhằm dạy thành thạo công cụ AI."
+  }
+ },
+ {
+  "title": "Để AI đọc hộ, não mình “lười” đi: cái giá của học thay 🧠",
+  "summary": "Nhờ AI tóm tắt mọi thứ có thể khiến kỹ năng tư duy yếu đi. Cùng tìm hiểu “ủy thác nhận thức” và cách dùng AI mà vẫn học thật.",
+  "body": "Bạn có hay nhờ AI tóm tắt cả chương sách cho nhanh? Tiện thật, nhưng các nhà giáo dục đang cảnh báo một “cái giá” ít ai để ý: bộ não của chúng mình có thể lười dần đi.\n\n**📌 “Ủy thác nhận thức” là gì?**\nĐó là khi ta giao luôn việc suy nghĩ cho công cụ: đọc hộ, tóm tắt hộ, viết hộ. Theo một khảo sát ở Đức, 91% thanh thiếu niên 12–19 tuổi dùng ít nhất một ứng dụng AI, và 74% dùng AI cho bài tập, việc học.\n\n**📌 Số liệu nói gì?**\nTheo kết quả PISA mới nhất của OECD, học sinh dùng chatbot AI có điểm khoa học trung bình thấp hơn bạn không dùng, kể cả khi chỉ nhờ AI tóm tắt bài đọc hay tìm hiểu sơ bộ chủ đề mới. Viện Brookings (Mỹ) còn lo học sinh có thể yếu đi những kỹ năng nền tảng như tư duy phản biện, trí nhớ và sự kiên trì.\n\n**📌 Như xem người khác tập thể dục**\nÔng Andreas Schleicher (OECD) ví von: học mà đầu óc không chủ động làm việc thì giống như muốn khỏe lên chỉ bằng cách ngồi xem người khác chơi thể thao. Một cô giáo dạy tiếng Đức cũng kể học sinh đọc ít hẳn, có em được gọi phát biểu thì đọc lại câu AI soạn sẵn.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: đọc trọn bài, tự gạch ý chính, rồi mới nhờ AI so sánh với bản tóm tắt của bạn.\n• Khi AI trả lời, hãy hỏi lại “Vì sao?”, “Nguồn nào?” và tự chấm xem câu trả lời đúng đến đâu.\n• Nhớ rằng phòng thi không có AI: bài tập là lúc luyện “cơ bắp” tư duy.\n• Dùng AI thì khai báo: ghi rõ phần nào có AI hỗ trợ khi nộp bài.\n\n🌱 Thử ngay: đọc một bài Lịch sử trong 10 phút, tự viết 3 ý chính, rồi nhờ Mầm nhận xét xem bạn còn sót ý nào nhé!",
+  "category": "Góc kiến thức",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-21",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Đại biểu Nhân dân",
+    "url": "https://daibieunhandan.vn/cai-gia-cua-viec-de-ai-hoc-thay-10444004.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài, cách nào giúp bạn dùng AI mà vẫn “học thật”?",
+   "options": [
+    "Nhờ AI tóm tắt mọi bài để khỏi phải đọc",
+    "Tự đọc, tự ghi ý chính trước rồi mới nhờ AI so sánh",
+    "Chép lại câu trả lời AI để phát biểu trên lớp"
+   ],
+   "ans": 1,
+   "explain": "Phương châm “Tự nghĩ trước – Hỏi AI sau” giữ cho não chủ động làm việc, AI chỉ là người kiểm tra lại."
+  }
  }
 ];
