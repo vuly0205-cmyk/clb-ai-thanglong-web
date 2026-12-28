@@ -131,8 +131,22 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
       return null;
     }).catch(function () { return null; });
   }
-  var curAudio = null, seqTok = 0;
-  function stopVoice() { seqTok++; if (curAudio) { try { curAudio.pause(); } catch (_) {} curAudio = null; } try { speechSynthesis.cancel(); } catch (_) {} }
+  /* giải mã sẵn thành AudioBuffer → bấm là nói ngay, không trễ */
+  var abuf = {}, abufP = {}, abufN = [];
+  function clipBuf(id) {
+    if (abuf[id]) return Promise.resolve(abuf[id]); if (abufP[id]) return abufP[id];
+    var c = ac(); if (!c || !c.decodeAudioData) return Promise.resolve(null);
+    abufP[id] = loadZip().then(function (z) {
+      var en = z.map[id]; if (!en) return null; var raw = new Uint8Array(z.buf, en.off, en.len);
+      var get = en.meth === 0 ? Promise.resolve(raw.slice().buffer) : (en.meth === 8 && window.DecompressionStream) ? new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer() : Promise.resolve(null);
+      return get.then(function (ab) { if (!ab) return null; return new Promise(function (res) { try { var r = c.decodeAudioData(ab, res, function () { res(null); }); if (r && r.then) r.then(res, function () { res(null); }); } catch (_) { res(null); } }); });
+    }).then(function (b) { delete abufP[id]; if (b) { abuf[id] = b; abufN.push(id); if (abufN.length > 60) { var o = abufN.shift(); if (!HOT[o]) delete abuf[o]; } } return b; }).catch(function () { delete abufP[id]; return null; });
+    return abufP[id];
+  }
+  var HOT = {};
+  function warmQuick() { var ids = []; QUICK_ALL().forEach(function (t) { vplan(t).forEach(function (x) { if (x.c && ids.indexOf(x.c[1]) < 0) ids.push(x.c[1]); }); }); ids.forEach(function (id) { HOT[id] = 1; }); var k = 0; (function nx() { if (k >= ids.length) return; clipBuf(ids[k++]).then(function () { setTimeout(nx, 30); }); })(); }
+  var curAudio = null, curSrc = null, seqTok = 0;
+  function stopVoice() { seqTok++; if (curAudio) { try { curAudio.pause(); } catch (_) {} curAudio = null; } if (curSrc) { try { curSrc.onended = null; curSrc.stop(); } catch (_) {} curSrc = null; } try { speechSynthesis.cancel(); } catch (_) {} }
   function ttsOne(t, mood, done) {
     var v = voice(); if (!v || !window.SpeechSynthesisUtterance) return done();
     var T = tone_(); var u = new SpeechSynthesisUtterance(t); u.voice = v; u.lang = v.lang; u.pitch = Math.min(2, T.pitch + (mood === 'scold' ? -0.08 : 0.1)); u.rate = Math.min(1.9, T.rate + 0.05);
@@ -151,19 +165,29 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
         a.onended = function () { if (fired) return; fired = true; next(); }; a.onerror = fb;
         var p = a.play(); if (p && p.catch) p.catch(fb);
       };
-      zipClip(id).then(function (u) {
+      var c = ac();
+      if (c && abuf[id]) return playBuf(abuf[id]);
+      if (c && c.decodeAudioData && ZIP && ZIP.map[id]) return clipBuf(id).then(function (b) { if (tok !== seqTok) return; if (b) playBuf(b); else viaUrl(); });
+      viaUrl();
+      function playBuf(b) {
+        try { if (c.state === 'suspended') c.resume(); var g = c.createGain(); g.gain.value = 1.15; var sN = c.createBufferSource(); sN.buffer = b; sN.connect(g); g.connect(c.destination); curSrc = sN; var fired = false; sN.onended = function () { if (fired) return; fired = true; if (curSrc === sN) curSrc = null; next(); }; sN.start(c.currentTime + 0.005); } catch (_) { viaUrl(); }
+      }
+      function viaUrl() { zipClip(id).then(function (u) {
         if (tok !== seqTok) return;
         if (u) return playUrl(u, tts);
         if (missing[id]) return tts();
         playUrl(vsrc(id), function () { missing[id] = 1; tts(); });
-      });
+      }); }
     })();
+    /* giải mã trước các đoạn phía sau để nối liền mạch */
+    items.forEach(function (x) { if (x.c && ZIP && ZIP.map[x.c[1]]) clipBuf(x.c[1]); });
   }
-  function prefetchVoice() { setTimeout(loadZip, 1500); }
+  var pref = false; function prefetchVoice() { if (pref || snd() < 2) return; pref = true; loadZip().then(function () { setTimeout(warmQuick, 200); }); }
+  (function () { var f = function () { if (window.requestIdleCallback) requestIdleCallback(prefetchVoice, { timeout: 4000 }); else prefetchVoice(); }; if (document.readyState === 'complete') setTimeout(f, 2500); else window.addEventListener('load', function () { setTimeout(f, 2500); }); })();
   function play(name, line, mood) {
     if (snd() === 0) return; if (!mood && (name === 'praise' || name === 'yay')) mood = 'praise'; if (!mood && (name === 'tsk' || name === 'scold' || name === 'sulk')) mood = 'scold';
     var real = line && snd() === 2 && hasClip(line);
-    var run = function () { if (real) { speak(line, mood); return; } sfxRun(name); if (line) setTimeout(function () { speak(line, mood); }, name === 'laugh' ? 650 : 380); };
+    var run = function () { if (real) { if (name === 'pop' || name === 'tsk' || name === 'praise' || name === 'yay') sfxRun(name); setTimeout(function () { speak(line, mood); }, 140); return; } sfxRun(name); if (line) setTimeout(function () { speak(line, mood); }, name === 'laugh' ? 450 : 200); };
     var c = ac(); if (c && unlocked) run(); else { pending = run; pendAt = Date.now(); }
   }
   function unlock() { if (unlocked) return; setTimeout(prefetchVoice, 800); var c = ac(); if (c && c.resume) c.resume(); unlocked = true; if (pending && Date.now() - pendAt < 20000) { var p = pending; pending = null; setTimeout(p, 80); } pending = null; }
@@ -201,6 +225,7 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
   var BAD2 = ['Sai 2 câu liền rồi đó! Bấm cho có hả? 😠', 'Lại sai! Bạn đang học hay đang bấm cho vui vậy? 😤', 'Sai tiếp! Mầm bắt đầu lo cho bạn rồi đó 😾'];
   var BAD3 = ['Sai liền 3 câu! Dừng lại, đọc lại bài đi rồi hãy chơi tiếp! 😡', 'Trời ơi, sai hoài vậy! Kiểu này ôn lại cẩm nang ngay cho Mầm! 📚😤', 'Đoán mò kiểu này là Mầm báo cô đó nha! Đọc kĩ từng chữ! 😠', 'Ối giời, toàn sai! Bấm chậm lại, nghĩ trước rồi mới bấm! 🛑'];
   var okRun = 0, badRun = 0;
+  function pickV(a) { if (snd() === 2 && VKEYS.length) { var f = a.filter(function (t) { return vplan(t).every(function (x) { return x.c; }); }); if (f.length) return pick(f); } return pick(a); }
   function QUICK_ALL() { return [].concat(OK1, OK3, BAD1, BAD2, BAD3, BACK); }
 
   /* ================= GIAO DIỆN BONG BÓNG ================= */
@@ -271,10 +296,10 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
     if (lv() === 0) return;
     var prevBad = badRun; if (ok) { okRun++; badRun = 0; } else { badRun++; okRun = 0; }
     var now = Date.now(); var hot = (!ok && badRun >= 2) || (ok && (prevBad >= 2 || okRun === 3 || okRun === 5 || okRun === 10));
-    if (now - lastQuick < 1200 && !hot) return; lastQuick = now;
+    if (now - lastQuick < 1200 && !hot) { if (snd()) sfxRun(ok ? 'pop' : 'tsk'); return; } lastQuick = now;
     var m;
-    if (ok) m = prevBad >= 2 ? pick(BACK) : okRun >= 5 && (okRun === 5 || okRun % 5 === 0) ? pick(OK5) : okRun === 3 ? pick(OK3) : pick(OK1);
-    else m = badRun >= 3 ? pick(BAD3) : badRun === 2 ? pick(BAD2) : pick(BAD1);
+    if (ok) m = prevBad >= 2 ? pickV(BACK) : okRun >= 5 && (okRun === 5 || okRun % 5 === 0) ? pickV(OK5) : okRun === 3 ? pickV(OK3) : pickV(OK1);
+    else m = badRun >= 3 ? pickV(BAD3) : badRun === 2 ? pickV(BAD2) : pickV(BAD1);
     if (el) { var b = el.querySelector('b'); var s = el.querySelector('span'); if (b) b.textContent = m; if (s) s.textContent = ok ? (okRun >= 3 ? '😳' : '😏') : (badRun >= 3 ? '😡' : '😤'); el.dataset.ml = '1'; el.classList.toggle('ml-angry', !ok && badRun >= 3); }
     if (!ok && badRun >= 3) { if (!box) build(); showRaw(m, '😡'); box.classList.add('scold'); bounce('shake'); clearTimeout(timer); clearTimeout(hideT); hideT = setTimeout(hide, 4500); }
     if (/haha/i.test(m)) play('laugh', m, 'scold'); else play(ok ? (okRun >= 3 || prevBad >= 2 ? 'praise' : 'pop') : 'tsk', m, ok ? null : 'scold');
