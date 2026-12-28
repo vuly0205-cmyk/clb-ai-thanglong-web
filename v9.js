@@ -1,9 +1,9 @@
-/* CLB AI Trường T · v9 – bổ sung cho trang công khai: Mầm AI thông minh, tìm bạn chuỗi đôi, thống kê câu hỏi ẩn danh, đổi tên hiển thị. Được chèn bởi functions/index.js */
+/* CLB AI Thăng Long · v9 – bổ sung cho trang công khai: Mầm AI thông minh, tìm bạn chuỗi đôi, thống kê câu hỏi ẩn danh, hiển thị đúng tên CLB AI Thăng Long. Được chèn bởi functions/index.js */
 (function () {
   'use strict';
-  /* ---------- 1. Đổi tên hiển thị “Thăng Long” → “Trường T” (giữ nguyên địa danh lịch sử) ---------- */
-  var PAIRS = [['CLB AI Thăng Long – Trường THCS&THPT Thăng Long', 'CLB AI Trường T'], ['Trường THCS&THPT Thăng Long', 'Trường T'], ['học sinh THCS và THPT Thăng Long', 'học sinh Trường T'], ['THCS&THPT Thăng Long', 'Trường T'], ['#THCSTHPTThangLong', '#TruongT'], ['#CLBAITHANGLONG', '#CLBAITruongT'], ['THĂNG LONG', 'TRƯỜNG T'], ['Thăng Long', 'Trường T']];
-  function fix(t) { if (typeof t !== 'string' || (t.indexOf('Thăng Long') < 0 && t.indexOf('THĂNG LONG') < 0 && t.indexOf('ThangLong') < 0 && t.indexOf('THANGLONG') < 0)) return t; t = t.split('Hoa Lư về Thăng Long').join('\u0000HL\u0000'); PAIRS.forEach(function (p) { t = t.split(p[0]).join(p[1]); }); return t.split('\u0000HL\u0000').join('Hoa Lư về Thăng Long'); }
+  /* ---------- 1. Hiển thị đúng tên CLB AI Thăng Long – Trường THCS&THPT Thăng Long (đổi “Trường T” cũ) ---------- */
+  var RX = [[/#CLBAITruongT/g, '#CLBAIThangLong'], [/#TruongT/g, '#THCSTHPTThangLong'], [/CLB AI TRƯỜNG T(?![\p{L}])/gu, 'CLB AI THĂNG LONG'], [/CLB AI Trường T(?![\p{L}])/gu, 'CLB AI Thăng Long'], [/TRƯỜNG T(?![\p{L}&])/gu, 'TRƯỜNG THCS&THPT THĂNG LONG'], [/([Tt])rường T(?![\p{L}&])/gu, '$1rường THCS&THPT Thăng Long']];
+  function fix(t) { if (typeof t !== 'string' || (t.indexOf('ường T') < 0 && t.indexOf('ƯỜNG T') < 0 && t.indexOf('TruongT') < 0)) return t; RX.forEach(function (p) { t = t.replace(p[0], p[1]); }); return t; }
   function deep(o) { if (typeof o === 'string') return fix(o); if (Array.isArray(o)) return o.map(deep); if (o && typeof o === 'object') { Object.keys(o).forEach(function (k) { o[k] = deep(o[k]); }); } return o; }
   try { if (window.CLB_BASE) window.CLB_BASE = deep(window.CLB_BASE); if (window.CLB_ARTICLES) window.CLB_ARTICLES = deep(window.CLB_ARTICLES); } catch (_) {}
   try { var ft = CanvasRenderingContext2D.prototype.fillText; CanvasRenderingContext2D.prototype.fillText = function (t) { var a = Array.prototype.slice.call(arguments); a[0] = fix(String(t)); return ft.apply(this, a); }; } catch (_) {}

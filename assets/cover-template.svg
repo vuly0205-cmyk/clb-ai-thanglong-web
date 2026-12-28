@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620">
+<!-- Mẫu ảnh bìa bài viết CLB AI Thăng Long. Thay các chỗ {{...}}: C1, C2 (màu nền), CAT (chuyên mục), L1/L2/L3 (tiêu đề đã ngắt dòng, dòng trống để ""), EMOJI, DATE (dd/mm/yyyy). Nhớ đổi & < > thành &amp; &lt; &gt; -->
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{{C1}}"/><stop offset="1" stop-color="{{C2}}"/></linearGradient>
+<radialGradient id="mbody" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#e6ffd6"/><stop offset=".55" stop-color="#a6eb84"/><stop offset="1" stop-color="#5fc55a"/></radialGradient>
+<linearGradient id="mleaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b6f27a"/><stop offset="1" stop-color="#28a54a"/></linearGradient>
+<radialGradient id="mglow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff6b0"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="620" fill="url(#bg)"/>
+<g fill="#fff"><circle cx="1080" cy="90" r="150" opacity=".10"/><circle cx="930" cy="560" r="120" opacity=".10"/><circle cx="80" cy="600" r="90" opacity=".08"/><circle cx="640" cy="40" r="10" opacity=".35"/><circle cx="700" cy="560" r="7" opacity=".35"/><circle cx="1150" cy="330" r="8" opacity=".35"/></g>
+<g stroke="#fff" stroke-width="3" fill="none" opacity=".22" stroke-linecap="round"><path d="M760 470h60l22-22h54"/><path d="M1200 230h-50l-18 18h-40"/><path d="M760 140h40l16 16h40"/></g>
+<g fill="#fff" opacity=".4"><circle cx="900" cy="448" r="6"/><circle cx="1086" cy="248" r="6"/><circle cx="860" cy="156" r="6"/></g>
+<rect x="70" y="60" rx="26" ry="26" width="{{CATW}}" height="52" fill="#fff"/>
+<text x="96" y="96" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="27" fill="#5b3fd6">{{CAT}}</text>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="60" fill="#fff" stroke="#00000022" stroke-width="2">
+<text x="70" y="220">{{L1}}</text><text x="70" y="296">{{L2}}</text><text x="70" y="372">{{L3}}</text>
+</g>
+<rect x="70" y="420" rx="18" ry="18" width="190" height="44" fill="#ffffff2e"/>
+<text x="92" y="450" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="24" fill="#fff">📅 {{DATE}}</text>
+<text x="70" y="568" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="26" fill="#fff">🌱 CLB AI Thăng Long · Tự nghĩ trước – Hỏi AI sau</text>
+<g transform="translate(1012 170)"><circle r="62" fill="#fff" opacity=".9"/><text y="26" font-size="72" text-anchor="middle">{{EMOJI}}</text></g>
+<g transform="translate(700 168) scale(2.15)">
+<!-- MẦM nhún nhảy -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 -1;0 0" keyTimes="0;.3;.55;.75;1" dur="1.6s" repeatCount="indefinite"/>
+
+    <!-- tay trái vẫy -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-18 92 150;22 92 150;-18 92 150" dur="1s" repeatCount="indefinite"/>
+      <path d="M92 150 Q80 142 72 132" stroke="#3f9e45" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <circle cx="70" cy="129" r="7.5" fill="#8fdc6e" stroke="#2a8a3a" stroke-width="1.8"/>
+      
+    </g>
+
+    <!-- thân -->
+    <ellipse cx="120" cy="152" rx="34" ry="29" fill="url(#mbody)" stroke="#2a8a3a" stroke-width="2.6"/>
+    <ellipse cx="108" cy="136" rx="10" ry="5" fill="#fff" opacity=".5" transform="rotate(-20 108 136)"/>
+
+    <!-- mặt: mắt trái chớp, mắt phải nháy -->
+    <g>
+      <ellipse cx="108" cy="150" rx="6" ry="7.5" fill="#1d2b3a">
+        <animate attributeName="ry" values="7.5;7.5;.8;7.5;7.5" keyTimes="0;.86;.9;.94;1" dur="3.5s" repeatCount="indefinite"/>
+      </ellipse>
+      <circle cx="110.2" cy="147" r="2.4" fill="#fff"/><circle cx="106" cy="152.5" r="1.1" fill="#fff"/>
+    </g>
+    <path d="M126 150 Q132 143 138 150" stroke="#1d2b3a" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="98" cy="160" rx="6" ry="3.4" fill="#ff8fab" opacity=".85"/>
+    <ellipse cx="143" cy="159" rx="6" ry="3.4" fill="#ff8fab" opacity=".85"/>
+    <!-- miệng cười toe, lè lưỡi -->
+    <path d="M112 160 Q121 174 131 160 Z" fill="#7a1f2e" stroke="#1d2b3a" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M117 166 Q121 172 126 166 Q122 163 117 166Z" fill="#ff6f8f"/>
+
+    <!-- tay phải cầm đũa phép AI -->
+    <path d="M150 158 Q162 154 168 146" stroke="#3f9e45" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <path d="M168 148 L186 128" stroke="#8a5a2b" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="168" cy="147" r="6.5" fill="#8fdc6e" stroke="#2a8a3a" stroke-width="1.8"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-10 190 120;10 190 120;-10 190 120" dur="1.4s" repeatCount="indefinite"/>
+      <circle cx="190" cy="120" r="20" fill="url(#mglow)"><animate attributeName="r" values="16;22;16" dur="1.4s" repeatCount="indefinite"/></circle>
+      <path d="M190 105 l4.6 9.4 10.4 1.5 -7.5 7.3 1.8 10.3 -9.3 -4.9 -9.3 4.9 1.8 -10.3 -7.5 -7.3 10.4 -1.5z" fill="#ffd23f" stroke="#e39a00" stroke-width="1.6" stroke-linejoin="round"/>
+      <text x="190" y="124.5" font-family="Arial,sans-serif" font-weight="900" font-size="8.5" fill="#6a3cff" text-anchor="middle">AI</text>
+    </g>
+
+    <g transform="translate(0 26)">
+    <!-- mầm non chui ra khỏi mũ, lá đung đưa -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-7 112 96;7 112 96;-7 112 96" dur="2.2s" repeatCount="indefinite"/>
+      <path d="M112 96 C111 86 110 80 110 72" stroke="#2fa84f" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M110 73 C96 56 76 60 72 72 C86 82 102 82 110 73Z" fill="url(#mleaf)" stroke="#1f7a3a" stroke-width="2.4"/>
+      <path d="M110 73 C120 52 144 50 150 62 C140 76 122 80 110 73Z" fill="url(#mleaf)" stroke="#1f7a3a" stroke-width="2.4"/>
+      <path d="M78 71 C90 72 100 72 108 73" stroke="#1f7a3a" stroke-width="1.4" fill="none"/>
+      <path d="M145 62 C134 66 122 70 112 73" stroke="#1f7a3a" stroke-width="1.4" fill="none"/>
+      <circle cx="110" cy="72" r="2.2" fill="#ffd23f"/>
+    </g></g>
+  </g>
+
+  
+</g>
+</svg>
