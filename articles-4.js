@@ -1,103 +1,5 @@
 window.CLB_ARTICLES=(window.CLB_ARTICLES||[]).concat([
  {
-  "title": "Khi AI vào lớp: thầy cô chấm cả “hành trình” suy nghĩ của bạn 🧭",
-  "summary": "AI giải bài trong vài giây, nhưng thầy cô ngày càng quan tâm cách bạn nghĩ ra câu trả lời. Cùng xem các bạn học sinh và thầy cô đang dùng AI thế nào cho đúng.",
-  "body": "Nếu AI có thể giải bài trong vài giây, vậy thầy cô sẽ chấm điều gì? Câu trả lời đang dần rõ: không chỉ đáp án cuối cùng, mà cả con đường bạn đi tới đó.\n\n**📌 Thầy cô không bị thay thế, mà đổi vai**\nTheo Hoa Học Trò (Báo Tiền Phong), AI đã thành công cụ quen thuộc của học sinh: giải bài, tìm tài liệu, làm slide thuyết trình. Nhưng AI có lúc đưa thông tin sai, hoặc lời giải vượt xa trình độ lớp mình. Vì thế, thầy cô chuyển từ “người truyền đạt” sang người tổ chức, định hướng tư duy và đồng hành cùng học sinh. Khi kiểm tra, thầy cô chú ý cả quá trình hình thành ý tưởng và lập luận, không chỉ sản phẩm cuối.\n\n**📌 Thất bại là lúc học được nhiều nhất**\nBáo Giáo dục & Thời đại kể về một dự án STEM ở TP.HCM: học sinh nhờ AI tìm hiểu nguyên lý xe phản lực chạy bằng bong bóng. Xe chạy thử thì chậm, lệch hướng. Thay vì hỏi ngay AI “sửa sao?”, các bạn tự dùng kiến thức Vật lí để tìm nguyên nhân: ống dẫn khí hẹp, thân xe nặng, trục bánh ma sát lớn. Sau đó mới hỏi AI thêm và thử từng cải tiến.\n\n**📌 Đối chiếu với AI để thấy mình còn thiếu gì**\nỞ một giờ Ngữ văn, học sinh tự tóm tắt văn bản trước, rồi so với bản tóm tắt của AI để đánh giá. AI lúc này là “tấm gương” giúp bạn soi lỗ hổng, chứ không phải người làm bài hộ.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: thử giải ít nhất một lần, chỉ xin gợi ý hướng làm khi thật sự bí.\n• Nhận gợi ý xong thì tự làm lại từ đầu, đừng chép đáp án.\n• Ghi lại “nhật kí suy nghĩ”: mình đã thử gì, sai ở đâu, AI gợi ý gì.\n• Kiểm chứng với sách giáo khoa và hỏi thầy cô khi chưa chắc.\n• Dùng AI thì khai báo: ghi rõ phần nào có AI hỗ trợ.\n\n🌱 Thử ngay: Với bài tập tiếp theo, hãy viết 3 dòng “mình đã nghĩ thế nào” trước khi mở AI, rồi so xem AI gợi ý khác mình ở đâu.",
-  "category": "Góc kỹ năng",
-  "author": "CLB AI Trường T",
-  "date": "2026-12-05",
-  "cover": "",
-  "images": [],
-  "video": "",
-  "published": true,
-  "pinned": false,
-  "auto": true,
-  "sources": [
-   {
-    "name": "Hoa Học Trò – Báo Tiền Phong",
-    "url": "https://hoahoctro.tienphong.vn/vai-tro-thay-co-dang-thay-doi-the-nao-khi-ai-vao-lop-hoc-post1897149.tpo"
-   },
-   {
-    "name": "Báo Giáo dục & Thời đại",
-    "url": "https://giaoducthoidai.vn/giao-vien-dinh-huong-hoc-sinh-ung-dung-ai-de-phat-trien-nang-luc-tu-hoc-post797501.html"
-   }
-  ],
-  "quiz": {
-   "q": "Khi xe bong bóng chạy thử bị chậm và lệch, các bạn học sinh đã làm gì trước tiên?",
-   "options": [
-    "Hỏi ngay AI cách sửa và làm theo y nguyên",
-    "Tự dùng kiến thức Vật lí để tìm nguyên nhân",
-    "Bỏ dự án và chọn đề tài khác dễ hơn"
-   ],
-   "ans": 1,
-   "explain": "Các bạn tự phân tích nguyên nhân bằng kiến thức đã học, sau đó mới hỏi AI thêm – đúng tinh thần “Tự nghĩ trước – Hỏi AI sau”."
-  }
- },
- {
-  "title": "Máy học từ dữ liệu: dữ liệu lệch thì AI cũng lệch ⚖️",
-  "summary": "AI học từ ví dụ con người đưa vào. Bộ dữ liệu thiếu đa dạng có thể khiến AI đúng với nhóm này nhưng sai với nhóm khác.",
-  "body": "Vì sao một AI nhận diện ảnh rất giỏi với nhóm này lại nhầm liên tục với nhóm khác? Câu trả lời nằm ở thứ AI “ăn” mỗi ngày: dữ liệu.\n\n**📌 AI không tự hiểu – AI học từ ví dụ**\nTheo Khung nội dung giáo dục AI cho học sinh phổ thông mà Bộ GD&ĐT ban hành tháng 8/2026, từ năm học 2026-2027 mỗi lớp có 12 tiết học AI cốt lõi mỗi năm. Một trong những điều đầu tiên các bạn được học: máy không “biết” sẵn, mà học từ rất nhiều ví dụ con người đưa vào.\n\n**📌 Dữ liệu lệch thì kết quả cũng lệch**\nBáo Nhân Dân kể ví dụ một bạn lớp 6 cho máy học nhận dạng hình ảnh. Khi máy nhận sai, bạn bổ sung, sửa dữ liệu rồi thử lại. Nếu bộ ảnh thiếu đa dạng, máy có thể đúng ở nhóm này nhưng sai ở nhóm khác. Đó chính là “thiên lệch dữ liệu” – và nó dẫn tới câu hỏi lớn: AI có công bằng với tất cả mọi người không?\n\n**📌 Học theo ba bước: đọc – thử – làm**\nBài viết gợi ý tinh thần “đọc để biết, thử để hiểu và làm để kiểm chứng”. Học đến đâu thực hành đến đó, thay vì học hết lí thuyết rồi mới bắt tay làm.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: trước khi đọc câu trả lời của AI, hãy tự đoán xem nó có thể thiếu góc nhìn nào.\n• Hỏi ngược AI: “Câu trả lời này có thể sai với nhóm người hay vùng miền nào?”\n• Với môn Lịch sử: so sánh câu trả lời của AI với sách giáo khoa, xem AI có bỏ sót nhân vật, sự kiện địa phương không.\n• Dùng AI thì khai báo, và luôn nhớ: AI chỉ hỗ trợ, phán đoán cuối cùng là của bạn.\n\n🌱 Thử ngay: hỏi Mầm “Thiên lệch dữ liệu là gì? Cho mình 1 ví dụ gần gũi với học sinh”, rồi tự nghĩ thêm 1 ví dụ của riêng bạn!",
-  "category": "Góc kiến thức",
-  "author": "CLB AI Trường T",
-  "date": "2026-12-06",
-  "cover": "",
-  "images": [],
-  "video": "",
-  "published": true,
-  "pinned": false,
-  "auto": true,
-  "sources": [
-   {
-    "name": "Báo Nhân Dân",
-    "url": "https://nhandan.vn/post-997097.html"
-   }
-  ],
-  "quiz": {
-   "q": "Vì sao một AI có thể đúng với nhóm này nhưng sai với nhóm khác?",
-   "options": [
-    "Vì AI cố tình chọn phe",
-    "Vì dữ liệu dùng để dạy AI thiếu đa dạng",
-    "Vì máy tính bị chậm"
-   ],
-   "ans": 1,
-   "explain": "AI học từ ví dụ; bộ dữ liệu thiếu đa dạng gây “thiên lệch dữ liệu” khiến kết quả lệch theo."
-  }
- },
- {
-  "title": "Từ 1/12: học cao đẳng, trung cấp cũng có ngành Trí tuệ nhân tạo 🤖",
-  "summary": "Thông tư 77/2026/TT-BGDĐT có hiệu lực từ 1/12/2026 bổ sung các ngành AI, robot, chip bán dẫn, thiết bị bay không người lái cho cao đẳng, trung cấp.",
-  "body": "Bạn nghĩ muốn học về trí tuệ nhân tạo thì bắt buộc phải vào đại học? Từ ngày 1/12/2026, câu trả lời đã khác: trường cao đẳng, trung cấp cũng được đào tạo ngành AI rồi đấy!\n\n**📌 Chuyện gì vừa thay đổi?**\nBộ GD&ĐT ban hành Thông tư 77/2026/TT-BGDĐT (ngày 25/9/2026) về danh mục ngành, nghề đào tạo trình độ cao đẳng, trung cấp, trung học nghề và sơ cấp. Thông tư có hiệu lực từ 1/12/2026, thay cho danh mục cũ ban hành năm 2020.\n\n**📌 Những ngành mới “gọi tên” công nghệ**\nLần đầu tiên danh mục có các ngành như:\n• Trí tuệ nhân tạo; Robot và trí tuệ nhân tạo; Công nghệ ứng dụng trí tuệ nhân tạo\n• Vi mạch bán dẫn, Công nghệ sản xuất chip bán dẫn, Kiểm thử và đóng gói vi mạch\n• Vận hành và bảo trì thiết bị bay không người lái\nBên cạnh đó còn có nhóm nghề đường sắt tốc độ cao, đường sắt đô thị và năng lượng tái tạo như điện gió, điện mặt trời.\n\n**📌 Vì sao điều này đáng chú ý với học sinh?**\nDanh mục mới hướng tới nhu cầu nhân lực của chuyển đổi số và công nghiệp hiện đại. Danh mục còn được rà soát hằng năm và sửa đổi ít nhất 3 năm một lần, nên ngành nghề sẽ luôn được cập nhật theo thực tế. Nghĩa là sau THCS hay THPT, con đường đến với AI không chỉ có một lối.\n\n**✅ Bạn có thể làm gì?**\n1. Tự nghĩ trước: viết ra 3 điều bạn thích làm và 3 môn bạn học tốt nhất.\n2. Hỏi AI sau: nhờ AI giải thích một ngành mới (ví dụ “Công nghệ ứng dụng trí tuệ nhân tạo”) học gì, làm gì sau khi ra trường.\n3. Kiểm chứng: đối chiếu với trang tuyển sinh chính thức của trường và hỏi thầy cô tư vấn hướng nghiệp, vì AI có thể nói sai hoặc thông tin đã cũ.\n4. Nếu dùng AI để làm bài thuyết trình hướng nghiệp, nhớ ghi rõ “Dùng AI thì khai báo”.\n\n🌱 Thử ngay: hỏi Mầm “Ngành Robot và trí tuệ nhân tạo cần giỏi những môn nào?”, rồi so câu trả lời với ít nhất 1 nguồn chính thống nhé!",
-  "category": "Tin giáo dục",
-  "author": "CLB AI Trường T",
-  "date": "2026-12-06",
-  "cover": "",
-  "images": [],
-  "video": "",
-  "published": true,
-  "pinned": false,
-  "auto": true,
-  "sources": [
-   {
-    "name": "Báo Lào Cai",
-    "url": "https://baolaocai.vn/nhung-nganh-nghe-lan-dau-co-o-cao-dang-trung-cap-trung-hoc-nghe-tu-thang-12-post915925.html"
-   },
-   {
-    "name": "Báo Nhân Dân",
-    "url": "https://nhandan.vn/post-991342.html"
-   }
-  ],
-  "quiz": {
-   "q": "Theo bài, từ 1/12/2026 ngành “Trí tuệ nhân tạo” có thêm ở đâu?",
-   "options": [
-    "Chỉ ở các trường đại học",
-    "Trong danh mục đào tạo cao đẳng, trung cấp",
-    "Chỉ trong chương trình tiểu học"
-   ],
-   "ans": 1,
-   "explain": "Thông tư 77/2026/TT-BGDĐT đưa ngành Trí tuệ nhân tạo vào danh mục đào tạo trình độ cao đẳng, trung cấp."
-  }
- },
- {
   "title": "“Chơi thử cho vui” – cái bẫy cờ bạc online rình học sinh 🎰",
   "summary": "Học sinh bị rủ tải app, nhận quà in tên trang cá cược: nhận diện bẫy cờ bạc trực tuyến và cách tự bảo vệ mình.",
   "body": "Một bạn rủ: “Tải app này chơi thử, nạp ít thôi, thắng là có tiền tiêu Tết!” Nghe vui tai, nhưng đó có thể là cửa vào một trang cờ bạc trực tuyến.\n\n**📌 Chuyện có thật, ngay tuổi học trò**\nĐầu tháng 12/2026, Công an TP Đà Nẵng cảnh báo một nhóm học sinh THPT rủ rê nhau tải ứng dụng, vào website đánh bạc và góp tiền chơi. Công an phường đã phải làm việc cùng phụ huynh và nhà trường.\n\n**📌 Mồi nhử khoác áo “quà tặng”**\nBáo Công an TP Đà Nẵng cũng ghi nhận chiêu mới: dụ học sinh tải game để nhận quà “miễn phí” như áo phông in tên, đường link trang cá cược. Kẻ xấu vừa thu thập họ tên, địa chỉ, số điện thoại, vừa biến chính các bạn thành “biển quảng cáo di động”.\n\n**📌 Vì sao nguy hiểm?**\n• Đánh bạc trực tuyến là vi phạm pháp luật, kể cả khi “chỉ chơi cho vui”.\n• Thông tin cá nhân lọt ra ngoài có thể bị dùng để lừa đảo tiếp.\n• Thua thì muốn gỡ, dễ sa vào nợ nần và mất tập trung học hành.\n\n**✅ Bạn có thể làm gì?**\n1. Không bấm link lạ, không cài ứng dụng không rõ nguồn gốc, dù là bạn thân gửi.\n2. Không đổi thông tin cá nhân lấy quà không rõ ai tặng.\n3. Không chia sẻ, quảng cáo hay mặc đồ in tên trang cá cược.\n4. Thấy quảng cáo, nhóm chat đáng ngờ: chụp lại và báo bố mẹ, thầy cô hoặc công an.\n5. Tự nghĩ trước – Hỏi AI sau: tự đặt câu hỏi “Ai được lợi nếu mình bấm vào?”, rồi mới nhờ Mầm hay AI phân tích giúp. Khi dùng AI để kiểm tra, nhớ khai báo với thầy cô nếu đưa vào bài tập.\n\n🌱 Thử ngay: Mở danh sách ứng dụng trên điện thoại, xóa những app bạn không nhớ đã cài từ đâu, và nhắc một người bạn cùng làm nhé!",
@@ -317,6 +219,96 @@ window.CLB_ARTICLES=(window.CLB_ARTICLES||[]).concat([
    ],
    "ans": 1,
    "explain": "AI có thể tạo nội dung giả rất thuyết phục, nên cần kiểm tra nguồn trước khi chia sẻ để không lan truyền tin giả."
+  }
+ },
+ {
+  "title": "Kể chuyện di tích quê hương bằng AI: tài liệu chuẩn đi trước 🏯",
+  "summary": "Một cô giáo ở Quảng Trị dùng AI làm hơn 30 video về di tích địa phương. Bí quyết: tra cứu, kiểm chứng tài liệu chuẩn trước, AI chỉ giúp phần thể hiện.",
+  "body": "Một hang động, một cây cầu cũ, một tuyến đường sắt trên không… bỗng “kể chuyện” sống động trên màn hình. Bí quyết là AI – nhưng điều làm nên giá trị lại nằm ở người làm video!\n\n**📌 Cô giáo vùng cao biến di tích quê hương thành video**\nCô Lê Thị Ngọc Lan, giáo viên một trường THCS và THPT ở Quảng Trị, đã dùng AI làm hơn 30 video giới thiệu di tích, cảnh đẹp và văn hóa địa phương như hang Lèn Hà hay cầu Ka Tang. AI giúp tạo chuyển động cho ảnh, dựng nhân vật dẫn chuyện và hoàn thiện video. Nhiều video có hàng nghìn lượt xem, và nhà trường dự định dùng chúng trong giờ Lịch sử, Địa lí, Giáo dục địa phương.\n\n**📌 Tài liệu chuẩn đi trước, AI theo sau**\nĐiều đáng học nhất là quy trình của cô: bắt đầu từ sách, báo, tài liệu lịch sử địa phương và nguồn chính thống, kiểm chứng kĩ rồi mới dựng video. Cô nhấn mạnh AI chỉ hỗ trợ cách thể hiện, không thay được việc nghiên cứu và xác minh thông tin.\n\n**📌 Vì sao môn Sử càng cần cẩn thận?**\nAI có thể “bịa” rất trơn tru: sai năm, nhầm nhân vật, thậm chí tạo ra hình ảnh trông như thật nhưng không hề có thật. Với Lịch sử, một chi tiết sai là cả câu chuyện mất giá trị. Tôn trọng hình ảnh thật và giá trị văn hóa của quê hương cũng là một phần của sự chính xác.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: chọn một di tích gần nhà, tự ghi 5 thông tin bạn tìm được từ sách giáo khoa, bảo tàng, báo chính thống.\n• Nhờ AI giúp phần “kể”: viết lời dẫn ngắn gọn, gợi ý bố cục video hay câu hỏi phỏng vấn ông bà.\n• Đối chiếu từng mốc thời gian, tên người, tên đất với nguồn bạn đã ghi; chỗ nào AI tự thêm thì gạch bỏ.\n• Dùng AI thì khai báo: ghi rõ phần nào AI hỗ trợ, ảnh nào do AI tạo.\n\n🌱 Thử ngay: viết 3 câu giới thiệu một di tích ở quê bạn, rồi hỏi Mầm cách kể lại cho hấp dẫn hơn – nhớ tự kiểm tra từng chi tiết nhé!",
+  "category": "Góc kỹ năng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-12",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Cổng TTĐT Bộ Khoa học và Công nghệ",
+    "url": "https://mst.gov.vn/quang-tri-ung-dung-ai-dua-lich-su-van-hoa-dia-phuong-den-gan-nguoi-hoc-197261120212919238.htm"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài, cô Ngọc Lan làm gì TRƯỚC khi dùng AI dựng video?",
+   "options": [
+    "Nhờ AI viết toàn bộ nội dung lịch sử cho nhanh",
+    "Tra cứu tài liệu chuẩn, nguồn chính thống và kiểm chứng kĩ",
+    "Chọn hình ảnh AI tạo đẹp nhất để thu hút lượt xem"
+   ],
+   "ans": 1,
+   "explain": "Cô bắt đầu từ sách, báo, tài liệu chính thống và kiểm chứng; AI chỉ hỗ trợ cách thể hiện."
+  }
+ },
+ {
+  "title": "1.200 thí sinh so tài Tin học và AI: có cả học sinh chuyên 💻",
+  "summary": "Chuỗi Olympic Tin học, Olympic AI và ICPC tại Đà Nẵng quy tụ khoảng 1.200 thí sinh, có cả đội học sinh THPT chuyên. Bài học: tư duy thuật toán là nền móng để làm chủ AI.",
+  "body": "Bạn có biết, trong tuần này Đà Nẵng đang diễn ra một “đấu trường” công nghệ quy tụ khoảng 1.200 thí sinh, và trong đó có cả các bạn học sinh THPT chuyên? Cùng chúng mình xem có gì hay nhé!\n\n**📌 Một chuỗi cuộc thi, nhiều sân chơi**\nTừ ngày 7 đến 11/12/2026, Trường ĐH Công nghệ thông tin và Truyền thông Việt – Hàn (ĐH Đà Nẵng) đăng cai chuỗi sự kiện do Bộ GD&ĐT cùng Hội Tin học Việt Nam, Trung ương Hội Sinh viên Việt Nam phối hợp tổ chức. Có Olympic Tin học sinh viên lần thứ 35, Olympic AI sinh viên lần thứ 2, PROCON, Hackathon phần mềm nguồn mở và kì thi lập trình ICPC châu Á.\n\n**📌 Học sinh phổ thông cũng góp mặt**\nThí sinh đến từ 83 trường đại học, cao đẳng và 22 trường THPT chuyên. Đặc biệt, 55 đội của 24 trường THPT chuyên tham gia trại huấn luyện ICPC lần đầu tổ chức tại đây. Riêng chung kết Olympic AI có 63 đội, được chọn từ 193 đội qua vòng sơ loại ba miền.\n\n**📌 Nền móng của AI là tư duy thuật toán**\nBài thi được chấm tự động theo thời gian thực, nên máy không thể “làm hộ” thí sinh. Muốn làm chủ AI, trước hết bạn phải biết chia nhỏ vấn đề, suy luận từng bước và tự kiểm tra kết quả – đó chính là tư duy thuật toán.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: khi gặp bài khó, hãy viết ra các bước giải của mình rồi mới nhờ AI nhận xét.\n• Luyện tư duy thuật toán qua môn Tin học, Toán, thậm chí cả Lịch sử: sắp xếp sự kiện theo trình tự nguyên nhân – diễn biến – kết quả.\n• Dùng AI thì khai báo: ghi rõ phần nào AI gợi ý, phần nào bạn tự làm.\n• Rủ bạn bè lập nhóm tìm hiểu các cuộc thi tin học, AI dành cho học sinh.\n\n🌱 Thử ngay: Chọn một việc quen thuộc (như nấu cơm), viết các bước thành “thuật toán”, rồi hỏi Mầm xem bạn có bỏ sót bước nào không!",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-13",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Thanh Niên",
+    "url": "https://thanhnien.vn/dau-truong-cong-nghe-da-nang-hoi-tu-gan-1200-thi-sinh-tranh-tai-tin-hoc-ai-185261209144727729.htm"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài viết, đâu là “nền móng” để làm chủ AI?",
+   "options": [
+    "Thuộc lòng thật nhiều câu lệnh mẫu",
+    "Tư duy thuật toán: chia nhỏ vấn đề, suy luận từng bước",
+    "Dùng càng nhiều ứng dụng AI càng tốt"
+   ],
+   "ans": 1,
+   "explain": "Bài viết nhấn mạnh muốn làm chủ AI, trước hết cần biết chia nhỏ vấn đề, suy luận từng bước và tự kiểm tra – tức tư duy thuật toán."
+  }
+ },
+ {
+  "title": "Bị ghép ảnh bằng AI: đừng sợ, đừng im lặng, hãy báo ngay! 🆘",
+  "summary": "Kẻ xấu có thể dùng AI ghép ảnh giả chỉ trong khoảng 30 giây. Nếu bị đe dọa, bạn không có lỗi – hãy dừng tương tác và báo người lớn ngay.",
+  "body": "Chỉ cần một tấm ảnh chân dung bình thường bạn đăng lên mạng, kẻ xấu có thể dùng AI ghép thành ảnh, video giả trong khoảng 30 giây. Ảnh thì giả, nhưng nỗi sợ hãi và tổn thương là thật. Nếu chuyện đó xảy ra với bạn hoặc bạn bè, cần làm gì?\n\n**📌 Con số đáng lo**\nTheo Báo Nhân Dân, 10 tháng đầu năm 2026, Tổng đài 111 đã hỗ trợ, can thiệp gần 2.000 vụ trẻ em bị xâm hại; riêng các vụ trên môi trường mạng tăng gấp đôi so với năm trước. Kiểu thường gặp: bắt nạt qua tin nhắn, đe dọa, phát tán ảnh bị cắt ghép để ép nạn nhân làm theo hoặc chuyển tiền.\n\n**📌 Vì sao nhiều bạn im lặng?**\nNhiều bạn sợ bị chê cười, sợ bố mẹ, thầy cô trách mắng hay hiểu lầm. Chúng mình muốn nói rõ: người bị ghép ảnh không có lỗi. Lỗi thuộc về kẻ làm giả và kẻ đe dọa.\n\n**📌 Nhà trường cũng đang chuẩn bị**\nBộ GD&ĐT đã ban hành Quyết định số 3308/QĐ-BGDĐT (12/11/2026) về tài liệu tập huấn cho giáo viên, trong đó có chuyên đề phát hiện, hỗ trợ và xử lý sự cố trực tuyến, gồm cả tình huống deepfake. Nguyên tắc là ưu tiên an toàn và bảo mật danh tính học sinh.\n\n**✅ Bạn có thể làm gì?**\n1. Ngừng nhắn tin với kẻ đe dọa: không làm theo yêu cầu, không chuyển tiền, không tự “xử lý” một mình.\n2. Báo ngay cho bố mẹ, thầy cô hoặc người lớn bạn tin tưởng.\n3. Nhờ người lớn lưu lại tên tài khoản, đường link, tin nhắn đe dọa làm bằng chứng; báo cáo vi phạm với nền tảng, gọi Tổng đài 111 hoặc công an.\n4. Không tải về, không chia sẻ tiếp những hình ảnh như vậy, kể cả “để minh oan” hay “cho bạn xem”.\n5. Không bao giờ dùng AI ghép ảnh bạn bè để trêu đùa: “Dùng AI thì khai báo”, và dùng AI phải tôn trọng người khác.\n• Hạn chế công khai ảnh chân dung rõ mặt; để chế độ riêng tư cho tài khoản.\n\n🌱 Thử ngay: Cùng một người bạn thân, thống nhất “nếu một trong hai bị đe dọa trên mạng thì sẽ báo với ai đầu tiên”. Muốn luyện thêm tình huống, bạn có thể hỏi Mầm nhé!",
+  "category": "An toàn mạng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-13",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Nhân Dân",
+    "url": "https://nhandan.vn/hinh-anh-gia-ton-thuong-that-post1005550.html"
+   }
+  ],
+  "quiz": {
+   "q": "Nếu bị kẻ xấu đe dọa bằng ảnh ghép AI, việc nên làm đầu tiên là gì?",
+   "options": [
+    "Chuyển tiền để kẻ đó xóa ảnh cho nhanh",
+    "Tự nhắn tin tranh cãi để chứng minh ảnh là giả",
+    "Ngừng tương tác và báo ngay cho người lớn tin cậy"
+   ],
+   "ans": 2,
+   "explain": "Bài khuyên không làm theo, không chuyển tiền, không tự xử lý mà báo ngay cho bố mẹ, thầy cô hoặc người lớn tin cậy."
   }
  }
 ]);
