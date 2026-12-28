@@ -102,12 +102,12 @@
       var L = (d && d.list) || []; var admin = ''; try { admin = sessionStorage.getItem('clb_admin') || ''; } catch (_) {}
       listBox.innerHTML = '<div class="v16-pl-hd">👥 Đã có <b>' + (d.n || L.length) + '</b> bạn ký cam kết' + (L.length ? '' : ' – bạn hãy là người đầu tiên!') + '</div>';
       var g = h('div', 'v16-pl-grid'); var me = get('pledge', null);
-      L.forEach(function (p, i) { var c = h('div', 'v16-pl' + (me && me.name && me.name.trim().toLowerCase() === String(p.name).trim().toLowerCase() ? ' me' : ''), '<span>' + (i < 3 ? ['🥇', '🥈', '🥉'][i] : '✍️') + '</span><b>' + esc(p.name) + '</b><small>' + fmt(p.day) + '</small>'); if (admin) { var x = h('button', 'v16-del', '🗑'); x.type = 'button'; x.title = 'Xóa tên này (cô)'; x.addEventListener('click', function () { if (!confirm('Xóa “' + p.name + '” khỏi danh sách?')) return; fetch(API + 'admin/pledge-delete', { method: 'POST', headers: { 'content-type': 'application/json', 'x-admin-key': admin }, body: JSON.stringify({ id: p.id }) }).then(loadList); }); c.appendChild(x); } g.appendChild(c); });
+      L.forEach(function (p, i) { var c = h('div', 'v16-pl' + (me && me.name && me.name.trim().toLowerCase() === String(p.name).trim().toLowerCase() ? ' me' : ''), '<span>' + (i < 3 ? ['🥇', '🥈', '🥉'][i] : '✍️') + '</span><b>' + esc(p.name) + '</b><small>' + fmt(p.day) + '</small>'); if (admin) { var x = h('button', 'v16-del', '🗑'); x.type = 'button'; x.title = 'Xóa tên này (cô)'; x.addEventListener('click', function () { if (!confirm('Xóa “' + p.name + '” khỏi danh sách?')) return; fetch(API + 'pledges', { method: 'POST', headers: { 'content-type': 'application/json', 'x-admin-key': admin }, body: JSON.stringify({ del: p.id }) }).then(loadList); }); c.appendChild(x); } g.appendChild(c); });
       listBox.appendChild(g);
     }).catch(function () { listBox.innerHTML = '<div class="v16-pl-hd">👥 Danh sách các bạn đã ký sẽ hiện ở đây (cần mở trên web CLB).</div>'; });
   }
   function sendPledge(name) {
-    return fetch(API + 'pledge', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name: name }) }).then(function (r) { return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || 'Lỗi'); return d; }); }).then(function () { put('pledge_sent', name); loadList(); });
+    return fetch(API + 'pledges', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name: name }) }).then(function (r) { return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || 'Lỗi'); return d; }); }).then(function () { put('pledge_sent', name); loadList(); });
   }
   function pledge() {
     var card = document.querySelector('#quy-tac .x13-pledge'); if (!card) return false; if (listBox) return true;
