@@ -37,10 +37,10 @@
 
   /* ================= GIỌNG NÓI ================= */
   var TONES = [
-    { id: 'nhi', t: '🐥 Nhí nhảnh', pitch: 1.55, rate: 1.22 },
-    { id: 'lem', t: '😜 Lém lỉnh', pitch: 1.3, rate: 1.18 },
-    { id: 'chi', t: '😎 Chị đại', pitch: 1.05, rate: 1.12 },
-    { id: 'tram', t: '🐻 Trầm ấm', pitch: 0.85, rate: 1.05 }
+    { id: 'nhi', t: '🐥 Nhí nhảnh', pitch: 1.55, rate: 1.42 },
+    { id: 'lem', t: '😜 Lém lỉnh', pitch: 1.3, rate: 1.38 },
+    { id: 'chi', t: '😎 Chị đại', pitch: 1.05, rate: 1.32 },
+    { id: 'tram', t: '🐻 Trầm ấm', pitch: 0.85, rate: 1.22 }
   ];
   var VOICES = [];
   function loadVoices() { try { VOICES = (window.speechSynthesis ? speechSynthesis.getVoices() : []).filter(function (v) { return /^vi/i.test(v.lang); }); } catch (_) { VOICES = []; } }
@@ -51,25 +51,34 @@
   function snd() { var v = get('li_sound', 2); return (v >= 0 && v <= 2) ? v : 2; }
   function clean(t) { return String(t).replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2190}-\u{21FF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}]/gu, '').replace(/[“”"|()]/g, ' ').replace(/\bXP\b/g, 'điểm').replace(/\bAI\b/g, 'Ây Ai').replace(/\s+/g, ' ').trim(); }
   /* nói từng cụm ngắn, câu cảm thán cao giọng hơn, câu hỏi nhấn cuối, chỗ “hí hí/haha” thì phát tiếng cười */
+  /* Nói nhanh, có cảm xúc: tách thành cụm ngắn (theo dấu câu và dấu phẩy), mỗi cụm lên/xuống giọng khác nhau;
+     câu cảm thán cao và nhanh hơn, câu hỏi cao giọng cuối câu, mắng thì gắt (nhanh, giọng hạ), khen thì cao vút; chen tiếng cười, thán từ */
+  var INTJ = { scold: ['Hừ!', 'Trời ơi!', 'Ơ kìa!', 'Ối giời!', 'Này!'], praise: ['Ồ!', 'Wow!', 'Ố là la!', 'Ê!'], laugh: ['Hí hí!', 'Haha!'] };
   function speak(text, mood) {
     if (snd() < 2 || !window.speechSynthesis || !window.SpeechSynthesisUtterance) return;
     var v = voice(); if (!v) return; var T = tone_();
     try { speechSynthesis.cancel(); } catch (_) {}
+    var src = String(text);
+    if (mood === 'scold' && !/^(hừ|trời|ơ|ối|này|haha|hí)/i.test(src.trim()) && Math.random() < 0.55) src = pick(INTJ.scold) + ' ' + src;
+    else if (mood === 'praise' && Math.random() < 0.4) src = pick(INTJ.praise) + ' ' + src;
     var parts = [];
-    String(text).replace(/([!?.…])\s+/g, '$1\n').split('\n').forEach(function (seg) { seg.split(/(hí hí|haha|ha ha|hihi)/i).forEach(function (x) { if (x && x.trim()) parts.push(x); }); });
-    parts.forEach(function (p) {
-      if (/^(hí hí|haha|ha ha|hihi)$/i.test(p.trim())) { var u0 = new SpeechSynthesisUtterance('hi hi'); u0.voice = v; u0.lang = v.lang; u0.pitch = 2; u0.rate = 1.6; u0.volume = 0.9; u0.onstart = function () { sfxRun('laugh'); }; try { speechSynthesis.speak(u0); } catch (_) {} return; }
+    src.replace(/([!?.…])\s+/g, '$1\n').replace(/,\s+/g, ',\n').split('\n').forEach(function (seg) { seg.split(/(hí hí|haha|ha ha|hihi)/i).forEach(function (x) { if (x && x.trim()) parts.push(x); }); });
+    var base = mood === 'scold' ? { p: -0.08, r: 0.12 } : mood === 'praise' ? { p: 0.15, r: 0.05 } : { p: 0, r: 0 };
+    parts.forEach(function (p, k) {
+      if (/^(hí hí|haha|ha ha|hihi)$/i.test(p.trim())) { var u0 = new SpeechSynthesisUtterance(/ha/i.test(p) ? 'ha ha ha' : 'hí hí hí'); u0.voice = v; u0.lang = v.lang; u0.pitch = 2; u0.rate = 1.9; u0.volume = 1; u0.onstart = function () { sfxRun('laugh'); }; try { speechSynthesis.speak(u0); } catch (_) {} return; }
       if (/^[!,.\s]+$/.test(p)) return;
       var c = clean(p); if (!c) return;
       var u = new SpeechSynthesisUtterance(c); u.voice = v; u.lang = v.lang;
-      var ex = /!\s*$/.test(p), q = /\?\s*$/.test(p);
-      u.pitch = Math.min(2, T.pitch + (ex ? 0.15 : 0) + (q ? 0.2 : 0) + (mood === 'scold' ? -0.12 : 0));
-      u.rate = Math.min(1.6, T.rate + (ex ? 0.06 : 0) + (mood === 'scold' ? 0.05 : 0));
+      var ex = /!\s*$/.test(p), q = /\?\s*$/.test(p), short = c.split(' ').length <= 3;
+      var wave = k % 2 ? -0.07 : 0.07;
+      u.pitch = Math.max(0.5, Math.min(2, T.pitch + base.p + wave + (ex ? 0.22 : 0) + (q ? 0.3 : 0) + (short && ex ? 0.15 : 0)));
+      u.rate = Math.max(0.9, Math.min(1.9, T.rate + base.r + (ex ? 0.1 : 0) + (short ? 0.08 : 0) - (q ? 0.05 : 0)));
+      u.volume = 1;
       try { speechSynthesis.speak(u); } catch (_) {}
     });
   }
   function play(name, line, mood) {
-    if (snd() === 0) return;
+    if (snd() === 0) return; if (!mood && (name === 'praise' || name === 'yay')) mood = 'praise'; if (!mood && (name === 'tsk' || name === 'scold' || name === 'sulk')) mood = 'scold';
     var run = function () { sfxRun(name); if (line) setTimeout(function () { speak(line, mood); }, name === 'laugh' ? 650 : 380); };
     var c = ac(); if (c && unlocked) run(); else { pending = run; pendAt = Date.now(); }
   }
