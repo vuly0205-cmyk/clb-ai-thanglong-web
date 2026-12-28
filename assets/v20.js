@@ -11,7 +11,7 @@ window.__V20_IMG = {"big": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A
     if (md >= 501 && md <= 831) return 'summer';
     return 'autumn';
   }
-  var CARDS = ['.x13-w', '.x13-role', '.x13-card', '.x13-pr', '.x13-dlc', '.x13-step', '.x13-cd', '.x13-word', '.x13-tip', '.x13-rule', '.feature-card', '.process-grid article', '.doc-card', '.poster-card', '.v14-card', '.v15-try', '.v16-read', '.v16-plist', '.v15-pick', '.journey-detail', '.join-card', '.news-card'];
+  var CARDS = ['.x13-w', '.x13-role', '.x13-card', '.x13-pr', '.x13-dlc', '.x13-step', '.x13-cd', '.x13-word', '.x13-tip', '.x13-rule', '.feature-card', '.process-grid article', '.doc-card', '.poster-card', '.v14-card', '.v15-try', '.v16-read', '.v16-plist', '.v15-pick', '.v21-card', '.journey-detail', '.join-card', '.news-card'];
   var sel = function (suffix) { return CARDS.map(function (c) { return 'main ' + c + (suffix || ''); }).join(','); };
   var CSS = [
     /* ---------- thẻ sổ tay ---------- */
