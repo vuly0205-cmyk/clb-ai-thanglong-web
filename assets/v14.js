@@ -243,8 +243,9 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
   function hide() { if (!box) return; box.classList.remove('in'); clearTimeout(timer); setTimeout(function () { if (!box.classList.contains('in')) box.hidden = true; }, 250); }
   function showRaw(t, f) { if (!box) build(); panel.hidden = true; box.hidden = false; requestAnimationFrame(function () { box.classList.add('in'); }); txt.textContent = t; face.textContent = f; box.classList.remove('scold', 'praise'); box.querySelector('.ml-act').hidden = true; }
   function bounce(cls) { ava.classList.remove('shake', 'hop'); void ava.offsetWidth; ava.classList.add(cls); }
+  function focusing() { var b = document.querySelector('#uom-mam .x13-timer button'); return !!(b && /Tạm dừng/.test(b.textContent)); }
   function say(why) {
-    if (lv() === 0) return; if (!box) build(); if (document.body.classList.contains('v16-rec')) return;
+    if (lv() === 0 || focusing()) return; if (!box) build(); if (document.body.classList.contains('v16-rec')) return;
     var L = lines(state(), why);
     showRaw(L[0], pick(['😤', '😾', '🤨', '😒'])); box.classList.add('scold'); bounce('shake'); play('scold', L[0], 'scold');
     clearTimeout(timer); clearTimeout(hideT);
