@@ -24,12 +24,14 @@
       mot: [[0, _, 2, _, 4, _, 7, _, 4, _, 2, _, 4, _, _, _], [2, _, 4, _, 5, _, 4, _, 2, _, 0, _, 2, _, _, _]], bass: 'bounce' },
     garden: { t: '🌱 Vườn Mầm thư thái', bpm: 84, root: 65, sc: 'pent', prog: [0, 3, 2, 4], lead: 'sine', lv: 0.2, drum: 'none', echo: true,
       mot: [[0, _, _, _, 2, _, 4, _, _, _, 3, _, 2, _, _, _], [4, _, _, 3, _, 2, _, _, 0, _, _, _, _, _, _, _]], bass: '4' },
+    song: { t: '🎶 Bài hát CLB: Năm điều nhớ nha' },
     chill: { t: '☕ Lo-fi chill tập trung', bpm: 72, root: 62, sc: 'dor', prog: [0, 3, 6, 2], lead: 'sine', lv: 0.07, drum: 'lofi', echo: true, pad: true, swing: 0.18,
       mot: [[_, _, 4, _, _, _, 2, _, _, _, _, _, 0, _, _, _], [_, _, _, _, 6, _, 4, _, _, _, 2, _, _, _, _, _], [_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _]], bass: 'lofi' },
     party: { t: '📸 Photobooth quẩy', bpm: 124, root: 60, sc: 'maj', prog: [0, 4, 5, 3], lead: 'square', lv: 0.1, drum: 'party',
       mot: [[0, _, 4, 7, _, 4, 0, _, 2, _, 5, 9, _, 5, 2, _], [4, _, 7, 11, _, 7, 4, 7, 5, 4, 2, 0, 2, _, _, _]], bass: 'bounce' }
   };
   function pickTrack() {
+    if (visible('mo-hinh')) return 'song';
     if (visible('uom-mam') && focusing()) return 'chill';
     if (visible('photobooth')) return 'party';
     if (visible('thu-thach')) return 'garden';
@@ -39,7 +41,7 @@
   function focusing() { var b = document.querySelector('#uom-mam .x13-timer button'); return !!(b && /Tạm dừng/.test(b.textContent)); }
   function visible(id) { var s = document.getElementById(id); return !!(s && !s.classList.contains('view-off') && !s.hidden && s.offsetParent !== null); }
 
-  var ctx = null, master = null, echoIn = null, timer = null, cur = null, T = null, step = 0, nextT = 0, mp3 = null, useMp3 = false, playing = false;
+  var song = null, ctx = null, master = null, echoIn = null, timer = null, cur = null, T = null, step = 0, nextT = 0, mp3 = null, useMp3 = false, playing = false;
   var hz = function (n) { return 440 * Math.pow(2, (n - 69) / 12); };
   function deg(tr, chord, d) { var S = SCALES[tr.sc], L = S.length; var k = chord + d; var o = Math.floor(k / L); return tr.root + S[((k % L) + L) % L] + 12 * o; }
   function note(type, f, t, dur, vol, out) {
@@ -95,6 +97,14 @@
     if (ctx.state === 'suspended') ctx.resume(); return true;
   }
   function startTrack(id) {
+    if (id === 'song') {
+      if (cur === 'song' && playing) return;
+      if (playing) stop();
+      song = song || new Audio('assets/nam-dieu-nho-nha.m4a'); song.loop = true; song.volume = 0; cur = 'song'; playing = true;
+      song.play().then(function () { var v = 0; var f = setInterval(function () { v = Math.min(0.7, v + 0.07); song.volume = v; if (v >= 0.7) clearInterval(f); }, 120); }).catch(function () { playing = false; cur = null; paint(); });
+      paint(); return;
+    }
+    if (song && cur === 'song') { song.pause(); }
     if (useMp3 && mp3) { if (!playing) { mp3.play().catch(function () {}); playing = true; } cur = 'mp3'; paint(); return; }
     if (!ensureCtx()) return;
     if (cur === id && playing) return;
@@ -108,7 +118,7 @@
   }
   function stop() {
     if (!playing) return; playing = false; cur = null;
-    if (mp3) mp3.pause();
+    if (mp3) mp3.pause(); if (song) song.pause();
     if (ctx && master) { var m = master; try { m.gain.cancelScheduledValues(ctx.currentTime); m.gain.setValueAtTime(m.gain.value, ctx.currentTime); m.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.4); } catch (_) {} setTimeout(function () { try { m.disconnect(); } catch (_) {} }, 500); master = null; }
     clearInterval(timer); timer = null; paint();
   }
