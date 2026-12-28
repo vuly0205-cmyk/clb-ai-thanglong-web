@@ -99,6 +99,36 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
   function hasClip(text) { return VKEYS.length && vplan(text).some(function (x) { return x.c; }); }
   var vsrc = function (id) { return 'assets/voice/m' + ('00' + id).slice(-3) + '.mp3?v=1'; };
   var missing = {};
+  /* Đọc thẳng file assets/giong-mam-li.zip (cô đã tải lên) – giải nén ngay trong trình duyệt, không cần giải nén trên GitHub */
+  var ZIP = null, zipP = null, zurl = {};
+  function loadZip() {
+    if (zipP) return zipP;
+    zipP = fetch('assets/giong-mam-li.zip?v=1').then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(function (buf) {
+      var dv = new DataView(buf), n = buf.byteLength, e = -1;
+      for (var i = n - 22; i >= Math.max(0, n - 70000); i--) if (dv.getUint32(i, true) === 0x06054b50) { e = i; break; }
+      if (e < 0) throw 0;
+      var cnt = dv.getUint16(e + 10, true), p = dv.getUint32(e + 16, true), map = {}, td = new TextDecoder();
+      for (var k = 0; k < cnt; k++) {
+        if (dv.getUint32(p, true) !== 0x02014b50) break;
+        var meth = dv.getUint16(p + 10, true), csz = dv.getUint32(p + 20, true), nl = dv.getUint16(p + 28, true), xl = dv.getUint16(p + 30, true), cl = dv.getUint16(p + 32, true), lo = dv.getUint32(p + 42, true);
+        var name = td.decode(new Uint8Array(buf, p + 46, nl)); var m = name.match(/m(\d{3})\.mp3$/);
+        if (m) { var ds = lo + 30 + dv.getUint16(lo + 26, true) + dv.getUint16(lo + 28, true); map[+m[1]] = { meth: meth, off: ds, len: csz }; }
+        p += 46 + nl + xl + cl;
+      }
+      ZIP = { buf: buf, map: map }; return ZIP;
+    }).catch(function () { ZIP = { map: {} }; return ZIP; });
+    return zipP;
+  }
+  function zipClip(id) {
+    if (zurl[id]) return Promise.resolve(zurl[id]);
+    return loadZip().then(function (z) {
+      var en = z.map[id]; if (!en) return null; var raw = new Uint8Array(z.buf, en.off, en.len);
+      var done = function (data) { var u = URL.createObjectURL(new Blob([data], { type: 'audio/mpeg' })); zurl[id] = u; return u; };
+      if (en.meth === 0) return done(raw);
+      if (en.meth === 8 && window.DecompressionStream) { var st = new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate-raw')); return new Response(st).arrayBuffer().then(done); }
+      return null;
+    }).catch(function () { return null; });
+  }
   var curAudio = null, seqTok = 0;
   function stopVoice() { seqTok++; if (curAudio) { try { curAudio.pause(); } catch (_) {} curAudio = null; } try { speechSynthesis.cancel(); } catch (_) {} }
   function ttsOne(t, mood, done) {
@@ -111,14 +141,23 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
     (function next() {
       if (tok !== seqTok || i >= items.length) return; var it = items[i++];
       if (it.t) return ttsOne(it.t, mood, next);
-      var id = it.c[1]; if (missing[id]) { var tx = it.tx; return tx ? ttsOne(tx, mood, next) : next(); }
-      var a = new Audio(vsrc(id)); curAudio = a; a.volume = 1; var fired = false;
-      var fb = function () { if (fired) return; fired = true; missing[id] = 1; if (it.tx) ttsOne(it.tx, mood, next); else next(); };
-      a.onended = function () { if (fired) return; fired = true; next(); }; a.onerror = fb;
-      var p = a.play(); if (p && p.catch) p.catch(fb);
+      var id = it.c[1];
+      var tts = function () { if (it.tx) ttsOne(it.tx, mood, next); else next(); };
+      var playUrl = function (url, onFail) {
+        if (tok !== seqTok) return; var a = new Audio(url); curAudio = a; a.volume = 1; var fired = false;
+        var fb = function () { if (fired) return; fired = true; onFail(); };
+        a.onended = function () { if (fired) return; fired = true; next(); }; a.onerror = fb;
+        var p = a.play(); if (p && p.catch) p.catch(fb);
+      };
+      zipClip(id).then(function (u) {
+        if (tok !== seqTok) return;
+        if (u) return playUrl(u, tts);
+        if (missing[id]) return tts();
+        playUrl(vsrc(id), function () { missing[id] = 1; tts(); });
+      });
     })();
   }
-  function prefetchVoice() { var need = {}; QUICK_ALL().forEach(function (t) { vplan(t).forEach(function (x) { if (x.c) need[x.c[1]] = 1; }); }); Object.keys(need).forEach(function (id, k) { setTimeout(function () { var a = new Audio(); a.preload = 'auto'; a.onerror = function () { missing[id] = 1; }; a.src = vsrc(+id); }, 1500 + k * 250); }); }
+  function prefetchVoice() { setTimeout(loadZip, 1500); }
   function play(name, line, mood) {
     if (snd() === 0) return; if (!mood && (name === 'praise' || name === 'yay')) mood = 'praise'; if (!mood && (name === 'tsk' || name === 'scold' || name === 'sulk')) mood = 'scold';
     var real = line && snd() === 2 && hasClip(line);
