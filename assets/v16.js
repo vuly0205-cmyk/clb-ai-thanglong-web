@@ -124,7 +124,7 @@
   function boot() {
     if (!document.getElementById('v16-css')) { var st = document.createElement('style'); st.id = 'v16-css'; st.textContent = CSS; document.head.appendChild(st); }
     var n = 0; (function wait() { var a = reader(), b = pledge(); if (!(a && b) && n++ < 80) setTimeout(wait, 300); })();
-    setInterval(loadList, 60000);
+    setInterval(function () { var s = document.getElementById('quy-tac'); if (s && !s.classList.contains('view-off')) loadList(); }, 60000);
   }
   var CSS = [
     '.v16-read{margin-top:18px;background:#fff;border:3px solid #c9f0dd;border-radius:22px;padding:16px;display:grid;gap:10px;box-shadow:0 6px 0 #b4e9cf}',

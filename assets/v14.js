@@ -198,12 +198,13 @@
   /* ================= MÓC VÀO MỌI CHỖ TRÊN WEB ================= */
   function watch() {
     /* 1) Khung cổ vũ đúng/sai dùng chung của tất cả game, quiz, câu hỏi bài viết */
-    new MutationObserver(function (ms) {
-      ms.forEach(function (m) {
-        var t = m.target; if (!t || t.id !== 'mamCheer') return;
-        if (t.classList.contains('show') && !t._mlSeen) { t._mlSeen = true; quick(t.classList.contains('ok'), t); setTimeout(function () { t._mlSeen = false; }, 300); }
-      });
-    }).observe(document.body, { attributes: true, attributeFilter: ['class'], subtree: true });
+    /* chỉ theo dõi đúng khung #mamCheer (không theo dõi cả trang → web nhẹ hơn) */
+    function hookCheer() {
+      var t = document.getElementById('mamCheer'); if (!t || t._mlHook) return; t._mlHook = 1;
+      new MutationObserver(function () { if (t.classList.contains('show') && !t._mlSeen) { t._mlSeen = true; quick(t.classList.contains('ok'), t); setTimeout(function () { t._mlSeen = false; }, 300); } }).observe(t, { attributes: true, attributeFilter: ['class'] });
+      if (t.classList.contains('show')) { t._mlSeen = true; quick(t.classList.contains('ok'), t); setTimeout(function () { t._mlSeen = false; }, 300); }
+    }
+    hookCheer(); new MutationObserver(hookCheer).observe(document.body, { childList: true });
     /* 2) Thông báo nhỏ (toast) */
     var tt = document.getElementById('toast'); var last = '';
     if (tt) new MutationObserver(function () {
@@ -268,9 +269,27 @@
   var KICK = { '01 / VỀ CHÚNG MÌNH': 'VỀ CLB', '02 / HỌC LIỆU CỦA CLB': 'KHU 1 · HIỂU', '20 CÂU LỆNH MẪU': 'KHU 1 · HIỂU · 20 CÂU LỆNH MẪU', 'GÓC TUYÊN TRUYỀN': 'KHU 1 · HIỂU · INFOGRAPHIC', '04 / SÂN CHƠI AI': 'KHU 2 · LUYỆN', '05 / THỬ THÁCH TỰ HỌC': 'KHU 2 · LUYỆN', 'KHO TÀI LIỆU': 'KHU 3 · TRA CỨU', 'BÀI VIẾT & HOẠT ĐỘNG': 'KHU 3 · TRA CỨU · BÀI VIẾT', '🔥 CHUỖI LỬA & THÚ CƯNG': 'KHU 4 · KIỂM TRA · CHUỖI LỬA', '06 / KẾT NỐI CÙNG CLB': 'KẾT NỐI CÙNG CLB' };
   function tidy() { document.querySelectorAll('.section-kicker').forEach(function (k) { var t = k.textContent.trim(); if (KICK[t]) k.textContent = KICK[t]; }); }
 
+  /* ⚡ CHẾ ĐỘ MƯỢT (mặc định bật): hiệu ứng lặp mãi chỉ chạy 1 lần, bỏ làm mờ nền, ảnh tải dần, danh sách dài chỉ vẽ khi cuộn tới */
+  function lite() {
+    var st = document.createElement('style'); st.id = 'clb-lite-css';
+    st.textContent = [
+      'html.clb-lite *,html.clb-lite *:before,html.clb-lite *:after{animation-iteration-count:1!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}',
+      'html.clb-lite .hero-glow,html.clb-lite .art-orb,html.clb-lite .glitter,html.clb-lite .sparkle,html.clb-lite .arcade-stars{display:none!important}',
+      'html.clb-lite .v18-music.on,html.clb-lite .v16-rec.on,html.clb-lite .v17-cd.pop,html.clb-lite .v17-flash.on,html.clb-lite .ml-ava.shake,html.clb-lite .ml-ava.hop{animation-iteration-count:2!important}',
+      '.article-grid>*,.prompt-grid>*,.doc-grid>*,.x13-pr,.v16-pl,.poster-grid>*,.day-item{content-visibility:auto;contain-intrinsic-size:auto 320px}.v14-st{content-visibility:auto;contain-intrinsic-size:auto 750px}',
+      '.v14-pin i{animation:none!important}',
+      '.clb-lite-btn{border:0;background:rgba(255,255,255,.18);color:inherit;border-radius:99px;padding:6px 12px;font:inherit;font-size:13px;font-weight:800;cursor:pointer;margin-left:8px}'
+    ].join('\n');
+    document.head.appendChild(st);
+    var onLite = get('lite', true); document.documentElement.classList.toggle('clb-lite', !!onLite);
+    var fb = document.querySelector('.footer-bottom');
+    if (fb && !fb.querySelector('.clb-lite-btn')) { var b = document.createElement('button'); b.type = 'button'; b.className = 'clb-lite-btn'; var p = function () { b.textContent = get('lite', true) ? '⚡ Chế độ mượt: Bật (bấm để bật hiệu ứng đầy đủ)' : '✨ Hiệu ứng đầy đủ (bấm để chạy mượt hơn)'; }; p(); b.addEventListener('click', function () { var v = !get('lite', true); put('lite', v); document.documentElement.classList.toggle('clb-lite', v); p(); }); fb.appendChild(b); }
+    var lazy = function () { document.querySelectorAll('img:not([loading])').forEach(function (im) { var r = im.getBoundingClientRect(); if (r.top > innerHeight * 1.5 || r.width === 0) im.loading = 'lazy'; im.decoding = 'async'; }); };
+    lazy(); document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a[href^="#"]')) setTimeout(lazy, 400); }, true);
+  }
   function start() {
     if (!document.getElementById('v14-css')) { var st = document.createElement('style'); st.id = 'v14-css'; st.textContent = CSS; document.head.appendChild(st); }
-    tidy(); setInterval(tidy, 3000); watch();
+    tidy(); var tn = 0, ti = setInterval(function () { tidy(); if (++tn > 6) clearInterval(ti); }, 3000); watch(); lite();
     var l = lv();
     if (l > 0 && !snoozed()) setTimeout(function () { if (!snoozed()) say('load'); }, l === 3 ? 2200 : 3800);
     var idle = 0; ['click', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) { window.addEventListener(ev, function () { idle = 0; }, { passive: true }); });
