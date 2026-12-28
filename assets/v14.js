@@ -103,8 +103,8 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
   var ZIP = null, zipP = null, zurl = {};
   function loadZip() {
     if (zipP) return zipP;
-    var NAMES = ['giong-mam-li-ngau.zip', 'giong-mam-lem-linh.zip', 'giong-mam-li.zip'];
-    var tryFetch = function (i) { if (i >= NAMES.length) return Promise.reject(0); return fetch('assets/' + NAMES[i] + '?v=2').then(function (r) { var ct = r.headers.get('content-type') || ''; if (!r.ok || /html/.test(ct)) return tryFetch(i + 1); return r.arrayBuffer(); }).catch(function () { return tryFetch(i + 1); }); };
+    var NAMES = ['giong-mam-lem-linh.zip', 'giong-mam-li-ngau.zip', 'giong-mam-li.zip'];
+    var tryFetch = function (i) { if (i >= NAMES.length) return Promise.reject(0); return fetch('assets/' + NAMES[i] + '?v=3').then(function (r) { var ct = r.headers.get('content-type') || ''; if (!r.ok || /html/.test(ct)) return tryFetch(i + 1); return r.arrayBuffer(); }).catch(function () { return tryFetch(i + 1); }); };
     zipP = tryFetch(0).then(function (buf) {
       var dv = new DataView(buf), n = buf.byteLength, e = -1;
       for (var i = n - 22; i >= Math.max(0, n - 70000); i--) if (dv.getUint32(i, true) === 0x06054b50) { e = i; break; }

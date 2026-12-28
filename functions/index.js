@@ -25,7 +25,7 @@ export async function onRequestGet({ request, env, next, waitUntil }) {
   let html = await res.text();
   PAIRS.forEach(([a, b]) => { html = html.split(a).join(b); });
   if (!html.includes('v9.js')) html = html.replace('<script src="articles.js"></script>', '<script src="articles.js"></script>\n<script src="v9.js?v=2"></script>\n<script src="v10.js?v=1"></script>\n<script src="v11.js?v=1"></script>\n<script src="v12.js?v=1"></script>\n<script src="assets/v13.js?v=2"></script>');
-  html = html.replace('<script src="app.js"></script>', '<script src="app.js?v=13b"></script>\n<script src="assets/v14.js?v=8"></script>\n<script src="assets/v15.js?v=2"></script>\n<script src="assets/v16.js?v=4"></script>\n<script src="assets/v17.js?v=2"></script>\n<script src="assets/v18.js?v=3"></script>\n<script src="assets/v19.js?v=2"></script>\n<script src="assets/v20.js?v=1"></script>');
+  html = html.replace('<script src="app.js"></script>', '<script src="app.js?v=13b"></script>\n<script src="assets/v14.js?v=9"></script>\n<script src="assets/v15.js?v=2"></script>\n<script src="assets/v16.js?v=4"></script>\n<script src="assets/v17.js?v=2"></script>\n<script src="assets/v18.js?v=3"></script>\n<script src="assets/v19.js?v=2"></script>\n<script src="assets/v20.js?v=1"></script>');
   const headers = new Headers(res.headers); headers.delete('content-length'); headers.set('cache-control', 'no-cache');
   return new Response(html, { status: res.status, headers });
 }
