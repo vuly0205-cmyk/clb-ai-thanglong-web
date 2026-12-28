@@ -26,10 +26,10 @@
   function verdict(sc, said, target) {
     var m = sc.miss.slice(0, 2).map(function (w) { return '“' + w + '”'; }).join(' với ');
     if (!said) return ['Haha, nói gì nhỏ xíu Mầm nghe không ra luôn! Nói to lên, rõ từng chữ nha! 😜', 'laugh', 0];
-    if (sc.p >= 0.9) return [pick(['Ố là la! Chuẩn như người bản xứ luôn! Hí hí, Mầm ghen tị ghê 🤩', 'Trời ơi, đọc hay vậy ai chịu nổi! Perfect! 💯', 'Hứ, đọc chuẩn quá Mầm hết chỗ chê luôn! 😤💚']), 'yay', 3];
-    if (sc.p >= 0.7) return ['Khá lắm đó! Nhưng ' + m + ' hơi lơ lớ nha. Nghe mẫu rồi đọc lại cho chuẩn! 😏', 'praise', 2];
-    if (sc.p >= 0.4) return ['Ơ kìa, Mầm chỉ nghe ra “' + said + '” thôi! ' + (m ? m + ' đâu rồi? ' : '') + 'Đọc chậm lại nào 😤', 'tsk', 1];
-    return ['Ui da, Mầm nghe thành “' + said + '” luôn á! Hí hí. Bấm 🐢 nghe chậm rồi đọc lại nha 💪', 'laugh', 0];
+    if (sc.p >= 0.9) return [pick(['Ờ, chuẩn đó. Đừng vội tự hào, đọc thêm lần nữa cho chắc 😏', 'Được! Phát âm ổn rồi. Mai Mầm kiểm tra lại đó 😎', 'Chuẩn. Hứ, không có gì để chê luôn 😤']), 'praise', 3];
+    if (sc.p >= 0.7) return ['Tạm được. ' + m + ' còn lơ lớ lắm đó. Nghe mẫu rồi đọc lại! 😏', 'tsk', 2];
+    if (sc.p >= 0.4) return ['Mầm chỉ nghe ra “' + said + '” thôi! ' + (m ? m + ' đâu rồi? ' : '') + 'Đọc to, rõ từng chữ coi nào! 😤', 'tsk', 1];
+    return ['Haha, Mầm nghe thành “' + said + '” luôn á! Đọc kiểu gì vậy? Bấm 🐢 nghe chậm rồi đọc lại ngay! 😤', 'laugh', 0];
   }
   function reader() {
     var card = document.querySelector('#anh-ngu .x13-word'); if (!card || document.getElementById('v16-read')) return !!document.getElementById('v16-read');
