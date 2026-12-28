@@ -24,15 +24,19 @@
       mot: [[0, _, 2, _, 4, _, 7, _, 4, _, 2, _, 4, _, _, _], [2, _, 4, _, 5, _, 4, _, 2, _, 0, _, 2, _, _, _]], bass: 'bounce' },
     garden: { t: '🌱 Vườn Mầm thư thái', bpm: 84, root: 65, sc: 'pent', prog: [0, 3, 2, 4], lead: 'sine', lv: 0.2, drum: 'none', echo: true,
       mot: [[0, _, _, _, 2, _, 4, _, _, _, 3, _, 2, _, _, _], [4, _, _, 3, _, 2, _, _, 0, _, _, _, _, _, _, _]], bass: '4' },
+    chill: { t: '☕ Lo-fi chill tập trung', bpm: 72, root: 62, sc: 'dor', prog: [0, 3, 6, 2], lead: 'sine', lv: 0.07, drum: 'lofi', echo: true, pad: true, swing: 0.18,
+      mot: [[_, _, 4, _, _, _, 2, _, _, _, _, _, 0, _, _, _], [_, _, _, _, 6, _, 4, _, _, _, 2, _, _, _, _, _], [_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _]], bass: 'lofi' },
     party: { t: '📸 Photobooth quẩy', bpm: 124, root: 60, sc: 'maj', prog: [0, 4, 5, 3], lead: 'square', lv: 0.1, drum: 'party',
       mot: [[0, _, 4, 7, _, 4, 0, _, 2, _, 5, 9, _, 5, 2, _], [4, _, 7, 11, _, 7, 4, 7, 5, 4, 2, 0, 2, _, _, _]], bass: 'bounce' }
   };
   function pickTrack() {
+    if (visible('uom-mam') && focusing()) return 'chill';
     if (visible('photobooth')) return 'party';
     if (visible('thu-thach')) return 'garden';
     if (visible('tro-choi')) { var a = document.querySelector('#tro-choi .gtab.active'); var g = a && a.dataset.g; return TRACKS[g] ? g : 'arena'; }
     return null;
   }
+  function focusing() { var b = document.querySelector('#uom-mam .x13-timer button'); return !!(b && /Tạm dừng/.test(b.textContent)); }
   function visible(id) { var s = document.getElementById(id); return !!(s && !s.classList.contains('view-off') && !s.hidden && s.offsetParent !== null); }
 
   var ctx = null, master = null, echoIn = null, timer = null, cur = null, T = null, step = 0, nextT = 0, mp3 = null, useMp3 = false, playing = false;
@@ -44,6 +48,11 @@
     g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
     g.connect(out || master); o.start(t); o.stop(t + dur + 0.03);
   }
+  function pad(f, t, dur, vol) {
+    [-6, 6].forEach(function (det) { var o = ctx.createOscillator(), g = ctx.createGain(), lp = ctx.createBiquadFilter(); o.type = 'triangle'; o.frequency.setValueAtTime(f, t); o.detune.value = det; lp.type = 'lowpass'; lp.frequency.value = 1400;
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.25); g.gain.setValueAtTime(vol, t + dur * 0.7); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.connect(lp); lp.connect(g); g.connect(echoIn || master); o.start(t); o.stop(t + dur + 0.05); });
+  }
   var nb = null;
   function noise(t, vol, hp, dur) {
     if (!nb) { nb = ctx.createBuffer(1, ctx.sampleRate * 0.2, ctx.sampleRate); var d = nb.getChannelData(0); for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
@@ -54,6 +63,7 @@
   function drums(kind, i, t) {
     var b = i % 16;
     if (kind === 'none') return;
+    if (kind === 'lofi') { if (b === 0 || b === 10) kick(t, 0.32); if (b === 4 || b === 12) { var s2 = ctx.createBufferSource(), g2 = ctx.createGain(), lp = ctx.createBiquadFilter(); if (!nb) noise(t, 0.0001, 9000, 0.01); s2.buffer = nb; lp.type = 'bandpass'; lp.frequency.value = 1800; lp.Q.value = 0.7; g2.gain.setValueAtTime(0.09, t); g2.gain.exponentialRampToValueAtTime(0.0001, t + 0.18); s2.connect(lp); lp.connect(g2); g2.connect(master); s2.start(t); s2.stop(t + 0.2); } if (b % 2 === 0) noise(t, 0.012, 9000, 0.02); if (Math.random() < 0.25) noise(t + Math.random() * 0.1, 0.008 + Math.random() * 0.01, 3000, 0.008); return; }
     if (kind === 'tick') { if (b % 4 === 0) noise(t, 0.05, 8000, 0.03); if (b === 0) kick(t, 0.25); return; }
     if (kind === 'soft') { if (b % 8 === 0) kick(t, 0.25); if (b % 4 === 2) noise(t, 0.04, 7000, 0.03); return; }
     if (kind === 'light') { if (b % 8 === 0) kick(t, 0.35); if (b % 2 === 0) noise(t, b % 4 === 2 ? 0.08 : 0.035, 7000, 0.03); if (b === 12) noise(t, 0.1, 1800, 0.08); return; }
@@ -64,6 +74,7 @@
     var b = i % 16, S16 = 60 / tr.bpm / 4, r = deg(tr, chord, 0) - 24;
     if (tr.bass === '8') { if (b % 2 === 0) note('triangle', hz(b % 4 === 2 ? r + 12 : r), t, S16 * 1.7, 0.32); }
     else if (tr.bass === 'bounce') { if (b % 4 === 0) note('triangle', hz(r), t, S16 * 1.8, 0.34); if (b % 4 === 2) note('triangle', hz(deg(tr, chord, 4) - 24), t, S16 * 1.5, 0.26); }
+    else if (tr.bass === 'lofi') { if (b === 0) note('sine', hz(r), t, S16 * 7, 0.3); if (b === 8) note('sine', hz(r + 7), t, S16 * 6, 0.22); }
     else if (tr.bass === 'drone') { if (b === 0) note('sine', hz(r), t, S16 * 15, 0.3); }
     else if (b % 4 === 0) note('triangle', hz(r), t, S16 * 3.5, 0.3);
   }
@@ -74,8 +85,9 @@
       var d = mot[b];
       if (d !== null && d !== undefined) { var n = deg(T, chord, d); if (bar % 8 >= 6) n += 12 * (b % 2 ? 0 : 0); note(T.lead, hz(n), nextT, S16 * (T.lead === 'sine' ? 3 : 1.6), T.lv, T.echo ? echoIn : null); if (T.lead === 'square' && bar % 4 === 3 && b % 4 === 0) note('triangle', hz(n + 12), nextT, S16, 0.05); }
       if (b % 8 === 0 && (T.bass === '4' || T.drum === 'none')) note('triangle', hz(deg(T, chord, 2)), nextT, S16 * 6, 0.07);
+      if (T.pad && b === 0) { [0, 2, 4, 6].forEach(function (dd, q) { pad(hz(deg(T, chord, dd) - 12), nextT + q * 0.03, S16 * 16, 0.045); }); }
       bassLine(T, step, nextT, chord); drums(T.drum, step, nextT);
-      nextT += S16; step++;
+      nextT += S16 * (T.swing ? (b % 2 ? 1 - T.swing : 1 + T.swing) : 1); step++;
     }
   }
   function ensureCtx() {
@@ -89,7 +101,7 @@
     var old = master; if (old) { try { old.gain.cancelScheduledValues(ctx.currentTime); old.gain.setValueAtTime(old.gain.value, ctx.currentTime); old.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.35); } catch (_) {} setTimeout(function () { try { old.disconnect(); } catch (_) {} }, 450); }
     clearInterval(timer);
     T = TRACKS[id]; cur = id; step = 0; playing = true;
-    master = ctx.createGain(); master.gain.value = 0.0001; master.connect(ctx.destination); master.gain.exponentialRampToValueAtTime(0.3, ctx.currentTime + 0.9);
+    master = ctx.createGain(); master.gain.value = 0.0001; master.connect(ctx.destination); master.gain.exponentialRampToValueAtTime(id === 'chill' ? 0.22 : 0.3, ctx.currentTime + (id === 'chill' ? 2.5 : 0.9));
     echoIn = ctx.createGain(); echoIn.connect(master);
     if (T.echo) { var dl = ctx.createDelay(1); dl.delayTime.value = 60 / T.bpm * 0.75; var fb = ctx.createGain(); fb.gain.value = 0.35; echoIn.connect(dl); dl.connect(fb); fb.connect(dl); dl.connect(master); }
     nextT = ctx.currentTime + 0.08; timer = setInterval(schedule, 40); paint();
@@ -116,9 +128,35 @@
     fetch('assets/nhac-nen.mp3', { method: 'HEAD' }).then(function (r) { if (r.ok && /audio|mpeg/.test(r.headers.get('content-type') || '')) { mp3 = new Audio('assets/nhac-nen.mp3'); mp3.loop = true; mp3.volume = 0.35; useMp3 = true; } }).catch(function () {});
     ['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) { window.addEventListener(ev, function () { if (!gestured) { gestured = true; setTimeout(check, 50); } }, { capture: true, passive: true }); });
     document.addEventListener('visibilitychange', check);
-    document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('.gtab, a[href^="#"]')) setTimeout(check, 120); }, true);
+    document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('.gtab, a[href^="#"], #uom-mam .x13-timer button')) setTimeout(check, 120); }, true);
     window.addEventListener('hashchange', function () { setTimeout(check, 150); });
     setInterval(check, 2500);
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(boot, 900); }); else setTimeout(boot, 900);
+  /* ⏳ Đếm ngược kì thi: mỗi giây kêu “tích – tắc” (chỉ khi ô đếm ngược đang hiện trên màn hình) */
+  var TK = 'clbmam_tick'; function tickOn() { try { return localStorage.getItem(TK) !== '0'; } catch (_) { return true; } }
+  var lastTick = 0, flip = false, seen = new WeakSet(), inView = new Set();
+  function tickSound() {
+    if (!gestured || document.hidden || !tickOn() || !ensureCtx()) return;
+    var now = Date.now(); if (now - lastTick < 600) return; lastTick = now; flip = !flip;
+    var t = ctx.currentTime + 0.01, o = ctx.createOscillator(), g = ctx.createGain(), bp = ctx.createBiquadFilter();
+    o.type = 'triangle'; o.frequency.setValueAtTime(flip ? 1900 : 1350, t); o.frequency.exponentialRampToValueAtTime(flip ? 1500 : 1000, t + 0.04);
+    bp.type = 'bandpass'; bp.frequency.value = flip ? 1800 : 1250; bp.Q.value = 4;
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.16, t + 0.004); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.07);
+    o.connect(bp); bp.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t + 0.09);
+  }
+  function hookCountdowns() {
+    document.querySelectorAll('.x13-cd').forEach(function (box) {
+      if (seen.has(box)) return; seen.add(box);
+      var sec = box.querySelector('.x13-cd-nums > div:nth-child(4) > b'); if (!sec) return;
+      var top = box.querySelector('.x13-cd-top');
+      if (top && !top.querySelector('.v18-tick')) { var b = document.createElement('button'); b.type = 'button'; b.className = 'v18-tick'; var pt = function () { b.textContent = tickOn() ? '🔊' : '🔇'; b.title = tickOn() ? 'Tắt tiếng tích tắc' : 'Bật tiếng tích tắc'; }; pt(); b.addEventListener('click', function () { try { localStorage.setItem(TK, tickOn() ? '0' : '1'); } catch (_) {} document.querySelectorAll('.v18-tick').forEach(function (x) { x.textContent = tickOn() ? '🔊' : '🔇'; }); }); top.appendChild(b); }
+      if (window.IntersectionObserver) new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) inView.add(box); else inView.delete(box); }); }).observe(box);
+      new MutationObserver(function () { var msg = (box.querySelector('.x13-cd-msg') || {}).textContent || ''; if (/Đã thi xong/.test(msg)) return; if (inView.has(box) && box.offsetParent !== null) tickSound(); }).observe(sec, { childList: true, characterData: true, subtree: true });
+    });
+  }
+  function bootTick() {
+    var st = document.createElement('style'); st.textContent = '.x13-cd-top{position:relative}.v18-tick{position:absolute;top:0;right:0;border:0;background:#f1edff;border-radius:50%;width:30px;height:30px;cursor:pointer;font-size:15px}';
+    document.head.appendChild(st); hookCountdowns(); setInterval(hookCountdowns, 3000);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(boot, 900); setTimeout(bootTick, 1500); }); else { setTimeout(boot, 900); setTimeout(bootTick, 1500); }
 })();
