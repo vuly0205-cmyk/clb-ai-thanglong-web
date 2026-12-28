@@ -31,17 +31,12 @@
   function boot() {
     var st = document.createElement('style'); st.textContent = '.v19-wait{margin-left:8px;border:2px solid #d9d4f2;background:#fff;color:#4b4f78;border-radius:99px;padding:6px 12px;font:inherit;font-size:13.5px;font-weight:800;cursor:pointer}';
     document.head.appendChild(st);
-    new MutationObserver(function (ms) {
-      ms.forEach(function (m) {
-        var t = m.target;
-        if (m.type === 'attributes') {
-          if (t.id === 'mamCheer' && t.classList.contains('show')) { lastOk = t.classList.contains('ok'); lastAt = Date.now(); }
-          if (t.id === 'quizNext') { if (t.hidden) t.dataset.v19 = ''; else setTimeout(function () { arm(t); }, 60); }
-          return;
-        }
-        m.addedNodes.forEach(function (n) { if (n.nodeType === 1) { if (n.tagName === 'BUTTON') scan({ querySelectorAll: function () { return [n]; } }); else scan(n); } });
-      });
-    }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'hidden'] });
+    var hookC = function () { var c = document.getElementById('mamCheer'); if (!c || c._v19) return; c._v19 = 1; new MutationObserver(function () { if (c.classList.contains('show')) { lastOk = c.classList.contains('ok'); lastAt = Date.now(); } }).observe(c, { attributes: true, attributeFilter: ['class'] }); };
+    hookC(); new MutationObserver(hookC).observe(document.body, { childList: true });
+    var area = function () { var a = document.getElementById('tro-choi'); if (!a) return setTimeout(area, 500);
+      new MutationObserver(function (ms) { ms.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1) { if (n.tagName === 'BUTTON') scan({ querySelectorAll: function () { return [n]; } }); else scan(n); } }); }); }).observe(a, { childList: true, subtree: true });
+      var q = document.getElementById('quizNext'); if (q) new MutationObserver(function () { if (q.hidden) q.dataset.v19 = ''; else setTimeout(function () { arm(q); }, 60); }).observe(q, { attributes: true, attributeFilter: ['hidden'] }); };
+    area();
     /* nút “Câu tiếp theo” dùng lại (đổi chữ) cũng phải chạy lại đếm ngược */
     document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('#quizNext'); if (b) setTimeout(function () { b.dataset.v19 = ''; }, 0); }, true);
   }

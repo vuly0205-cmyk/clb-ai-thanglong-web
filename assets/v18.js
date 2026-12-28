@@ -117,8 +117,8 @@
     ['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) { window.addEventListener(ev, function () { if (!gestured) { gestured = true; setTimeout(check, 50); } }, { capture: true, passive: true }); });
     document.addEventListener('visibilitychange', check);
     document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('.gtab, a[href^="#"]')) setTimeout(check, 120); }, true);
-    var pend = false; new MutationObserver(function () { if (pend) return; pend = true; setTimeout(function () { pend = false; check(); }, 300); }).observe(document.querySelector('main') || document.body, { attributes: true, attributeFilter: ['class', 'hidden'], subtree: true });
-    setInterval(check, 2000);
+    window.addEventListener('hashchange', function () { setTimeout(check, 150); });
+    setInterval(check, 2500);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(boot, 900); }); else setTimeout(boot, 900);
 })();
