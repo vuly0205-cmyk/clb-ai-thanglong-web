@@ -25,11 +25,11 @@
   }
   function verdict(sc, said, target) {
     var m = sc.miss.slice(0, 2).map(function (w) { return '“' + w + '”'; }).join(' với ');
-    if (!said) return ['Haha, nói gì nhỏ xíu Mầm nghe không ra luôn! Nói to lên, rõ từng chữ nha! 😜', 'laugh', 0];
+    if (!said) return ['Haha, nói gì nhỏ xíu Mầm nghe không ra luôn! Nói to lên, rõ từng chữ nha! 😜', 'laugh', 0, 'Nói gì nhỏ xíu, Mầm nghe không ra luôn! Nói to lên, rõ từng chữ nha!'];
     if (sc.p >= 0.9) return [pick(['Ờ, chuẩn đó. Đừng vội tự hào, đọc thêm lần nữa cho chắc 😏', 'Được! Phát âm ổn rồi. Mai Mầm kiểm tra lại đó 😎', 'Chuẩn. Hứ, không có gì để chê luôn 😤']), 'praise', 3];
-    if (sc.p >= 0.7) return ['Tạm được. ' + m + ' còn lơ lớ lắm đó. Nghe mẫu rồi đọc lại! 😏', 'tsk', 2];
-    if (sc.p >= 0.4) return ['Mầm chỉ nghe ra “' + said + '” thôi! ' + (m ? m + ' đâu rồi? ' : '') + 'Đọc to, rõ từng chữ coi nào! 😤', 'tsk', 1];
-    return ['Haha, Mầm nghe thành “' + said + '” luôn á! Đọc kiểu gì vậy? Bấm 🐢 nghe chậm rồi đọc lại ngay! 😤', 'laugh', 0];
+    if (sc.p >= 0.7) return ['Tạm được. ' + m + ' còn lơ lớ lắm đó. Nghe mẫu rồi đọc lại! 😏', 'tsk', 2, 'Tạm được. Vẫn còn lơ lớ lắm đó. Nghe mẫu rồi đọc lại!'];
+    if (sc.p >= 0.4) return ['Mầm chỉ nghe ra “' + said + '” thôi! ' + (m ? m + ' đâu rồi? ' : '') + 'Đọc to, rõ từng chữ coi nào! 😤', 'tsk', 1, 'Mầm nghe không ra mấy chữ cuối! Đọc to, rõ từng chữ coi nào!'];
+    return ['Haha, Mầm nghe thành “' + said + '” luôn á! Đọc kiểu gì vậy? Bấm 🐢 nghe chậm rồi đọc lại ngay! 😤', 'laugh', 0, 'Haha, Mầm nghe thành chữ khác luôn á! Đọc kiểu gì vậy? Nghe chậm rồi đọc lại ngay!'];
   }
   function reader() {
     var card = document.querySelector('#anh-ngu .x13-word'); if (!card || document.getElementById('v16-read')) return !!document.getElementById('v16-read');
@@ -58,7 +58,7 @@
       var sc = scoreOf(target, said); var v = verdict(sc, said, target);
       var words = toks(target).map(function (w) { return '<span class="' + (sc.miss && sc.miss.indexOf(w) >= 0 ? 'no' : 'ok') + '">' + esc(w) + '</span>'; }).join(' ');
       res.innerHTML = (said ? '<div class="v16-said">👂 Mầm nghe được: <b>“' + esc(said) + '”</b></div><div class="v16-words">' + words + '</div><div class="v16-score">' + '⭐'.repeat(v[2]) + '☆'.repeat(3 - v[2]) + ' · ' + Math.round(sc.p * 100) + '% đúng</div>' : '') + '<p class="v16-v">' + esc(v[0]) + '</p>';
-      var m = ML(); if (m) m.play(v[1], v[0], v[2] < 2 ? 'scold' : null);
+      var m = ML(); if (m) m.play(v[1], v[3] || v[0], v[2] < 2 ? 'scold' : null);
       if (v[2] >= 2) { good.n++; put('en_reads', good); paintCnt(); if (good.n === 3) setTimeout(function () { var b = [].slice.call(document.querySelectorAll('#anh-ngu button')).filter(function (x) { return /đã đọc to 3 lần/i.test(x.textContent) && !x.disabled; })[0]; if (b) b.click(); }, 2600); }
     }
     function selfCheck() {

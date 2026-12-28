@@ -56,7 +56,7 @@
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { say('Máy này chưa mở được camera trên trình duyệt. Thử Chrome hoặc Safari mới nhé!', 'tsk'); return; }
     navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user', width: { ideal: 1280 }, height: { ideal: 960 } }, audio: false }).then(function (s) {
       st.stream = s; video.srcObject = s; video.play().catch(function () {}); stage.classList.add('live'); shootBtn.disabled = false; startBtn.textContent = '⏹ Tắt máy ảnh';
-      say(pick(['Ồ, xinh ghê! Sẵn sàng tạo dáng chưa? Hí hí!', 'Camera lên rồi! Chải tóc lại đi kìa, haha!']), 'laugh');
+      say(pick(['Ồ, xinh ghê! Sẵn sàng tạo dáng chưa?', 'Camera lên rồi! Chải tóc lại đi kìa!']), 'laugh');
     }).catch(function () { say('Ơ, chưa cho Mầm dùng camera kìa! Bấm cho phép rồi thử lại nha 😤', 'tsk'); });
   }
   function stopCam() { if (st.stream) st.stream.getTracks().forEach(function (t) { t.stop(); }); st.stream = null; stage.classList.remove('live'); shootBtn.disabled = true; startBtn.textContent = '📷 Bật máy ảnh'; }
@@ -71,7 +71,7 @@
     if (st.busy || !st.stream) return; st.busy = true; st.shots = []; grid.innerHTML = ''; shootBtn.disabled = true; saveBtn.disabled = true;
     var i = 0;
     (function next() {
-      if (i >= 4) { st.busy = false; shootBtn.disabled = false; shootBtn.textContent = '🔁 Chụp lại'; saveBtn.disabled = false; render(); say(pick(['Xong 4 tấm! Đẹp muốn xỉu luôn! Hí hí 🤩', 'Haha, tấm thứ 3 mặt hơi lì đó nha! Nhưng mà dễ thương!', 'Chuẩn idol CLB AI luôn! Tải về khoe đi!']), 'yay'); return; }
+      if (i >= 4) { st.busy = false; shootBtn.disabled = false; shootBtn.textContent = '🔁 Chụp lại'; saveBtn.disabled = false; render(); say(pick(['Xong 4 tấm! Đẹp muốn xỉu luôn! 🤩', 'Haha, tấm thứ 3 mặt hơi lì đó nha! Nhưng mà dễ thương!', 'Chuẩn idol CLB AI luôn! Tải về khoe đi!']), 'yay'); return; }
       say(POSE[(i + Math.floor(Math.random() * POSE.length)) % POSE.length]);
       var n = st.delay;
       (function tick() {
