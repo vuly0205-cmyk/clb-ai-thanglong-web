@@ -4,6 +4,7 @@ window.__V20_IMG = {"big": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A
   'use strict';
   var I = window.__V20_IMG || {};
   function season() {
+    try { var q = (location.search.match(/[?&]season=(\w+)/) || [])[1]; if (q) return q; } catch (_) {}
     var d = new Date(Date.now() + 7 * 3600e3), m = d.getUTCMonth() + 1, day = d.getUTCDate(), md = m * 100 + day;
     if (md >= 1201 || md <= 115) return 'winter';
     if (md >= 116 && md <= 220) return 'tet';
@@ -46,11 +47,11 @@ window.__V20_IMG = {"big": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A
     'html.v20-winter ' + CARDS.map(function (c) { return 'main ' + c + ':before'; }).join(',html.v20-winter ') + '{content:""!important;position:absolute!important;left:8px!important;right:8px!important;top:-11px!important;height:18px!important;width:auto!important;background:' + I.cap + ' center/100% 100% no-repeat!important;border:0!important;border-radius:0!important;transform:none!important;z-index:2;opacity:1!important;box-shadow:none!important;filter:none!important}',
     'html.v20-winter{--v20-hl:#cfe3ff}',
     'html.v20-winter main .x13-rule-no:after{content:"";position:absolute;right:-10px;bottom:-6px;width:18px;height:18px;background:' + I.flake + ' center/contain no-repeat}',
-    /* Tết: viền đỏ – vàng, hoa mai / đào */
+    /* Tết: viền đỏ – vàng, hoa ĐÀO là chính (xen ít hoa mai) */
     'html.v20-tet main ' + CARDS.join(',html.v20-tet main ') + '{border-color:#b3122a!important;--v20-sh:#ffcf33!important}',
     'html.v20-tet{--v20-hl:#ffe08a}',
-    'html.v20-tet ' + CARDS.map(function (c) { return 'main ' + c + ':before'; }).join(',html.v20-tet ') + '{content:""!important;position:absolute!important;left:-14px!important;top:-14px!important;width:34px!important;height:34px!important;right:auto!important;background:' + I.mai + ' center/contain no-repeat!important;border:0!important;transform:none!important;z-index:2;box-shadow:none!important;opacity:1!important}',
-    'html.v20-tet main .x13-w:nth-child(even):before,html.v20-tet main .x13-role:nth-child(even):before,html.v20-tet main .x13-pr:nth-child(even):before{background-image:' + I.dao + '!important}',
+    'html.v20-tet ' + CARDS.map(function (c) { return 'main ' + c + ':before'; }).join(',html.v20-tet ') + '{content:""!important;position:absolute!important;left:-14px!important;top:-14px!important;width:36px!important;height:36px!important;right:auto!important;background:' + I.dao + ' center/contain no-repeat!important;border:0!important;transform:none!important;z-index:2;box-shadow:none!important;opacity:1!important}',
+    'html.v20-tet main .x13-w:nth-child(3n):before,html.v20-tet main .x13-role:nth-child(3n):before,html.v20-tet main .x13-pr:nth-child(3n):before,html.v20-tet main .x13-rule:nth-child(3n):before{background-image:' + I.mai + '!important}',
     /* mùa xuân / hè / thu: hoa nhỏ ở góc */
     'html.v20-spring{--v20-hl:#d8f5c8}html.v20-summer{--v20-hl:#ffe9a8}html.v20-autumn{--v20-hl:#ffd8b0}',
     'html.v20-spring ' + CARDS.map(function (c) { return 'main ' + c + ':before'; }).join(',html.v20-spring ') + '{content:""!important;position:absolute!important;left:-12px!important;top:-12px!important;width:28px!important;height:28px!important;right:auto!important;background:' + I.dao + ' center/contain no-repeat!important;border:0!important;transform:none!important;z-index:2;box-shadow:none!important}',

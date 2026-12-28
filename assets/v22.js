@@ -1,4 +1,4 @@
-/* CLB AI Trường T · v22 – Tuyết thật: tuyết rơi, ĐỌNG trên mép các ô/thẻ và mép dưới màn hình; rê chuột (hoặc vuốt tay) qua là tuyết TAN thành giọt nước. Chỉ chạy mùa đông (theo v20), có nút bật/tắt ❄️. */
+/* CLB AI Trường T · v22 – Mùa đông: tuyết thật; Tết: cành đào + cánh đào rơi. Tuyết thật: tuyết rơi, ĐỌNG trên mép các ô/thẻ và mép dưới màn hình; rê chuột (hoặc vuốt tay) qua là tuyết TAN thành giọt nước. Chỉ chạy mùa đông (theo v20), có nút bật/tắt ❄️. */
 (function () {
   'use strict';
   var KEY = 'clbmam_snow';
@@ -105,6 +105,7 @@
   }
   function stop() { on = false; document.documentElement.classList.remove('v22-on'); if (cv) { cv.style.display = 'none'; ctx.clearRect(0, 0, W, H); } }
   function boot() {
+    if (document.documentElement.classList.contains('v20-tet')) return tetBoot();
     if (!document.documentElement.classList.contains('v20-winter')) return;
     var st = document.createElement('style'); st.id = 'v22-css'; st.textContent = css; document.head.appendChild(st);
     var b = document.createElement('button'); b.id = 'v22-tg'; b.type = 'button'; b.textContent = '❄️';
@@ -118,6 +119,69 @@
     setInterval(function () { if (on) track(); }, 2500);
     if (want) start();
   }
-  function go() { var n = 0; (function w() { if (document.documentElement.classList.contains('v20-winter') || n++ > 20) boot(); else setTimeout(w, 200); })(); }
+
+  /* ===================== TẾT: CÀNH ĐÀO + CÁNH ĐÀO RƠI ===================== */
+  /* Cánh hoa đào rơi, đậu lại trên mép các ô; rê chuột/vuốt tay qua là cánh hoa bay đi. Góc trang có cành đào. */
+  function petalSprite(c1, c2) {
+    var p = document.createElement('canvas'); p.width = p.height = 40; var c = p.getContext('2d');
+    c.translate(20, 20); var g = c.createLinearGradient(0, -16, 0, 16); g.addColorStop(0, c1); g.addColorStop(1, c2); c.fillStyle = g;
+    c.beginPath(); c.moveTo(0, 16); c.bezierCurveTo(-15, 6, -13, -12, -4, -15); c.lineTo(0, -11); c.lineTo(4, -15); c.bezierCurveTo(13, -12, 15, 6, 0, 16); c.fill();
+    c.strokeStyle = 'rgba(200,70,120,.45)'; c.lineWidth = 1.2; c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,.6)'; c.beginPath(); c.moveTo(0, 13); c.lineTo(0, -6); c.stroke(); return p;
+  }
+  var PS = [petalSprite('#ffd6e5', '#ff8fb6'), petalSprite('#ffe4ee', '#ffa3c4'), petalSprite('#ffc2d8', '#f06c9b')];
+  var BRANCH = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220"><g fill="none" stroke="#6b3b22" stroke-linecap="round"><path d="M300 18 C230 30 190 60 150 70 C110 80 80 110 40 120" stroke-width="9"/><path d="M190 52 C180 90 160 120 150 160" stroke-width="5"/><path d="M120 82 C100 60 80 50 60 48" stroke-width="4"/><path d="M240 32 C250 70 240 100 225 130" stroke-width="4"/></g>' + (function () { var f = '', pts = [[48, 118, 15], [70, 104, 12], [62, 50, 13], [96, 92, 14], [128, 76, 12], [150, 158, 13], [160, 120, 15], [178, 92, 11], [205, 50, 14], [230, 130, 13], [244, 90, 12], [262, 28, 15], [100, 62, 10], [20, 128, 9]]; pts.forEach(function (q) { var x = q[0], y = q[1], r = q[2]; for (var k = 0; k < 5; k++) { var a = k * 72 * Math.PI / 180; f += '<ellipse cx="' + (x + Math.cos(a) * r * .55).toFixed(1) + '" cy="' + (y + Math.sin(a) * r * .55).toFixed(1) + '" rx="' + (r * .5).toFixed(1) + '" ry="' + (r * .42).toFixed(1) + '" transform="rotate(' + (k * 72) + ' ' + (x + Math.cos(a) * r * .55).toFixed(1) + ' ' + (y + Math.sin(a) * r * .55).toFixed(1) + ')" fill="#ffb7cf" stroke="#e8739d" stroke-width="1"/>'; } f += '<circle cx="' + x + '" cy="' + y + '" r="' + (r * .22).toFixed(1) + '" fill="#d6336c"/>'; for (var k2 = 0; k2 < 5; k2++) { var b = (k2 * 72 + 36) * Math.PI / 180; f += '<circle cx="' + (x + Math.cos(b) * r * .3).toFixed(1) + '" cy="' + (y + Math.sin(b) * r * .3).toFixed(1) + '" r="1.3" fill="#ffd43b"/>'; } }); [[86, 112], [138, 100], [196, 70], [214, 110], [32, 110]].forEach(function (q) { f += '<ellipse cx="' + q[0] + '" cy="' + q[1] + '" rx="5" ry="7" fill="#ff8fb6" stroke="#d6336c" stroke-width="1"/>'; }); [[110, 86, -30], [170, 64, 20], [250, 50, 40]].forEach(function (q) { f += '<ellipse cx="' + q[0] + '" cy="' + q[1] + '" rx="9" ry="4" transform="rotate(' + q[2] + ' ' + q[0] + ' ' + q[1] + ')" fill="#7cb342"/>'; }); return f; })() + '</svg>');
+  var tcv, tctx, ton = false, traf = 0, petals = [], rest = new Map(), tW = 0, tH = 0;
+  function tsize() { DPR = Math.min(1.5, window.devicePixelRatio || 1); tW = innerWidth; tH = innerHeight; tcv.width = Math.round(tW * DPR); tcv.height = Math.round(tH * DPR); tcv.style.width = tW + 'px'; tcv.style.height = tH + 'px'; tctx.setTransform(DPR, 0, 0, DPR, 0, 0); }
+  function newPetal(top) { var s = 9 + Math.random() * 9; return { x: Math.random() * tW, y: top ? -20 - Math.random() * 60 : Math.random() * tH, s: s, vy: .5 + Math.random() * .7, vx: 0, a: Math.random() * 6.28, va: (Math.random() - .5) * .05, ph: Math.random() * 6.28, sp: PS[Math.floor(Math.random() * 3)], blow: 0 }; }
+  function tframe() {
+    traf = 0; if (!ton) return; if (document.hidden) { traf = requestAnimationFrame(tframe); return; }
+    tctx.clearRect(0, 0, tW, tH); var t = performance.now() / 1000;
+    var rects = []; visible.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.width > 40 && r.bottom > 0 && r.top < tH && r.top > 4) rects.push({ el: el, r: r }); });
+    for (var k = 0; k < petals.length; k++) {
+      var p = petals[k]; p.y += p.vy + (p.blow > 0 ? -p.blow * .3 : 0); p.x += Math.sin(t * .9 + p.ph) * .7 + p.vx; p.vx *= .97; p.blow *= .95; p.a += p.va + p.vx * .02;
+      var landed = false;
+      if (p.blow < .2) for (var j = 0; j < rects.length && !landed; j++) { var q = rects[j]; if (p.x < q.r.left + 6 || p.x > q.r.right - 6) continue; if (p.y >= q.r.top - 3 && p.y <= q.r.top + p.vy + 2) { var L = rest.get(q.el) || []; if (L.length < 14 && Math.random() < .55) { L.push({ dx: p.x - q.r.left, a: p.a, s: p.s, sp: p.sp }); rest.set(q.el, L); landed = true; } } }
+      if (landed || p.y > tH + 20 || p.x < -40 || p.x > tW + 40) { petals[k] = newPetal(true); continue; }
+      tctx.save(); tctx.translate(p.x, p.y); tctx.rotate(p.a); tctx.scale(1, .75 + .25 * Math.sin(t * 2 + p.ph)); tctx.globalAlpha = .95; tctx.drawImage(p.sp, -p.s / 2, -p.s / 2, p.s, p.s); tctx.restore();
+    }
+    rects.forEach(function (q) { var L = rest.get(q.el); if (!L) return; L.forEach(function (r) { tctx.save(); tctx.translate(q.r.left + r.dx, q.r.top - r.s * .28); tctx.rotate(r.a); tctx.scale(1, .55); tctx.drawImage(r.sp, -r.s / 2, -r.s / 2, r.s, r.s); tctx.restore(); }); });
+    traf = requestAnimationFrame(tframe);
+  }
+  function blowAt(x, y, sp) {
+    var R = 46 + Math.min(40, sp);
+    rest.forEach(function (L, el) { if (!visible.has(el) || !L.length) return; var r = el.getBoundingClientRect(); if (Math.abs(y - r.top) > R) return;
+      for (var i = L.length - 1; i >= 0; i--) { var px = r.left + L[i].dx; if (Math.abs(px - x) < R) { var o = L.splice(i, 1)[0]; var np = newPetal(false); np.x = px; np.y = r.top - 4; np.s = o.s; np.sp = o.sp; np.a = o.a; np.vx = (px >= x ? 1 : -1) * (2 + Math.random() * 3); np.blow = 3 + Math.random() * 3; np.va = (Math.random() - .5) * .3; petals.push(np); } } });
+    for (var k = 0; k < petals.length; k++) { var p = petals[k]; var dx = p.x - x, dy = p.y - y, d = Math.hypot(dx, dy); if (d < R) { p.vx += dx / (d + 1) * 2.2; p.blow = Math.max(p.blow, 1.5); } }
+    if (petals.length > 140) petals.splice(0, petals.length - 140);
+  }
+  function tstart(b) {
+    if (ton) return; ton = true; document.documentElement.classList.add('v22-tet-on');
+    if (!tcv) { tcv = document.createElement('canvas'); tcv.id = 'v22-snow'; tcv.setAttribute('aria-hidden', 'true'); document.body.appendChild(tcv); tctx = tcv.getContext('2d'); }
+    tcv.style.display = ''; tsize(); var n = (W = tW) < 700 ? 22 : 42; petals = []; for (var i = 0; i < n; i++) petals.push(newPetal(false));
+    track(); if (!traf) traf = requestAnimationFrame(tframe);
+  }
+  function tstop() { ton = false; document.documentElement.classList.remove('v22-tet-on'); if (tcv) { tcv.style.display = 'none'; tctx.clearRect(0, 0, tW, tH); } }
+  function tetBoot() {
+    var st = document.createElement('style'); st.id = 'v22-css'; st.textContent = '#v22-snow{position:fixed;left:0;top:0;pointer-events:none;z-index:45}' +
+      '#v22-tg{position:fixed;right:30px;bottom:84px;z-index:149;width:38px;height:38px;border-radius:50%;border:2px solid #ffc2d8;background:#fff;box-shadow:0 4px 12px rgba(200,60,110,.18);font-size:18px;cursor:pointer;line-height:1;padding:0}#v22-tg.off{opacity:.55;filter:grayscale(1)}' +
+      '.v22-branch{position:fixed;top:0;right:0;width:min(230px,28vw);height:auto;pointer-events:none;z-index:44;opacity:.92;filter:drop-shadow(0 4px 6px rgba(120,40,60,.18));transform-origin:100% 0;animation:v22sway 6s ease-in-out infinite}' +
+      '.v22-branch.l{left:0;right:auto;top:auto;bottom:0;transform:scaleX(-1) scaleY(-1);width:min(220px,28vw);animation:none;opacity:.9}' +
+      '@keyframes v22sway{0%,100%{transform:rotate(0)}50%{transform:rotate(-2.2deg)}}html:not(.v22-tet-on) .v22-branch{display:none}@media (prefers-reduced-motion:reduce){.v22-branch{animation:none}}';
+    document.head.appendChild(st);
+    var br = new Image(); br.className = 'v22-branch'; br.alt = ''; br.src = BRANCH; document.body.appendChild(br);
+    var b = document.createElement('button'); b.id = 'v22-tg'; b.type = 'button'; b.textContent = '🌸';
+    var want = get() !== '0' && !reduce; b.title = want ? 'Tắt hoa đào rơi' : 'Bật hoa đào rơi'; if (!want) b.classList.add('off');
+    b.addEventListener('click', function () { if (ton) { tstop(); put('0'); b.classList.add('off'); b.title = 'Bật hoa đào rơi'; } else { tstart(); put('1'); b.classList.remove('off'); b.title = 'Tắt hoa đào rơi'; } });
+    document.body.appendChild(b);
+    var last = { x: 0, y: 0, t: 0 };
+    function mv(x, y) { var now = performance.now(), sp = last.t ? Math.hypot(x - last.x, y - last.y) / Math.max(1, now - last.t) * 16 : 0; last = { x: x, y: y, t: now }; if (ton) blowAt(x, y, sp); }
+    window.addEventListener('pointermove', function (e) { mv(e.clientX, e.clientY); }, { passive: true });
+    window.addEventListener('touchmove', function (e) { var t = e.touches && e.touches[0]; if (t) mv(t.clientX, t.clientY); }, { passive: true });
+    window.addEventListener('resize', function () { if (ton) tsize(); });
+    setInterval(function () { if (ton) track(); }, 2500);
+    if (want) tstart();
+  }
+  function go() { var n = 0; (function w() { if (/v20-(winter|tet|spring|summer|autumn)/.test(document.documentElement.className) || n++ > 20) boot(); else setTimeout(w, 200); })(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(go, 600); }); else setTimeout(go, 600);
 })();
