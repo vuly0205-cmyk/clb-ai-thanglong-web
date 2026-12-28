@@ -1,3 +1,4 @@
+window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi đó": [1, 1], "vào web mà chưa điểm danh tính làm khách hả": [1, 2], "điểm danh đi rồi học mầm không thích khách ngồi chơi đâu": [1, 3], "bấm điểm danh nhận năm xp rồi làm bài đơn giản vậy thôi": [2, 4], "chuỗi lửa sắp tắt rồi kìa định để mầm khóc thật hả": [2, 5], "hôm nay chưa học gì mà dám ngồi đây à lửa đang run cầm cập kìa": [2, 6], "mầm đếm rồi đó bỏ hôm nay là chuỗi về 0 nha": [3, 7], "bấm điểm danh ngay mất chuỗi là tự chịu đó nha": [3, 8], "còn ngồi đó cứu chuỗi đi chứ": [3, 9], "mấy hôm nay bạn trốn đâu vậy hả mầm khô héo luôn rồi nè": [4, 10], "chuỗi lửa tắt ngúm rồi đó ai làm ai làm": [4, 11], "làm lại từ ngày một lần này mà bỏ nữa là mầm giận thật đó": [4, 12], "bỏ học mấy ngày là quên hết đó vào học lại ngay": [5, 13], "hôm nay chưa điểm danh nha định lặn luôn hả": [5, 14], "ơ vào web mà không chào mầm một tiếng à vô duyên ghê": [5, 15], "điểm danh đi có một cái bấm mà cũng lười": [6, 16], "bấm điểm danh rồi làm nhiệm vụ đừng để mầm phải nhắc": [6, 17], "điểm danh rồi mà chưa làm nhiệm vụ định điểm danh cho có hả": [6, 18], "nhiệm vụ hôm nay vẫn nằm đó chờ kìa bỏ rơi nó à": [7, 19], "làm cho xong rồi hãy nghỉ rương năm mươi xp đang chờ đó": [7, 20], "nửa vời là mầm không khen đâu nha": [7, 21], "hôm nay xong hết rồi á ghê vậy trời": [7, 22], "nhiệm vụ xong rương mở lửa sáng hết chỗ chê luôn": [8, 23], "mai mà không ghé là biết tay mầm": [8, 24], "được rồi đó còn sức thì học thêm một từ tiếng anh đừng có lười": [8, 25], "giờ này mà còn thức hả đi ngủ ngay cho mầm": [8, 26], "khuya lắc khuya lơ rồi ai cho thức giờ này": [9, 27], "học chăm vậy mầm thương lắm nhưng não cần ngủ mới nhớ bài mai gặp nha": [9, 28], "chuỗi lửa để mầm canh cho ngủ ngon nha": [9, 29], "ngồi nhìn màn hình hoài định để mầm học hộ hả": [10, 30], "lướt lướt nãy giờ mà chưa học chữ nào nha mầm thấy hết đó": [10, 31], "ê ngủ gật rồi hả dậy học nào": [10, 32], "ba phút thôi làm một game rồi lướt tiếp đừng để mầm nhắc lần nữa": [11, 33], "đứng dậy học mầm đếm tới ba đó một hai": [11, 34], "ủa alo bạn đi đâu nãy giờ vậy hả": [11, 35], "đi đâu mà lâu thế mầm đứng đợi mỏi cả lá luôn": [12, 36], "tưởng bỏ mầm luôn rồi chứ hứ": [12, 37], "quay lại thì làm bài đi đừng lướt nữa": [12, 38], "tha lần này vào làm một game cho mầm xem nào": [12, 39], "để sau là bao giờ thôi được mầm đợi mười phút đúng mười phút đó": [13, 40], "lại để sau mầm ghi sổ rồi nha": [13, 41], "hứ giận rồi đó nhưng vẫn thương lát quay lại nha": [13, 42], "ờ đúng bình thường thôi": [13, 43], "đúng rồi đó đừng vội tự hào": [14, 44], "được câu dễ mà": [14, 45], "đúng ăn may hay thật đó": [14, 46], "ừm tạm chấp nhận": [14, 47], "ba câu liền rồi đó ờ cũng được": [14, 48], "đúng liên tục luôn hứ ghen tị ghê": [15, 49], "khá đấy giữ phong độ coi nào": [15, 50], "năm câu liền thôi được mầm công nhận là giỏi": [15, 51], "chuỗi đúng dài ghê mầm hết chỗ chê luôn rồi đó": [15, 52], "ờ giờ mới chịu đúng đáng lẽ phải vậy từ đầu chứ": [16, 53], "cuối cùng cũng đúng mầm tưởng phải đợi tới tết": [16, 54], "thấy chưa tập trung là làm được lúc nãy lo chơi hả": [16, 55], "sai đọc kĩ đề chưa vậy": [16, 56], "trật lất đoán mò hả": [17, 57], "sai rồi mắt để đâu đó": [17, 58], "không đúng nghĩ kĩ rồi hãy bấm": [17, 59], "haha sai mầm biết ngay mà": [17, 60], "sai hai câu liền rồi đó bấm cho có hả": [17, 61], "lại sai bạn đang học hay đang bấm cho vui vậy": [18, 62], "sai tiếp mầm bắt đầu lo cho bạn rồi đó": [18, 63], "sai liền ba câu dừng lại đọc lại bài đi rồi hãy chơi tiếp": [18, 64], "trời ơi sai hoài vậy kiểu này ôn lại cẩm nang ngay cho mầm": [19, 65], "đoán mò kiểu này là mầm báo cô đó nha đọc kĩ từng chữ": [19, 66], "ối giời toàn sai bấm chậm lại nghĩ trước rồi mới bấm": [19, 67], "ơ làm thật luôn hả": [20, 68], "khoan ai cho giỏi vậy": [20, 69], "hứ giỏi vậy ai chịu nổi": [20, 70], "điểm danh ngon lành": [20, 71], "xong nhiệm vụ rồi": [20, 72], "rương mở rồi năm mươi xp về túi": [20, 73], "lên cấp mới rồi kìa": [20, 74], "chuỗi lửa vẫn sáng rực": [21, 75], "huy hiệu mới kìa khoe ngay": [21, 76], "tưới cây mầm xong rồi": [21, 77], "ký cam kết rồi nha giữ lời đó": [21, 78], "đọc to ba lần rồi phát âm chuẩn dần đều": [21, 79], "ờ được đó mai làm tiếp đừng có bỏ": [22, 80], "tạm hài lòng giữ phong độ nha": [22, 81], "giỏi nhưng đừng tưởng mầm dễ khen đâu": [22, 82], "tưới hoài úng cây mầm bây giờ mai quay lại nha": [23, 83], "ơ kìa làm cho đủ rồi mới ký chứ lười ghê": [23, 84], "đọc to lên nào mầm đang nghe nè": [23, 85], "nói rõ từng chữ nha mầm nghe hết đó": [23, 86], "ba hai một đọc": [24, 87], "ờ chuẩn đó đừng vội tự hào đọc thêm lần nữa cho chắc": [24, 88], "được phát âm ổn rồi mai mầm kiểm tra lại đó": [24, 89], "chuẩn hứ không có gì để chê luôn": [24, 90], "tạm được vẫn còn lơ lớ lắm đó nghe mẫu rồi đọc lại": [25, 91], "mầm nghe không ra mấy chữ cuối đọc to rõ từng chữ coi nào": [25, 92], "haha mầm nghe thành chữ khác luôn á đọc kiểu gì vậy nghe chậm rồi đọc lại ngay": [26, 93], "nói gì nhỏ xíu mầm nghe không ra luôn nói to lên rõ từng chữ nha": [26, 94], "ồ xinh ghê sẵn sàng tạo dáng chưa": [27, 95], "camera lên rồi chải tóc lại đi kìa": [27, 96], "cười thật tươi nào": [27, 97], "tạo dáng ngầu như robot ai coi": [27, 98], "giơ hai ngón tay chữ v": [27, 99], "làm mặt suy nghĩ như đang tự nghĩ trước nè": [28, 100], "mặt lì như mầm lì": [28, 101], "tay tim cho clb ai nào": [28, 102], "xong bốn tấm đẹp muốn xỉu luôn": [28, 103], "haha tấm thứ ba mặt hơi lì đó nha nhưng mà dễ thương": [29, 104], "chuẩn idol clb ai luôn tải về khoe đi": [29, 105], "hừ": [29, 106], "trời ơi": [29, 107], "ơ kìa": [29, 108], "ối giời": [29, 109], "này": [30, 110], "ồ": [30, 111], "wow": [30, 112], "ố là la": [30, 113], "hí hí hí": [30, 114], "ha ha ha": [30, 115]};
 /* CLB AI Trường T · v14 – MẦM LÌ: mắng yêu – trêu – cười – khen ở mọi nơi trên web (kiểu chú cú Duo), chọn giọng nói, nói nhanh và có cảm xúc; Sân chơi dễ nhìn hơn; gọn trang */
 (function () {
   'use strict';
@@ -53,9 +54,12 @@
   /* nói từng cụm ngắn, câu cảm thán cao giọng hơn, câu hỏi nhấn cuối, chỗ “hí hí/haha” thì phát tiếng cười */
   /* Nói nhanh, có cảm xúc: tách thành cụm ngắn (theo dấu câu và dấu phẩy), mỗi cụm lên/xuống giọng khác nhau;
      câu cảm thán cao và nhanh hơn, câu hỏi cao giọng cuối câu, mắng thì gắt (nhanh, giọng hạ), khen thì cao vút; chen tiếng cười, thán từ */
-  var INTJ = { scold: ['Hừ!', 'Trời ơi!', 'Ơ kìa!', 'Ối giời!', 'Này!'], praise: ['Ồ!', 'Wow!', 'Ố là la!', 'Ê!'], laugh: ['Hí hí!', 'Haha!'] };
+  var INTJ = { scold: ['Hừ!', 'Trời ơi!', 'Ơ kìa!', 'Ối giời!', 'Này!'], praise: ['Ồ!', 'Wow!', 'Ố là la!', 'Ê!'], laugh: ['Hí hí hí!', 'Ha ha ha!'] };
   function speak(text, mood) {
-    if (snd() < 2 || !window.speechSynthesis || !window.SpeechSynthesisUtterance) return;
+    if (snd() < 2) return;
+    if (VKEYS.length) { var P = vplan(text); if (P.some(function (x) { return x.c; })) { playSeq(P, mood); return; } }
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) return;
+    if (curAudio) { try { curAudio.pause(); } catch (_) {} curAudio = null; } seqTok++;
     var v = voice(); if (!v) return; var T = tone_();
     try { speechSynthesis.cancel(); } catch (_) {}
     var src = String(text);
@@ -77,12 +81,51 @@
       try { speechSynthesis.speak(u); } catch (_) {}
     });
   }
+  /* ================= GIỌNG THẬT CỦA MẦM (bản thu âm) ================= */
+  var VIDX = window.__MAM_VIDX || {}; var VKEYS = Object.keys(VIDX).sort(function (a, b) { return b.length - a.length; });
+  var NUM = { '1': 'một', '2': 'hai', '3': 'ba', '4': 'bốn', '5': 'năm', '10': 'mười', '15': 'mười lăm', '50': 'năm mươi' };
+  function vnorm(t) { t = String(t || '').normalize('NFC').toLowerCase().replace(/\[[^\]]*\]/g, ' '); t = t.replace(/\+?(\d+)/g, function (_, d) { return NUM[d] || d; }); return t.replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/_/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function startsKey(n) { for (var i = 0; i < VKEYS.length; i++) { var k = VKEYS[i]; if (n === k || n.indexOf(k + ' ') === 0) return k; } return null; }
+  function vplan(text) {
+    var n = vnorm(text), out = [], g = 0;
+    while (n && g++ < 30) {
+      var k = startsKey(n);
+      if (k) { out.push({ c: VIDX[k], tx: k }); n = n.slice(k.length).trim(); continue; }
+      var w = n.split(' '), j = 1; for (; j < w.length; j++) if (startsKey(w.slice(j).join(' '))) break;
+      out.push({ t: w.slice(0, j).join(' ') }); n = w.slice(j).join(' ');
+    }
+    return out;
+  }
+  function hasClip(text) { return VKEYS.length && vplan(text).some(function (x) { return x.c; }); }
+  var vsrc = function (id) { return 'assets/voice/m' + ('00' + id).slice(-3) + '.mp3?v=1'; };
+  var missing = {};
+  var curAudio = null, seqTok = 0;
+  function stopVoice() { seqTok++; if (curAudio) { try { curAudio.pause(); } catch (_) {} curAudio = null; } try { speechSynthesis.cancel(); } catch (_) {} }
+  function ttsOne(t, mood, done) {
+    var v = voice(); if (!v || !window.SpeechSynthesisUtterance) return done();
+    var T = tone_(); var u = new SpeechSynthesisUtterance(t); u.voice = v; u.lang = v.lang; u.pitch = Math.min(2, T.pitch + (mood === 'scold' ? -0.08 : 0.1)); u.rate = Math.min(1.9, T.rate + 0.05);
+    u.onend = done; u.onerror = done; try { speechSynthesis.speak(u); } catch (_) { done(); }
+  }
+  function playSeq(items, mood) {
+    stopVoice(); var tok = seqTok, i = 0;
+    (function next() {
+      if (tok !== seqTok || i >= items.length) return; var it = items[i++];
+      if (it.t) return ttsOne(it.t, mood, next);
+      var id = it.c[1]; if (missing[id]) { var tx = it.tx; return tx ? ttsOne(tx, mood, next) : next(); }
+      var a = new Audio(vsrc(id)); curAudio = a; a.volume = 1; var fired = false;
+      var fb = function () { if (fired) return; fired = true; missing[id] = 1; if (it.tx) ttsOne(it.tx, mood, next); else next(); };
+      a.onended = function () { if (fired) return; fired = true; next(); }; a.onerror = fb;
+      var p = a.play(); if (p && p.catch) p.catch(fb);
+    })();
+  }
+  function prefetchVoice() { var need = {}; QUICK_ALL().forEach(function (t) { vplan(t).forEach(function (x) { if (x.c) need[x.c[1]] = 1; }); }); Object.keys(need).forEach(function (id, k) { setTimeout(function () { var a = new Audio(); a.preload = 'auto'; a.onerror = function () { missing[id] = 1; }; a.src = vsrc(+id); }, 1500 + k * 250); }); }
   function play(name, line, mood) {
     if (snd() === 0) return; if (!mood && (name === 'praise' || name === 'yay')) mood = 'praise'; if (!mood && (name === 'tsk' || name === 'scold' || name === 'sulk')) mood = 'scold';
-    var run = function () { sfxRun(name); if (line) setTimeout(function () { speak(line, mood); }, name === 'laugh' ? 650 : 380); };
+    var real = line && snd() === 2 && hasClip(line);
+    var run = function () { if (real) { speak(line, mood); return; } sfxRun(name); if (line) setTimeout(function () { speak(line, mood); }, name === 'laugh' ? 650 : 380); };
     var c = ac(); if (c && unlocked) run(); else { pending = run; pendAt = Date.now(); }
   }
-  function unlock() { if (unlocked) return; var c = ac(); if (c && c.resume) c.resume(); unlocked = true; if (pending && Date.now() - pendAt < 20000) { var p = pending; pending = null; setTimeout(p, 80); } pending = null; }
+  function unlock() { if (unlocked) return; setTimeout(prefetchVoice, 800); var c = ac(); if (c && c.resume) c.resume(); unlocked = true; if (pending && Date.now() - pendAt < 20000) { var p = pending; pending = null; setTimeout(p, 80); } pending = null; }
   ['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) { window.addEventListener(ev, unlock, { capture: true, passive: true }); });
 
   /* ================= LỜI THOẠI ================= */
@@ -97,12 +140,12 @@
   }
   function lines(s, why) {
     var N = s.n, S = s.streak;
-    if (why === 'back') return [pick(['Ủa alo? ' + N + ' đi đâu nãy giờ vậy hả? 😒', 'Đi đâu mà lâu thế? Mầm đứng đợi mỏi cả lá luôn! 😾', 'Tưởng bỏ Mầm luôn rồi chứ! Hứ! 😤']), pick(['Quay lại thì làm bài đi, đừng lướt nữa! 😤', 'Tha lần này. Vào làm 1 game cho Mầm xem nào 😏']), '🎮 Vào sân chơi', '#tro-choi'];
+    if (why === 'back') return [pick(['Ủa alo? Bạn đi đâu nãy giờ vậy hả? 😒', 'Đi đâu mà lâu thế? Mầm đứng đợi mỏi cả lá luôn! 😾', 'Tưởng bỏ Mầm luôn rồi chứ! Hứ! 😤']), pick(['Quay lại thì làm bài đi, đừng lướt nữa! 😤', 'Tha lần này. Vào làm 1 game cho Mầm xem nào 😏']), '🎮 Vào sân chơi', '#tro-choi'];
     if (why === 'idle') return [pick(['Ngồi nhìn màn hình hoài, định để Mầm học hộ hả? 🤨', 'Lướt lướt nãy giờ mà chưa học chữ nào nha! Mầm thấy hết đó 👀', 'Ê! Ngủ gật rồi hả? Dậy học nào! 😤']), pick(['3 phút thôi, làm 1 game rồi lướt tiếp! Đừng để Mầm nhắc lần nữa 😤', 'Đứng dậy học! Mầm đếm tới 3 đó: 1… 2… 😠']), '🎮 Chơi 1 game', '#tro-choi'];
     if (s.hour >= 23 || s.hour < 5) return [pick(['Giờ này mà còn thức hả?! Đi ngủ ngay cho Mầm! 😠', 'Khuya lắc khuya lơ rồi! Ai cho thức giờ này? 🌙😤']), pick(['Học chăm vậy Mầm thương lắm, nhưng não cần ngủ mới nhớ bài. Mai gặp nha! 💤', 'Chuỗi lửa để Mầm canh cho. Ngủ ngon nha! 🥰']), '😴 Đi ngủ thôi', 'close'];
     if (s.xp === 0 && !s.active) return [pick(['Ủa, bạn mới hả? Mầm đợi bạn lâu lắm rồi đó! 😤', 'Vào web mà chưa điểm danh, tính làm khách hả? 🤨']), pick(['Điểm danh đi rồi học! Mầm không thích khách ngồi chơi đâu 😏', 'Bấm điểm danh, nhận 5 XP, rồi làm bài. Đơn giản vậy thôi 😎']), '👋 Điểm danh', 'checkin'];
-    if (!s.active && S > 0) return [pick(['Chuỗi ' + S + ' ngày sắp tắt rồi kìa! Định để Mầm khóc thật hả? 😭', 'Hôm nay chưa học gì mà dám ngồi đây à? Lửa ' + S + ' ngày đang run cầm cập kìa! 🥶', 'Mầm đếm rồi: ' + S + ' ngày liền đó. Bỏ hôm nay là về 0 nha! 😤']), pick(['Bấm điểm danh ngay! Mất chuỗi là tự chịu đó nha 😤', 'Còn ngồi đó? Cứu chuỗi đi chứ! 🔥']), '🔥 Cứu chuỗi ngay', 'checkin'];
-    if (!s.active && s.lost > 0) return [pick(['Mấy hôm nay ' + N + ' trốn đâu vậy hả?! Mầm khô héo luôn rồi nè 🥀', 'Chuỗi ' + s.lost + ' ngày tắt ngúm rồi đó! Ai làm? Ai làm?! 😭']), pick(['Làm lại từ ngày 1. Lần này mà bỏ nữa là Mầm giận thật đó! 😠', 'Bỏ học mấy ngày là quên hết đó. Vào học lại ngay! 📚']), '🌱 Bắt đầu lại', 'checkin'];
+    if (!s.active && S > 0) return [pick(['Chuỗi lửa sắp tắt rồi kìa! Định để Mầm khóc thật hả? 😭', 'Hôm nay chưa học gì mà dám ngồi đây à? Lửa đang run cầm cập kìa! 🥶', 'Mầm đếm rồi đó. Bỏ hôm nay là chuỗi về 0 nha! 😤']), pick(['Bấm điểm danh ngay! Mất chuỗi là tự chịu đó nha 😤', 'Còn ngồi đó? Cứu chuỗi đi chứ! 🔥']), '🔥 Cứu chuỗi ngay', 'checkin'];
+    if (!s.active && s.lost > 0) return [pick(['Mấy hôm nay bạn trốn đâu vậy hả? Mầm khô héo luôn rồi nè 🥀', 'Chuỗi lửa tắt ngúm rồi đó! Ai làm? Ai làm? 😭']), pick(['Làm lại từ ngày 1. Lần này mà bỏ nữa là Mầm giận thật đó! 😠', 'Bỏ học mấy ngày là quên hết đó. Vào học lại ngay! 📚']), '🌱 Bắt đầu lại', 'checkin'];
     if (!s.active) return [pick(['Hôm nay chưa điểm danh nha! Định lặn luôn hả? 🤨', 'Ơ, vào web mà không chào Mầm một tiếng à? Vô duyên ghê! 😒']), pick(['Điểm danh đi! Có 1 cái bấm mà cũng lười 😏', 'Bấm điểm danh rồi làm nhiệm vụ. Đừng để Mầm phải nhắc! 😤']), '👋 Điểm danh', 'checkin'];
     if (!s.chest) return [pick(['Điểm danh rồi mà chưa làm nhiệm vụ, định “điểm danh cho có” hả? 🤨', 'Nhiệm vụ hôm nay vẫn nằm đó chờ kìa! Bỏ rơi nó à? 😾']), pick(['Làm cho xong rồi hãy nghỉ! Rương +50 XP đang chờ đó 🎁', 'Nửa vời là Mầm không khen đâu nha 😤']), '🎯 Làm nhiệm vụ', '#tro-choi'];
     return [pick(['Hôm nay xong hết rồi á? Ghê vậy trời! 🤩', 'Nhiệm vụ xong, rương mở, lửa sáng… hết chỗ chê luôn! 😳']), pick(['Mai mà không ghé là biết tay Mầm 👀', 'Được rồi đó. Còn sức thì học thêm 1 từ tiếng Anh, đừng có lười 🔤']), '🔤 Mầm Anh ngữ', '#anh-ngu'];
@@ -117,6 +160,7 @@
   var BAD2 = ['Sai 2 câu liền rồi đó! Bấm cho có hả? 😠', 'Lại sai! Bạn đang học hay đang bấm cho vui vậy? 😤', 'Sai tiếp! Mầm bắt đầu lo cho bạn rồi đó 😾'];
   var BAD3 = ['Sai liền 3 câu! Dừng lại, đọc lại bài đi rồi hãy chơi tiếp! 😡', 'Trời ơi, sai hoài vậy! Kiểu này ôn lại cẩm nang ngay cho Mầm! 📚😤', 'Đoán mò kiểu này là Mầm báo cô đó nha! Đọc kĩ từng chữ! 😠', 'Ối giời, toàn sai! Bấm chậm lại, nghĩ trước rồi mới bấm! 🛑'];
   var okRun = 0, badRun = 0;
+  function QUICK_ALL() { return [].concat(OK1, OK3, BAD1, BAD2, BAD3, BACK); }
 
   /* ================= GIAO DIỆN BONG BÓNG ================= */
   var box, ava, face, txt, cta, later, gear, mute, vbtn, panel, timer, hideT, lastQuick = 0;
@@ -217,7 +261,7 @@
       else if (/Huy hiệu mới/.test(m)) praise('Huy hiệu mới kìa, khoe ngay!');
       else if (/Đã ký cam kết/.test(m)) praise('Ký cam kết rồi nha, giữ lời đó!');
       else if (/Đã gieo hạt|Mầm .*tưới|tưới cây xong|💧 Tưới/.test(m)) praise('Tưới cây Mầm xong rồi!');
-      else if (/đã tưới cây rồi/.test(m)) tease('Tưới hoài úng cây Mầm bây giờ! Hí hí, mai quay lại nha 💧');
+      else if (/đã tưới cây rồi/.test(m)) tease('Tưới hoài úng cây Mầm bây giờ! Mai quay lại nha 💧');
       else if (/^Chính xác/.test(m)) quick(true);
       else if (/Chưa đúng|chưa đúng/.test(m)) quick(false);
       else if (/Đánh dấu đủ|Ghi họ tên/.test(m)) tease('Ơ kìa, làm cho đủ rồi mới ký chứ! Lười ghê 😏');
