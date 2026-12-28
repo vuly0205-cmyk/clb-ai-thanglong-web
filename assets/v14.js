@@ -88,19 +88,26 @@
   }
   function lines(s, why) {
     var N = s.n, S = s.streak;
-    if (why === 'back') return [pick(['Ủa alo? ' + N + ' đi đâu nãy giờ vậy hả? 😒', 'Đi đâu mà lâu thế? Mầm đứng đợi mỏi cả lá luôn! 😾', 'Tưởng bỏ Mầm luôn rồi chứ! Hứ! 😤']), pick(['Hí hí, giỡn thôi! Quay lại là Mầm vui rồi. Làm 1 game nào! 🥰', 'Thôi tha đó. Biết đường quay lại là giỏi rồi! 💪']), '🎮 Vào sân chơi', '#tro-choi'];
-    if (why === 'idle') return [pick(['Ngồi nhìn màn hình hoài, định để Mầm học hộ hả? 🤨', 'Lướt lướt nãy giờ mà chưa học chữ nào nha! Mầm thấy hết đó 👀', 'Ê! Ngủ gật rồi hả? Dậy học nào! 😤']), pick(['Hí hí, Mầm biết ' + N + ' đang khởi động thôi. 1 game 3 phút là xong! ✨', 'Bắt đầu bằng việc nhỏ thôi, Mầm tin ' + N + ' làm được! 🌱']), '🎮 Chơi 1 game', '#tro-choi'];
+    if (why === 'back') return [pick(['Ủa alo? ' + N + ' đi đâu nãy giờ vậy hả? 😒', 'Đi đâu mà lâu thế? Mầm đứng đợi mỏi cả lá luôn! 😾', 'Tưởng bỏ Mầm luôn rồi chứ! Hứ! 😤']), pick(['Quay lại thì làm bài đi, đừng lướt nữa! 😤', 'Tha lần này. Vào làm 1 game cho Mầm xem nào 😏']), '🎮 Vào sân chơi', '#tro-choi'];
+    if (why === 'idle') return [pick(['Ngồi nhìn màn hình hoài, định để Mầm học hộ hả? 🤨', 'Lướt lướt nãy giờ mà chưa học chữ nào nha! Mầm thấy hết đó 👀', 'Ê! Ngủ gật rồi hả? Dậy học nào! 😤']), pick(['3 phút thôi, làm 1 game rồi lướt tiếp! Đừng để Mầm nhắc lần nữa 😤', 'Đứng dậy học! Mầm đếm tới 3 đó: 1… 2… 😠']), '🎮 Chơi 1 game', '#tro-choi'];
     if (s.hour >= 23 || s.hour < 5) return [pick(['Giờ này mà còn thức hả?! Đi ngủ ngay cho Mầm! 😠', 'Khuya lắc khuya lơ rồi! Ai cho thức giờ này? 🌙😤']), pick(['Học chăm vậy Mầm thương lắm, nhưng não cần ngủ mới nhớ bài. Mai gặp nha! 💤', 'Chuỗi lửa để Mầm canh cho. Ngủ ngon nha! 🥰']), '😴 Đi ngủ thôi', 'close'];
-    if (s.xp === 0 && !s.active) return [pick(['Ủa, bạn mới hả? Mầm đợi bạn lâu lắm rồi đó! 😤', 'Vào web mà chưa điểm danh, tính làm khách hả? 🤨']), pick(['Hí hí, chịu vào đây là giỏi lắm rồi! Điểm danh để nhận 5 XP đầu tiên nào 👋', 'Chào mừng nha! Bấm điểm danh là bắt đầu hành trình cùng Mầm 🌱']), '👋 Điểm danh', 'checkin'];
-    if (!s.active && S > 0) return [pick(['Chuỗi ' + S + ' ngày sắp tắt rồi kìa! Định để Mầm khóc thật hả? 😭', 'Hôm nay chưa học gì mà dám ngồi đây à? Lửa ' + S + ' ngày đang run cầm cập kìa! 🥶', 'Mầm đếm rồi: ' + S + ' ngày liền đó. Bỏ hôm nay là về 0 nha! 😤']), pick(['Nhưng Mầm biết ' + N + ' lì hơn thế! Điểm danh 1 cái là cứu được lửa 💪', 'Giữ ' + S + ' ngày được thì ngày ' + (S + 1) + ' dễ ợt. Làm thôi! 🔥']), '🔥 Cứu chuỗi ngay', 'checkin'];
-    if (!s.active && s.lost > 0) return [pick(['Mấy hôm nay ' + N + ' trốn đâu vậy hả?! Mầm khô héo luôn rồi nè 🥀', 'Chuỗi ' + s.lost + ' ngày tắt ngúm rồi đó! Ai làm? Ai làm?! 😭']), pick(['Thôi, quay lại là quý rồi. Làm lại từ ngày 1, lần này lì hơn Mầm nha! 🌱', 'Ngã thì đứng dậy thôi. Mầm vẫn ở đây đợi ' + N + ' nè 🥰']), '🌱 Bắt đầu lại', 'checkin'];
-    if (!s.active) return [pick(['Hôm nay chưa điểm danh nha! Định lặn luôn hả? 🤨', 'Ơ, vào web mà không chào Mầm một tiếng à? Vô duyên ghê! 😒']), pick(['Hí hí, đùa đó. Bấm điểm danh đi, Mầm tặng 5 XP liền! 🎁', 'Một cái bấm thôi là lửa sáng. Mầm tin bạn! 🔥']), '👋 Điểm danh', 'checkin'];
-    if (!s.chest) return [pick(['Điểm danh rồi mà chưa làm nhiệm vụ, định “điểm danh cho có” hả? 🤨', 'Nhiệm vụ hôm nay vẫn nằm đó chờ kìa! Bỏ rơi nó à? 😾']), pick(['Làm xong nhiệm vụ là mở rương +50 XP đó! 🎁', 'Xong nhiệm vụ là Mầm khen cả ngày luôn! 🥰']), '🎯 Làm nhiệm vụ', '#tro-choi'];
-    return [pick(['Hôm nay xong hết rồi á? Ghê vậy trời! 🤩', 'Nhiệm vụ xong, rương mở, lửa sáng… hết chỗ chê luôn! 😳']), pick(['Nhưng mai mà không ghé là Mầm canh đó nha 👀 Hí hí!', 'Giỏi lắm! Giờ học thêm 1 từ tiếng Anh cho xịn nha 🔤']), '🔤 Mầm Anh ngữ', '#anh-ngu'];
+    if (s.xp === 0 && !s.active) return [pick(['Ủa, bạn mới hả? Mầm đợi bạn lâu lắm rồi đó! 😤', 'Vào web mà chưa điểm danh, tính làm khách hả? 🤨']), pick(['Điểm danh đi rồi học! Mầm không thích khách ngồi chơi đâu 😏', 'Bấm điểm danh, nhận 5 XP, rồi làm bài. Đơn giản vậy thôi 😎']), '👋 Điểm danh', 'checkin'];
+    if (!s.active && S > 0) return [pick(['Chuỗi ' + S + ' ngày sắp tắt rồi kìa! Định để Mầm khóc thật hả? 😭', 'Hôm nay chưa học gì mà dám ngồi đây à? Lửa ' + S + ' ngày đang run cầm cập kìa! 🥶', 'Mầm đếm rồi: ' + S + ' ngày liền đó. Bỏ hôm nay là về 0 nha! 😤']), pick(['Bấm điểm danh ngay! Mất chuỗi là tự chịu đó nha 😤', 'Còn ngồi đó? Cứu chuỗi đi chứ! 🔥']), '🔥 Cứu chuỗi ngay', 'checkin'];
+    if (!s.active && s.lost > 0) return [pick(['Mấy hôm nay ' + N + ' trốn đâu vậy hả?! Mầm khô héo luôn rồi nè 🥀', 'Chuỗi ' + s.lost + ' ngày tắt ngúm rồi đó! Ai làm? Ai làm?! 😭']), pick(['Làm lại từ ngày 1. Lần này mà bỏ nữa là Mầm giận thật đó! 😠', 'Bỏ học mấy ngày là quên hết đó. Vào học lại ngay! 📚']), '🌱 Bắt đầu lại', 'checkin'];
+    if (!s.active) return [pick(['Hôm nay chưa điểm danh nha! Định lặn luôn hả? 🤨', 'Ơ, vào web mà không chào Mầm một tiếng à? Vô duyên ghê! 😒']), pick(['Điểm danh đi! Có 1 cái bấm mà cũng lười 😏', 'Bấm điểm danh rồi làm nhiệm vụ. Đừng để Mầm phải nhắc! 😤']), '👋 Điểm danh', 'checkin'];
+    if (!s.chest) return [pick(['Điểm danh rồi mà chưa làm nhiệm vụ, định “điểm danh cho có” hả? 🤨', 'Nhiệm vụ hôm nay vẫn nằm đó chờ kìa! Bỏ rơi nó à? 😾']), pick(['Làm cho xong rồi hãy nghỉ! Rương +50 XP đang chờ đó 🎁', 'Nửa vời là Mầm không khen đâu nha 😤']), '🎯 Làm nhiệm vụ', '#tro-choi'];
+    return [pick(['Hôm nay xong hết rồi á? Ghê vậy trời! 🤩', 'Nhiệm vụ xong, rương mở, lửa sáng… hết chỗ chê luôn! 😳']), pick(['Mai mà không ghé là biết tay Mầm 👀', 'Được rồi đó. Còn sức thì học thêm 1 từ tiếng Anh, đừng có lười 🔤']), '🔤 Mầm Anh ngữ', '#anh-ngu'];
   }
   /* câu ngắn khi trả lời đúng/sai trong game, quiz, bài viết… */
-  var QUICK_OK = ['Chuẩn luôn! 🤩', 'Ê, giỏi vậy ai chịu nổi! 😳', 'Đúng rồi! Mầm nổ hoa luôn 🌸', 'Quá đỉnh! 🔥', 'Hứ, lại đúng nữa! Ghen tị ghê 😤💚', 'Ố là la, xuất sắc! 💯', 'Hí hí, đúng phóc! 🥰'];
-  var QUICK_BAD = ['Sai rồi kìa! Hí hí 😜', 'Ơ kìa, lơ đãng hả? 😾', 'Trật lất rồi! Đọc kĩ lại đi nha 🤨', 'Ui da, sai mất rồi! Không sao, làm lại! 💪', 'Haha, Mầm biết ngay mà! Thử lại nào 😏', 'Chưa đúng đâu nha! Nghĩ thêm chút xíu 🤔'];
+  /* Mầm lì KHÔNG thảo mai: đúng thì khen ngắn (có khi còn “cà khịa”), sai thì chê thẳng – sai liên tục thì chê gắt hơn. Không xúc phạm, không chê ngoại hình hay gia đình. */
+  var OK1 = ['Ờ, đúng. Bình thường thôi 😏', 'Đúng rồi đó. Đừng vội tự hào 😎', 'Được. Câu dễ mà 🙄', 'Đúng! Ăn may hay thật đó? 🤨', 'Ừm, tạm chấp nhận 😌'];
+  var OK3 = ['3 câu liền rồi đó! Ờ… cũng được 😳', 'Đúng liên tục luôn? Hứ, ghen tị ghê 😤', 'Khá đấy. Giữ phong độ coi nào! 🔥'];
+  var OK5 = ['5 câu liền! Thôi được, Mầm công nhận là giỏi 🏅', 'Chuỗi đúng dài ghê! Mầm hết chỗ chê luôn rồi đó 😤💚'];
+  var BACK = ['Ờ, giờ mới chịu đúng. Đáng lẽ phải vậy từ đầu chứ 😒', 'Cuối cùng cũng đúng! Mầm tưởng phải đợi tới Tết 🙄', 'Thấy chưa, tập trung là làm được. Lúc nãy lo chơi hả? 😏'];
+  var BAD1 = ['Sai! Đọc kĩ đề chưa vậy? 🤨', 'Trật lất! Đoán mò hả? 😾', 'Sai rồi. Mắt để đâu đó? 👀', 'Không đúng! Nghĩ kĩ rồi hãy bấm 😤', 'Haha, sai. Mầm biết ngay mà 😏'];
+  var BAD2 = ['Sai 2 câu liền rồi đó! Bấm cho có hả? 😠', 'Lại sai! Bạn đang học hay đang bấm cho vui vậy? 😤', 'Sai tiếp! Mầm bắt đầu lo cho bạn rồi đó 😾'];
+  var BAD3 = ['Sai liền 3 câu! Dừng lại, đọc lại bài đi rồi hãy chơi tiếp! 😡', 'Trời ơi, sai hoài vậy! Kiểu này ôn lại cẩm nang ngay cho Mầm! 📚😤', 'Đoán mò kiểu này là Mầm báo cô đó nha! Đọc kĩ từng chữ! 😠', 'Ối giời, toàn sai! Bấm chậm lại, nghĩ trước rồi mới bấm! 🛑'];
+  var okRun = 0, badRun = 0;
 
   /* ================= GIAO DIỆN BONG BÓNG ================= */
   var box, ava, face, txt, cta, later, gear, mute, vbtn, panel, timer, hideT, lastQuick = 0;
@@ -158,7 +165,7 @@
     var s = state(); var wow = pick(['Ơ… làm thật luôn hả? 😳', 'Khoan, ai cho giỏi vậy?! 😤', 'Hứ, giỏi vậy ai chịu nổi! 😤']);
     showRaw(wow, '😳'); box.classList.add('scold'); bounce('shake'); play('tsk', wow); clearTimeout(timer); clearTimeout(hideT);
     timer = setTimeout(function () {
-      var m = t + ' ' + pick(['Mầm tự hào về ' + s.n + ' lắm! 🥰', 'Cứ lì như vầy là Mầm ra hoa mất! 🌸', 'Hí hí, tuyệt vời! Mai tiếp tục nha 🔥']);
+      var m = t + ' ' + pick(['Ờ, được đó. Mai làm tiếp, đừng có bỏ 😏', 'Tạm hài lòng. Giữ phong độ nha! 😎', 'Giỏi. Nhưng đừng tưởng Mầm dễ khen đâu 😤']);
       txt.textContent = m; face.textContent = '🤩'; box.classList.remove('scold'); box.classList.add('praise'); bounce('hop'); play('yay', m);
       hideT = setTimeout(hide, 5500);
     }, 1900);
@@ -166,10 +173,16 @@
   function tease(t, f) { if (lv() === 0) return; if (!box) build(); showRaw(t, f || '😏'); box.classList.add('scold'); bounce('shake'); play('laugh', t); clearTimeout(timer); clearTimeout(hideT); hideT = setTimeout(hide, 5000); }
   /* phản ứng nhanh khi đúng/sai: không chặn màn hình, chỉ nói + đổi chữ trong khung cổ vũ có sẵn */
   function quick(ok, el) {
-    if (lv() === 0) return; var now = Date.now(); if (now - lastQuick < 1200) return; lastQuick = now;
-    var m = pick(ok ? QUICK_OK : QUICK_BAD);
-    if (el) { var b = el.querySelector('b'); var s = el.querySelector('span'); if (b) b.textContent = m; if (s) s.textContent = ok ? '🌱' : '😜'; el.dataset.ml = '1'; }
-    if (/hí hí|haha/i.test(m)) play('laugh', m, ok ? null : 'scold'); else play(ok ? 'praise' : 'tsk', m, ok ? null : 'scold');
+    if (lv() === 0) return;
+    var prevBad = badRun; if (ok) { okRun++; badRun = 0; } else { badRun++; okRun = 0; }
+    var now = Date.now(); var hot = (!ok && badRun >= 2) || (ok && (prevBad >= 2 || okRun === 3 || okRun === 5 || okRun === 10));
+    if (now - lastQuick < 1200 && !hot) return; lastQuick = now;
+    var m;
+    if (ok) m = prevBad >= 2 ? pick(BACK) : okRun >= 5 && (okRun === 5 || okRun % 5 === 0) ? pick(OK5) : okRun === 3 ? pick(OK3) : pick(OK1);
+    else m = badRun >= 3 ? pick(BAD3) : badRun === 2 ? pick(BAD2) : pick(BAD1);
+    if (el) { var b = el.querySelector('b'); var s = el.querySelector('span'); if (b) b.textContent = m; if (s) s.textContent = ok ? (okRun >= 3 ? '😳' : '😏') : (badRun >= 3 ? '😡' : '😤'); el.dataset.ml = '1'; el.classList.toggle('ml-angry', !ok && badRun >= 3); }
+    if (!ok && badRun >= 3) { if (!box) build(); showRaw(m, '😡'); box.classList.add('scold'); bounce('shake'); clearTimeout(timer); clearTimeout(hideT); hideT = setTimeout(hide, 4500); }
+    if (/haha/i.test(m)) play('laugh', m, 'scold'); else play(ok ? (okRun >= 3 || prevBad >= 2 ? 'praise' : 'pop') : 'tsk', m, ok ? null : 'scold');
   }
   window.MamLi = { play: play, praise: praise, say: say, tease: tease, quick: quick, speak: speak, sfx: sfxRun, level: lv };
 
@@ -240,7 +253,8 @@
     '.arcade-section .player-card{border-radius:26px!important}.arcade-section .pc-missions li{font-size:15px!important;padding:10px 12px!important;border-radius:12px!important}',
     '.arcade-section .game-panel{border-radius:26px!important}.arcade-section .g-shell{font-size:16.5px}',
     '.arcade-section .mc-opt,.arcade-section .gs-opts button{font-size:16px!important;padding:12px 14px!important;border-radius:14px!important}',
-    '.mam-cheer b{font-size:16px!important}'
+    '.mam-cheer b{font-size:16px!important}',
+    '.mam-cheer.ml-angry{animation:mlShake .5s 2}.mam-cheer.ml-angry b{color:#d93a54!important}'
   ].join('\n');
   var KICK = { '01 / VỀ CHÚNG MÌNH': 'VỀ CLB', '02 / HỌC LIỆU CỦA CLB': 'KHU 1 · HIỂU', '20 CÂU LỆNH MẪU': 'KHU 1 · HIỂU · 20 CÂU LỆNH MẪU', 'GÓC TUYÊN TRUYỀN': 'KHU 1 · HIỂU · INFOGRAPHIC', '04 / SÂN CHƠI AI': 'KHU 2 · LUYỆN', '05 / THỬ THÁCH TỰ HỌC': 'KHU 2 · LUYỆN', 'KHO TÀI LIỆU': 'KHU 3 · TRA CỨU', 'BÀI VIẾT & HOẠT ĐỘNG': 'KHU 3 · TRA CỨU · BÀI VIẾT', '🔥 CHUỖI LỬA & THÚ CƯNG': 'KHU 4 · KIỂM TRA · CHUỖI LỬA', '06 / KẾT NỐI CÙNG CLB': 'KẾT NỐI CÙNG CLB' };
   function tidy() { document.querySelectorAll('.section-kicker').forEach(function (k) { var t = k.textContent.trim(); if (KICK[t]) k.textContent = KICK[t]; }); }
