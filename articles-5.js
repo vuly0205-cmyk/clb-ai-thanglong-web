@@ -34,6 +34,66 @@ window.CLB_ARTICLES=(window.CLB_ARTICLES||[]).concat([
   }
  },
  {
+  "title": "Kể chuyện thành phố bằng AI trong giờ Văn: tự nghĩ trước, khai báo rõ 🎬",
+  "summary": "Học sinh lớp 12 ở TP.HCM làm video bằng AI trong tiết Ngữ văn, nhưng phải tự lên ý tưởng trước và khai báo rõ phần nào AI hỗ trợ.",
+  "body": "Một tiết Ngữ văn mà cả lớp làm phim bằng AI, thuyết trình về đô thị rồi còn biểu diễn văn nghệ? Nghe như ngày hội, nhưng đó là một tiết học thật của học sinh lớp 12 ở TP.HCM vào sáng 2/12 vừa qua!\n\n**📌 Tiết học 90 phút, 4 góc nhìn về một thành phố**\nTại Trường THPT Lê Trọng Tấn, lớp 12A12 của thầy Trần Nhân Quý chia thành 4 nhóm, mỗi nhóm khám phá thành phố theo một chủ đề: ký ức xưa, tuổi trẻ hôm nay, tình người và tương lai. Tiết học diễn ra như một cuộc thi 3 chặng: làm video bằng AI dưới 3 phút, trình bày bài nói dưới 5 phút kèm sáng kiến cho đô thị, và một tiết mục nghệ thuật.\n\n**📌 Quy trình 4 bước: người nghĩ trước, AI đi sau**\nMột nhóm lần đầu dùng AI dựng phim về thành phố ngày xưa đã làm theo thứ tự: tự lên ý tưởng → tham khảo gợi ý của AI để hoàn thiện → nhờ AI rà lỗi → hỏi thầy cô để chỉnh sửa. Một nhóm khác dùng AI để minh họa ý tưởng biến nước ngập thành điện năng. Các bạn chia sẻ: nếu giao hết cho máy, não sẽ “lười” và mất sáng tạo, nên người học phải làm chủ AI.\n\n**📌 Khai báo minh bạch là một tiêu chí chấm điểm**\nThầy Quý dùng biểu mẫu và bảng theo dõi tiến độ từng nhóm. Học sinh phải giải trình rõ phần nào do mình làm, phần nào có AI can thiệp – và đây là căn cứ quan trọng khi chấm. Theo thầy, AI giúp làm điều mà cách học cũ khó làm, như trực quan hóa ký ức lịch sử, nhưng cốt lõi vẫn là cách định hướng.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: viết ra ý tưởng, dàn ý của nhóm trước khi mở AI.\n• Dùng AI thì khai báo: ghi một bảng nhỏ “phần mình làm / phần AI hỗ trợ” nộp kèm sản phẩm.\n• Với nội dung lịch sử, địa danh: đối chiếu với sách giáo khoa hoặc tài liệu chính thống, vì AI có thể “bịa” chi tiết.\n• Nhờ AI rà lỗi chính tả, logic – nhưng quyết định cuối cùng là của bạn và thầy cô.\n\n🌱 Thử ngay: chọn một di tích hoặc góc phố quê bạn, tự viết 5 câu giới thiệu, rồi hỏi Mầm: “Đoạn này còn thiếu ý gì? Đừng viết lại hộ mình nhé!”",
+  "category": "Góc kỹ năng",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-15",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/hoc-sinh-tphcm-dung-ai-ke-chuyen-sai-gon-trong-gio-ngu-van-100261202124715047.htm"
+   }
+  ],
+  "quiz": {
+   "q": "Trong tiết học, vì sao học sinh phải giải trình phần nào do mình làm, phần nào có AI?",
+   "options": [
+    "Vì AI bị cấm hoàn toàn trong giờ Ngữ văn",
+    "Vì làm minh bạch là một căn cứ quan trọng để chấm điểm",
+    "Vì AI tự làm hết video nên không cần học sinh"
+   ],
+   "ans": 1,
+   "explain": "Thầy Quý yêu cầu khai báo minh bạch phần do học sinh làm và phần AI can thiệp, và đây là căn cứ quan trọng khi chấm."
+  }
+ },
+ {
+  "title": "94% học sinh dùng AI để học: bài tập về nhà còn là của bạn? 📚",
+  "summary": "Khảo sát PISA cho thấy gần như học sinh nào cũng dùng AI để học. Làm sao để AI là gia sư, không phải “người làm hộ”?",
+  "body": "Theo khảo sát PISA mà Bộ GD&ĐT công bố tháng 9/2026, có tới 94% học sinh THCS tham gia cho biết đã dùng chatbot AI để học. Vậy “bài tập về nhà” còn là của ai: của bạn hay của AI? 🤔\n\n**📌 Con số đáng suy nghĩ**\nKhảo sát với khoảng 7.500 học sinh từ 194 trường THCS cho thấy: 86% dùng AI để tóm tắt văn bản, 88% dùng để soạn nháp bài viết. Thế nhưng chỉ khoảng 70% nói rằng mình từng được hướng dẫn cách đánh giá nội dung do AI tạo ra. Nghĩa là nhiều bạn dùng AI rất nhiều, nhưng chưa chắc đã biết khi nào AI đúng, khi nào AI sai.\n\n**📌 Phụ huynh lo, thầy cô cũng nhận ra**\nNhiều phụ huynh lo con “ôm máy” cả tối để lấy lời giải nhanh. Thầy cô dạy Văn cũng nhận ra những bài viết trau chuốt bất thường so với sức học của học sinh. Vì vậy, nhiều thầy cô chuyển sang kiểm tra bằng hỏi đáp trực tiếp, thuyết trình, tranh luận – chép đáp án từ AI sẽ khó “qua mặt”.\n\n**📌 Không cấm, nhưng phải dùng đúng**\nCác nhà giáo dục đều cho rằng cấm AI là không thực tế. Điều quan trọng là học cách đặt câu hỏi hay, kiểm chứng thông tin và chịu trách nhiệm với bài làm của mình. Hà Nội đã yêu cầu học sinh khai báo trung thực mục đích và phạm vi dùng AI trong bài làm. Từ năm học 2026–2027, học sinh phổ thông cả nước cũng được học về AI.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: làm bài trong 15 phút đầu, chỗ nào bí mới hỏi AI giải thích, không xin đáp án.\n• Sau khi hỏi, gập máy lại và tự viết lại lời giải bằng lời của mình.\n• Kiểm chứng: đối chiếu với sách giáo khoa hoặc hỏi thầy cô khi AI trả lời “nghe hay quá”.\n• Dùng AI thì khai báo: ghi rõ bạn đã nhờ AI làm phần nào.\n\n🌱 Thử ngay: tối nay chọn 1 bài tập khó, tự làm trước, rồi nhờ Mầm chỉ ra chỗ bạn còn vướng thay vì đưa lời giải!",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-17",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Tiền Phong",
+    "url": "https://tienphong.vn/con-om-may-tinh-ca-toi-phu-huynh-lo-qua-le-thuoc-ai-post1890191.tpo"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài viết, cách dùng AI nào giúp bài tập về nhà vẫn thật sự là của bạn?",
+   "options": [
+    "Chụp đề gửi AI rồi chép nguyên lời giải",
+    "Tự làm trước, chỗ bí mới nhờ AI giải thích và khai báo khi dùng",
+    "Không bao giờ dùng AI vì AI luôn sai"
+   ],
+   "ans": 1,
+   "explain": "Bài viết khuyên “Tự nghĩ trước – Hỏi AI sau”, nhờ AI giải thích chứ không xin đáp án, và khai báo trung thực khi dùng."
+  }
+ },
+ {
   "title": "Ảnh AI “tái hiện” lịch sử: sinh động nhưng phải soi kỹ 🖼️",
   "summary": "Thầy cô vùng cao Lai Châu dùng hình ảnh AI làm giờ Lịch sử sinh động hơn. Nhưng ảnh AI chỉ để minh họa – chi tiết nào cũng cần đối chiếu với tư liệu chính thống.",
   "body": "Một bức ảnh vua quan thời xưa, một đoạn video trận đánh dựng bằng AI… nhìn rất “như thật”. Nhưng thật đến đâu mới là câu hỏi đáng giá!\n\n**📌 Giờ Lịch sử ở vùng cao có thêm “trợ giảng” AI**\nTheo Báo Giáo dục & Thời đại, một số thầy cô dạy Lịch sử ở vùng cao Lai Châu đã dùng AI để tìm ý tưởng, tạo hình ảnh, video tái hiện bối cảnh, nhân vật, trang phục gắn với bài học. Học sinh chú ý hơn, nhiều bạn ít phát biểu cũng mạnh dạn trao đổi khi thầy cô đặt câu hỏi từ hình ảnh.\n\n**📌 Mục tiêu bài học đi trước, AI đi sau**\nĐiều chúng mình thấy hay nhất: thầy cô xác định mục tiêu tiết học trước, rồi mới xem AI giúp được phần nào. AI chỉ là công cụ hỗ trợ, người dạy vẫn làm chủ bài giảng, và không lạm dụng công nghệ.\n\n**📌 Ảnh AI chỉ để minh họa, không phải tư liệu gốc**\nThầy cô nhấn mạnh phải kiểm tra kỹ nhân vật, sự kiện, thời gian, địa điểm. Nội dung do AI tạo ra không thay thế sách giáo khoa hay tư liệu lịch sử chính thống. AI có thể vẽ nhầm trang phục, kiến trúc hay vũ khí của thời khác mà nhìn vẫn rất thuyết phục.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: đọc kỹ bài trong sách, ghi ra 3 chi tiết quan trọng (thời gian, địa điểm, nhân vật) trước khi nhờ AI minh họa.\n• Soi ảnh AI như một nhà sử học: đối chiếu trang phục, công trình, đồ vật với sách giáo khoa hoặc tư liệu bảo tàng.\n• Dùng AI thì khai báo: ghi rõ “Ảnh minh họa do AI tạo” khi đưa vào bài thuyết trình hay sản phẩm học tập.\n• Thấy chỗ nghi ngờ? Hỏi thầy cô hoặc hỏi Mầm để được gợi ý cách tìm nguồn chính thống.\n\n🌱 Thử ngay: chọn một sự kiện trong bài Lịch sử tuần này, nhờ AI vẽ minh họa, rồi tìm ra ít nhất 1 chi tiết cần sửa so với sách giáo khoa!",
@@ -245,66 +305,6 @@ window.CLB_ARTICLES=(window.CLB_ARTICLES||[]).concat([
    ],
    "ans": 1,
    "explain": "Bài viết nêu rõ chương trình nhằm hình thành thói quen đúng, không nhằm dạy thành thạo công cụ AI."
-  }
- },
- {
-  "title": "Để AI đọc hộ, não mình “lười” đi: cái giá của học thay 🧠",
-  "summary": "Nhờ AI tóm tắt mọi thứ có thể khiến kỹ năng tư duy yếu đi. Cùng tìm hiểu “ủy thác nhận thức” và cách dùng AI mà vẫn học thật.",
-  "body": "Bạn có hay nhờ AI tóm tắt cả chương sách cho nhanh? Tiện thật, nhưng các nhà giáo dục đang cảnh báo một “cái giá” ít ai để ý: bộ não của chúng mình có thể lười dần đi.\n\n**📌 “Ủy thác nhận thức” là gì?**\nĐó là khi ta giao luôn việc suy nghĩ cho công cụ: đọc hộ, tóm tắt hộ, viết hộ. Theo một khảo sát ở Đức, 91% thanh thiếu niên 12–19 tuổi dùng ít nhất một ứng dụng AI, và 74% dùng AI cho bài tập, việc học.\n\n**📌 Số liệu nói gì?**\nTheo kết quả PISA mới nhất của OECD, học sinh dùng chatbot AI có điểm khoa học trung bình thấp hơn bạn không dùng, kể cả khi chỉ nhờ AI tóm tắt bài đọc hay tìm hiểu sơ bộ chủ đề mới. Viện Brookings (Mỹ) còn lo học sinh có thể yếu đi những kỹ năng nền tảng như tư duy phản biện, trí nhớ và sự kiên trì.\n\n**📌 Như xem người khác tập thể dục**\nÔng Andreas Schleicher (OECD) ví von: học mà đầu óc không chủ động làm việc thì giống như muốn khỏe lên chỉ bằng cách ngồi xem người khác chơi thể thao. Một cô giáo dạy tiếng Đức cũng kể học sinh đọc ít hẳn, có em được gọi phát biểu thì đọc lại câu AI soạn sẵn.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: đọc trọn bài, tự gạch ý chính, rồi mới nhờ AI so sánh với bản tóm tắt của bạn.\n• Khi AI trả lời, hãy hỏi lại “Vì sao?”, “Nguồn nào?” và tự chấm xem câu trả lời đúng đến đâu.\n• Nhớ rằng phòng thi không có AI: bài tập là lúc luyện “cơ bắp” tư duy.\n• Dùng AI thì khai báo: ghi rõ phần nào có AI hỗ trợ khi nộp bài.\n\n🌱 Thử ngay: đọc một bài Lịch sử trong 10 phút, tự viết 3 ý chính, rồi nhờ Mầm nhận xét xem bạn còn sót ý nào nhé!",
-  "category": "Góc kiến thức",
-  "author": "CLB AI Trường T",
-  "date": "2026-12-21",
-  "cover": "",
-  "images": [],
-  "video": "",
-  "published": true,
-  "pinned": false,
-  "auto": true,
-  "sources": [
-   {
-    "name": "Báo Đại biểu Nhân dân",
-    "url": "https://daibieunhandan.vn/cai-gia-cua-viec-de-ai-hoc-thay-10444004.html"
-   }
-  ],
-  "quiz": {
-   "q": "Theo bài, cách nào giúp bạn dùng AI mà vẫn “học thật”?",
-   "options": [
-    "Nhờ AI tóm tắt mọi bài để khỏi phải đọc",
-    "Tự đọc, tự ghi ý chính trước rồi mới nhờ AI so sánh",
-    "Chép lại câu trả lời AI để phát biểu trên lớp"
-   ],
-   "ans": 1,
-   "explain": "Phương châm “Tự nghĩ trước – Hỏi AI sau” giữ cho não chủ động làm việc, AI chỉ là người kiểm tra lại."
-  }
- },
- {
-  "title": "Đáp số đúng chưa đủ: bạn có giải thích được “vì sao” không? 🤔",
-  "summary": "Thầy cô không cấm AI, nhưng muốn học sinh giải thích được từng bước. Cùng tập trả lời câu hỏi “Vì sao em chọn cách này?” nhé!",
-  "body": "Bài làm trình bày đẹp, đáp số đúng, nhưng khi thầy cô hỏi “Vì sao em chọn cách này?” thì… im lặng. Đó chính là dấu hiệu nhiều thầy cô đang để ý trong thời AI đấy!\n\n**📌 Đáp số đúng chưa chắc là đã hiểu**\nTheo Báo Giáo dục & Thời đại, ở một trường THPT tại Hưng Yên, thầy dạy Vật lí không chỉ hỏi đáp số. Với bài về định luật bảo toàn cơ năng, học sinh phải giải thích vì sao chọn công thức, chọn định luật đó. Thầy còn kiểm tra bằng vấn đáp, thuyết trình, làm nhóm và hỏi sâu vào một bước suy luận.\n\n**📌 AI không bị cấm, mà được dùng đúng chỗ**\nThầy cô không cấm AI. Học sinh được nhờ AI gợi ý bước đầu, chỉ ra chỗ sai trong lời giải hoặc cho bài tương tự để luyện thêm. Điều kiện đi kèm: nêu rõ đã dùng AI ở khâu nào và kết quả ra sao.\n\n**📌 Bạn học sinh làm thế nào?**\nMột bạn lớp 9 kể: tự làm bài trước, chỉ hỏi AI khi bí, rồi đối chiếu sách giáo khoa và tự trình bày lại. Một bạn lớp 12 thì đọc từng bước AI giải thích rồi tự làm lại, không chép. Bạn ấy từng gặp AI tính sai và đưa mốc lịch sử không khớp sách, nên luôn kiểm chứng.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: thử ít nhất một hướng giải của riêng bạn rồi mới mở AI.\n• Sau mỗi bài, tự hỏi “Vì sao mình làm bước này?” và nói thành lời trong 1 phút.\n• Xin AI gợi ý hoặc chỉ lỗi sai, đừng xin cả lời giải.\n• Thấy số liệu, mốc thời gian lạ thì mở sách giáo khoa đối chiếu.\n• Dùng AI thì khai báo: ghi chú đã nhờ AI ở bước nào.\n\n🌱 Thử ngay: chọn một bài bạn vừa làm, nhờ Mầm đóng vai thầy cô hỏi bạn 3 câu “Vì sao?” và xem mình trả lời trôi chảy được mấy câu nhé!",
-  "category": "Góc kỹ năng",
-  "author": "CLB AI Trường T",
-  "date": "2026-12-22",
-  "cover": "",
-  "images": [],
-  "video": "",
-  "published": true,
-  "pinned": false,
-  "auto": true,
-  "sources": [
-   {
-    "name": "Báo Giáo dục & Thời đại",
-    "url": "https://giaoducthoidai.vn/boi-duong-tu-duy-doc-lap-phat-trien-nang-luc-tu-chu-o-hoc-sinh-post798483.html"
-   }
-  ],
-  "quiz": {
-   "q": "Theo bài, thầy cô muốn học sinh dùng AI như thế nào?",
-   "options": [
-    "Chép lời giải của AI cho nhanh và đúng",
-    "Không được dùng AI trong bất kỳ trường hợp nào",
-    "Xin gợi ý, chỉ lỗi sai và nêu rõ đã dùng AI ở khâu nào"
-   ],
-   "ans": 2,
-   "explain": "Thầy cô không cấm AI mà hướng dẫn xin gợi ý, chỉ lỗi sai và khai báo rõ đã dùng AI ở bước nào."
   }
  }
 ]);

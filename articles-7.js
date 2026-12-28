@@ -1,5 +1,129 @@
 window.CLB_ARTICLES=(window.CLB_ARTICLES||[]).concat([
  {
+  "title": "Bảng điểm, danh sách lớp: đừng thả lên nhóm Zalo, Facebook 🗂️",
+  "summary": "TP.HCM yêu cầu trường học ngừng gửi dữ liệu học sinh vào nhóm đông người, khóa link Google Sheets công khai. Học sinh cũng cần biết giữ thông tin của mình và bạn bè.",
+  "body": "Bảng điểm cả lớp, ảnh căn cước, số điện thoại phụ huynh… đôi khi chỉ cách người lạ đúng một đường link. Ngày 22/12, Sở GD&ĐT TP.HCM đã ra công văn yêu cầu các trường siết chặt việc bảo vệ dữ liệu cá nhân của học sinh và phụ huynh. Chuyện này không chỉ của thầy cô đâu, chúng mình cũng cần biết!\n\n**📌 Thôi gửi danh sách vào nhóm đông người**\nCác trường được yêu cầu chấm dứt việc gửi danh sách, hồ sơ, biểu mẫu có số định danh, ảnh căn cước, số điện thoại, địa chỉ vào nhóm Zalo, Facebook đông thành viên, thiếu kiểm soát. Thông tin nên đi qua kênh chính thức hoặc gửi riêng cho đúng người liên quan.\n\n**📌 Google Forms, Google Sheets: đừng để “ai có link cũng xem được”**\nTệp chứa dữ liệu cá nhân không được đặt chế độ chia sẻ công khai qua liên kết. Thu thập xong thì thu hồi quyền truy cập, xóa hoặc chuyển dữ liệu về nơi an toàn. Bảng điểm có thông tin cá nhân, ảnh giấy tờ tùy thân cũng tuyệt đối không đăng lên mạng.\n\n**📌 Hỏi ý kiến trước khi công khai**\nTrường chỉ thu thập thông tin thật sự cần thiết và phải có sự đồng ý của người cung cấp. Với trẻ từ 7 tuổi trở lên, công khai chuyện đời tư cần cả em và người đại diện theo pháp luật đồng ý.\n\n**✅ Bạn có thể làm gì?**\n• Làm cán sự lớp, cần lập form khảo sát? Chỉ hỏi đúng điều cần, chia sẻ tệp cho đúng người, xong việc thì tắt quyền xem.\n• Trước khi đăng ảnh, tài liệu lên mạng, soi kỹ xem có lộ tên, điểm số, số điện thoại của bạn bè không.\n• Dùng mật khẩu mạnh, không dùng chung, bật xác thực hai yếu tố.\n• Tự nghĩ trước – Hỏi AI sau: tự liệt kê thông tin nào là “nhạy cảm” trước, rồi hỏi Mầm để đối chiếu. Khi nhờ AI, đừng dán danh sách thật của lớp vào khung chat nhé.\n• Dùng AI thì khai báo: nếu nhờ AI soạn nội quy chia sẻ tệp cho lớp, ghi rõ phần nào AI hỗ trợ.\n\n🌱 Thử ngay: Mở Google Drive của bạn, kiểm tra xem có tệp nào đang để “Bất kỳ ai có đường liên kết” mà chứa thông tin cá nhân không, rồi chuyển ngay về “Bị hạn chế”.",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-26",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Giáo dục Việt Nam",
+    "url": "https://giaoduc.net.vn/tphcm-so-gddt-yeu-cau-truong-hoc-khong-dang-bang-diem-co-thong-tin-hoc-sinh-len-internet-post264929.gd"
+   },
+   {
+    "name": "Tiền Phong",
+    "url": "https://tienphong.vn/tphcm-cam-gui-danh-sach-hoc-sinh-len-nhom-zalo-facebook-post1905704.tpo"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài, tệp Google Sheets chứa dữ liệu cá nhân nên được chia sẻ thế nào?",
+   "options": [
+    "Để chế độ “ai có link cũng xem được” cho tiện",
+    "Gửi link vào nhóm lớp đông thành viên",
+    "Chỉ chia sẻ cho đúng người, xong việc thì thu hồi quyền"
+   ],
+   "ans": 2,
+   "explain": "Công văn yêu cầu không để tệp công khai qua link, phân quyền chặt và thu hồi quyền truy cập sau khi tổng hợp xong."
+  }
+ },
+ {
+  "title": "AI làm gia sư hay làm hộ? Thí nghiệm cho thấy khác biệt lớn 🔬",
+  "summary": "OECD dẫn thử nghiệm: AI kiểu gia sư giúp tiến bộ vượt bậc, còn AI giải hộ khiến học sinh kém đi khi không có máy.",
+  "body": "Cùng một công cụ AI, có nhóm học sinh tiến bộ vượt bậc, có nhóm lại “tụt dốc” khi bị tắt máy. Khác nhau ở đâu? Ở **cách dùng**!\n\n**📌 Một thí nghiệm đáng suy ngẫm**\nBáo cáo Triển vọng Giáo dục số 2026 của OECD dẫn một thử nghiệm ở Thổ Nhĩ Kỳ:\n• Học sinh được dùng AI thông thường: kết quả bài làm tăng **48%**.\n• Học sinh dùng phiên bản AI được thiết kế như **gia sư**: kết quả tăng tới **127%**.\n• Nhưng khi không còn AI, nhóm từng dùng lại làm bài **kém hơn 17%** so với nhóm không dùng.\nNghĩa là: AI đưa đáp án giúp điểm đẹp lúc đầu, nhưng nếu nó nghĩ thay bạn thì năng lực tự học sẽ yếu dần.\n\n**📌 Gia sư khác “máy giải bài” thế nào?**\nMáy giải bài đưa ngay lời giải. Gia sư thì hỏi lại, gợi ý từng bước, bắt bạn tự làm phần khó. Cảm giác hơi “mệt não” hơn, nhưng chính lúc đó bạn mới thật sự học.\n\n**📌 Bài này có được dùng AI không?**\nMột trường đại học ở Úc chia bài kiểm tra thành 3 loại: **được phép dùng AI**, **không được dùng AI** và **bắt buộc dùng AI**. OECD cũng khuyên nhà trường kết hợp bài viết, thực hành, vấn đáp và kiểm tra có giám sát. Vì vậy, trước mỗi bài, bạn nên hỏi thầy cô xem bài đó thuộc loại nào.\n\n**✅ Bạn có thể làm gì?**\n1. **Tự nghĩ trước – Hỏi AI sau:** tự làm ít nhất một hướng giải rồi mới mở AI.\n2. Ra lệnh cho AI đóng vai gia sư: “Đừng cho mình đáp án, hãy hỏi mình từng bước”.\n3. Thỉnh thoảng tự làm lại bài **không có AI** để biết mình đã hiểu thật chưa.\n4. **Dùng AI thì khai báo:** ghi rõ phần nào có AI hỗ trợ.\n\n🌱 Thử ngay: chọn một bài tập khó tuần này, nhờ Mầm hướng dẫn kiểu gia sư – chỉ gợi ý, không giải hộ – rồi tự viết lời giải của bạn!",
+  "category": "Góc kiến thức",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-27",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Đại biểu Nhân dân",
+    "url": "https://daibieunhandan.vn/2026-mot-nam-giao-duc-the-gioi-chuyen-minh-cung-ai-10449271.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo thí nghiệm trong bài, điều gì xảy ra khi nhóm từng dùng AI không còn được dùng nữa?",
+   "options": [
+    "Họ làm bài tốt hơn nhóm chưa từng dùng AI",
+    "Họ làm bài kém hơn nhóm chưa từng dùng AI",
+    "Kết quả của họ không thay đổi gì"
+   ],
+   "ans": 1,
+   "explain": "Khi tắt AI, nhóm từng dùng làm bài kém hơn 17%, vì AI đã nghĩ thay thay vì giúp họ tự tư duy."
+  }
+ },
+ {
+  "title": "AI không thành môn mới mà sẽ “đi cùng” các môn học 📘",
+  "summary": "Dự thảo chỉnh sửa chương trình phổ thông không thêm môn AI riêng: kiến thức AI học qua Tin học và lồng ghép vào các môn, đề cao trung thực và kiểm chứng.",
+  "body": "Sắp tới, học sinh có phải học thêm một môn “Trí tuệ nhân tạo” với sách riêng, bài kiểm tra riêng không? Câu trả lời từ dự thảo chỉnh sửa chương trình phổ thông có thể khiến bạn bất ngờ đấy!\n\n**📌 Không thêm môn mới, AI “đi cùng” các môn**\nTheo Báo Giáo dục & Thời đại, dự thảo không biến AI thành một môn bắt buộc mới. Hiểu biết cơ bản về AI sẽ được xây dựng chủ yếu qua môn Tin học, rồi lồng ghép vào các môn khác. Ở THCS, Tin học dẫn dắt; lên THPT có thêm chuyên đề tự chọn cho bạn nào muốn học sâu.\n\n**📌 Môn nào cũng có thể “gặp” AI**\nKhoa học tự nhiên có thể dùng mô phỏng, phòng thí nghiệm ảo và kiểm chứng thông tin do AI tạo ra. Địa lí có thể dùng bản đồ số, ảnh vệ tinh. Điều quan trọng: AI phải phục vụ mục tiêu của từng môn, chứ không phải giờ học “bấm nút công cụ” cho vui.\n\n**📌 Trung thực là phần không thể thiếu**\nDự thảo nhấn mạnh: AI có thể sai, nên phải đối chiếu với nguồn tin cậy. Bạn cũng cần học về quyền riêng tư, bảo vệ dữ liệu, sở hữu trí tuệ và tránh dùng AI để gian lận hay lan truyền tin sai. AI là trợ thủ học tập, không làm thay việc suy nghĩ của bạn.\n\n**📌 Công bằng cho mọi học sinh**\nHọc sinh không bị bắt buộc phải có thiết bị riêng, trả tiền tài khoản hay dùng một nền tảng thương mại cụ thể. Thời lượng và nội dung chi tiết vẫn đang được Bộ GD&ĐT lấy ý kiến để hoàn thiện.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: với bài Sử, bài Địa, hãy tự lập dàn ý rồi mới nhờ AI góp ý.\n• Kiểm chứng mọi thông tin AI đưa ra bằng sách giáo khoa hoặc trang chính thống.\n• Dùng AI thì khai báo: ghi rõ phần nào có AI hỗ trợ khi nộp bài.\n• Không nhập thông tin cá nhân của mình hay bạn bè vào chatbot.\n\n🌱 Thử ngay: Chọn một môn bạn thích, nghĩ xem AI có thể giúp môn đó ở bước nào, rồi hỏi Mầm để cùng kiểm tra ý tưởng của bạn nhé!",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-27",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Báo Giáo dục & Thời đại",
+    "url": "https://giaoducthoidai.vn/chinh-sua-chuong-trinh-gdpt-cap-nhat-noi-dung-ai-khong-hinh-thanh-mon-hoc-moi-post803393.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo dự thảo, kiến thức AI ở trường phổ thông sẽ được học chủ yếu như thế nào?",
+   "options": [
+    "Học một môn AI bắt buộc mới, có sách và bài kiểm tra riêng",
+    "Chỉ học khi học sinh tự mua tài khoản AI trả phí",
+    "Chủ yếu qua môn Tin học và lồng ghép vào các môn khác"
+   ],
+   "ans": 2,
+   "explain": "Dự thảo không tạo môn mới; AI được học qua Tin học và lồng ghép vào các môn như Khoa học tự nhiên, Địa lí."
+  }
+ },
+ {
+  "title": "Gần 9.000 thí sinh bị soi gian lận AI: trung thực mới là “bùa” 🧾",
+  "summary": "Hàn Quốc rà soát hàng triệu thí sinh, dùng AI phát hiện bài làm bất thường. Bài học cho chúng mình: dùng AI để hiểu bài, không để làm hộ.",
+  "body": "Bạn có nghĩ bài làm “nhờ AI” sẽ chẳng ai phát hiện? Ở Hàn Quốc, gần 9.000 thí sinh vừa bị đưa vào diện rà soát vì nghi dùng AI gian lận – và chính AI lại được dùng để soi bài.\n\n**📌 Chuyện gì đang xảy ra?**\nTheo VOH (dẫn Xinhua), Bộ Việc làm và Lao động Hàn Quốc đã rà soát khoảng 2,84 triệu thí sinh các kỳ thi chứng chỉ quốc gia năm 2026. Có 8.901 người bị đưa vào diện kiểm tra, chủ yếu là thí sinh thi chứng chỉ kỹ thuật. Kết quả cuối cùng dự kiến công bố vào tháng 1/2027. Lưu ý: nằm trong danh sách rà soát chưa có nghĩa là đã gian lận.\n\n**📌 AI “soi” bài thi thế nào?**\nVới bài thi giấy, công cụ AI phân tích cấu trúc câu trả lời và mức độ lặp lại cách diễn đạt, rồi chuyên gia thẩm định lại. Với bài thi trên máy tính, người ta xem thời gian làm bài, tỉ lệ đúng và điểm tăng đột biến so với các lần thi trước. Nghĩa là văn phong “giống hệt máy” hay điểm nhảy vọt bất thường đều có thể bị chú ý.\n\n**📌 Cái giá rất đắt**\nAi bị kết luận vi phạm sẽ bị hủy toàn bộ kết quả thi và bị hạn chế quyền dự thi. Hàn Quốc cũng vừa sửa luật để cấm thí sinh gian lận nghiêm trọng thi đại học trong 10 năm.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: tự làm bài, rồi mới nhờ AI chỉ ra chỗ sai và giải thích.\n• Dùng AI thì khai báo: ghi rõ phần nào có AI hỗ trợ khi nộp bài tập.\n• Giữ “dấu vết” học tập: bản nháp, sơ đồ, lời giải tay giúp chứng minh bài là của bạn.\n• Phòng thi là nơi AI không đi cùng bạn – kiến thức thật mới mang vào được.\n\n🌱 Thử ngay: chọn 1 bài tập tuần này, tự giải xong rồi hỏi Mầm “Cách làm của mình có chỗ nào chưa chặt chẽ?” và ghi lại điều mới học được.",
+  "category": "Góc kiến thức",
+  "author": "CLB AI Trường T",
+  "date": "2026-12-28",
+  "cover": "",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "VOH",
+    "url": "https://voh.com.vn/the-gioi/han-quoc-dua-gan-9000-thi-sinh-vao-dien-kiem-tra-gian-lan-ai-688394.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài, cách dùng AI nào giúp bạn học thật mà vẫn trung thực?",
+   "options": [
+    "Nhờ AI viết sẵn bài rồi nộp như bài của mình",
+    "Tự làm trước, rồi nhờ AI chỉ chỗ sai và khai báo khi dùng",
+    "Chỉ dùng AI khi chắc chắn thầy cô không phát hiện"
+   ],
+   "ans": 1,
+   "explain": "Bài nhấn mạnh “Tự nghĩ trước – Hỏi AI sau” và “Dùng AI thì khai báo” để AI giúp bạn hiểu bài, không làm hộ."
+  }
+ },
+ {
   "title": "Thiệp Giáng sinh, lì xì online: quà thật hay mã độc? 🎁",
   "summary": "Cuối năm, kẻ gian giấu mã độc trong thiệp chúc mừng, thư mời có mã QR và tin “chia sẻ nhận quà”. Cùng học cách nhận diện và tự bảo vệ.",
   "body": "Cuối năm, điện thoại bạn có thể “nổ” tin nhắn: thiệp Giáng sinh, lời mời tất niên, lì xì online, vòng quay may mắn… Nghe vui, nhưng Công an TP. Đà Nẵng và Cục An ninh mạng vừa cảnh báo: nhiều món “quà” trong số đó thật ra là mã độc.\n\n**📌 Thiệp đẹp, tệp độc**\nKẻ gian dựng trang “tải thiệp chúc mừng” giả. Bạn tải về, mở ra là máy tính có thể bị cài phần mềm cho người lạ điều khiển từ xa. Hãy cảnh giác với tệp có đuôi lạ như .iso, .img, .js, .vbs, .lnk, .vhdx – một tấm thiệp thật không cần “chạy chương trình”.\n\n**📌 Lời mời kèm mã QR**\nMột kiểu khác là thư mời dự tiệc dạng PDF có mã QR. Quét mã sẽ dẫn tới trang đăng nhập giả, trông y như thật, thậm chí điền sẵn email của bạn để bạn yên tâm gõ mật khẩu.\n\n**📌 “Chia sẻ để nhận quà”**\nTin nhắn mạo danh siêu thị, thương hiệu báo bạn trúng thẻ quà, nhưng phải chia sẻ cho bạn bè qua Messenger mới được nhận. Thế là chính bạn vô tình giúp kẻ gian lan bẫy sang người khác.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – hỏi AI sau: dừng 10 giây, tự hỏi “Người gửi là ai? Mình có đang chờ món quà này không?” rồi mới nhờ Mầm hay AI khác phân tích giúp dấu hiệu lừa đảo.\n• Thiệp từ người quen nhưng nội dung chung chung? Gọi điện hoặc nhắn qua kênh khác để hỏi lại.\n• Không quét QR trong thư lạ để đăng nhập, không mở tệp lạ, không bấm “cho phép chạy”.\n• Không chuyển tiếp tin “chia sẻ nhận quà” – báo ngay với bố mẹ, thầy cô.\n• Dùng AI thì khai báo: nếu làm poster cảnh báo cho lớp có nhờ AI, hãy ghi rõ phần nào AI hỗ trợ.\n\n🌱 Thử ngay: mở hộp thư và tin nhắn của bạn, tìm 1 lời mời hoặc thiệp gần đây, rồi chỉ ra ít nhất 2 dấu hiệu cho thấy nó thật hay giả.",
