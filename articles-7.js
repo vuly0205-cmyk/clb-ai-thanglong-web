@@ -152,5 +152,35 @@ window.CLB_ARTICLES=(window.CLB_ARTICLES||[]).concat([
    "ans": 1,
    "explain": "Yêu cầu “chia sẻ để nhận quà” là chiêu khiến chính bạn lan bẫy lừa đảo sang người khác."
   }
+ },
+ {
+  "title": "Gần 1.000 học sinh mang ý tưởng AI đi thi: bắt đầu từ vấn đề thật 🚀",
+  "summary": "Cuộc thi Sáng kiến kinh doanh RMIT 2026 có 168 bài dự thi về AI. Các đội thắng giải đều xuất phát từ một vấn đề rất đời thường quanh mình.",
+  "body": "Một trường học an toàn hơn, một lựa chọn đại học đúng hơn, một chiếc tủ lạnh bớt lãng phí… Nghe như chuyện của người lớn, nhưng đó lại là ý tưởng AI của các bạn học sinh THPT đấy!\n\n**📌 Cuộc thi nói về “AI và nhân loại”**\nCuộc thi Sáng kiến kinh doanh RMIT 2026 (mùa thứ tư) do Đại học RMIT Việt Nam tổ chức, chủ đề “Trí tuệ nhân tạo và nhân loại: Kiến tạo tương lai”. Gần 1.000 học sinh THPT cả nước đăng ký, với 168 bài dự thi theo nhóm. Ở chung kết, mỗi đội có 10 phút trình bày và 10 phút trả lời câu hỏi của hội đồng.\n\n**📌 Ba ý tưởng thắng giải**\n• Giải nhất – CareX (Trường Vinschool Times City, Hà Nội): dùng AI giúp nhà trường sớm nhận ra tình huống có nguy cơ mất an toàn để kịp bảo vệ học sinh.\n• Giải nhì – Consight (Trường THPT chuyên Lý Tự Trọng, Cần Thơ): nền tảng “Đỗ Đúng” đánh giá hồ sơ học tập, gợi ý cách xếp nguyện vọng đại học.\n• Giải ba – FridgeMate (Trường Scotch AGS, TP.HCM): trợ lý bếp nghe lệnh bằng giọng nói, theo dõi hạn dùng thực phẩm và gợi ý món ăn truyền thống, kể cả công thức gia truyền.\n\n**📌 Điểm chung đáng học**\nGiám khảo đánh giá cao việc các đội coi AI là công cụ giải quyết vấn đề thực tế, chứ không phải “làm cho có AI”. Ý tưởng nào cũng bắt đầu từ con người: bạn học, người chọn trường, gian bếp gia đình.\n\n**✅ Bạn có thể làm gì?**\n1. Tự nghĩ trước – Hỏi AI sau: ghi ra 3 vấn đề nhỏ ở lớp, ở nhà mà bạn muốn giải quyết, rồi mới hỏi AI xem có thể giúp gì.\n2. Nhờ AI đóng vai “giám khảo khó tính” để hỏi vặn ý tưởng của bạn, giống phần 10 phút hỏi đáp.\n3. Dùng AI thì khai báo: khi làm dự án, ghi rõ phần nào AI hỗ trợ, phần nào nhóm tự làm.\n\n🌱 Thử ngay: hỏi Mầm “Giúp mình đặt 5 câu hỏi để kiểm tra xem ý tưởng của mình có giải quyết vấn đề thật không”.",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Thăng Long",
+  "date": "2026-12-30",
+  "cover": "assets/cover-20261230.svg",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/hoc-sinh-dung-ai-xay-dung-truong-hoc-an-toan-chon-nganh-dai-hoc-100261214154111709.htm"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài viết, điểm chung đáng học của các đội thắng giải là gì?",
+   "options": [
+    "Dùng thật nhiều công cụ AI khác nhau trong một sản phẩm",
+    "Coi AI là công cụ để giải quyết một vấn đề thực tế quanh mình",
+    "Để AI tự viết toàn bộ kế hoạch kinh doanh cho nhóm"
+   ],
+   "ans": 1,
+   "explain": "Giám khảo đánh giá cao việc các đội dùng AI như công cụ giải quyết vấn đề thật, xuất phát từ con người."
+  }
  }
 ]);
