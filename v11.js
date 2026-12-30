@@ -1,4 +1,4 @@
-/* CLB AI Trường T · v11 – thử thách: 7 ngày giấy khen, 10 ngày tuyên dương trước CLB, 15 ngày phần thưởng lớn */
+/* CLB AI Thăng Long · v11 – thử thách: 7 ngày giấy khen, 10 ngày tuyên dương trước CLB, 15 ngày phần thưởng lớn */
 (function () {
   'use strict';
   var GIFTS = [
@@ -28,7 +28,7 @@
   // ruy băng tiêu đề
   c.fillStyle = '#ff6b9a'; c.beginPath(); c.moveTo(250, 92); c.lineTo(W - 250, 92); c.lineTo(W - 220, 140); c.lineTo(W - 250, 188); c.lineTo(250, 188); c.lineTo(220, 140); c.closePath(); c.fill();
   c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = `800 56px ${F}`; c.fillText(titleTxt, W / 2, 142);
-  c.fillStyle = '#5b3fd6'; c.font = `800 26px ${F}`; c.fillText(((DATA.profile && DATA.profile.club_name) || 'CLB AI TRƯỜNG T').toUpperCase() + ' · THỬ THÁCH 15 NGÀY', W / 2, 222);
+  c.fillStyle = '#5b3fd6'; c.font = `800 26px ${F}`; c.fillText(((DATA.profile && DATA.profile.club_name) || 'CLB AI THĂNG LONG').toUpperCase() + ' · THỬ THÁCH 15 NGÀY', W / 2, 222);
   // khung ảnh tròn
   const px = 270, py = 470, pr = 160;
   c.save(); c.beginPath(); c.arc(px, py, pr + 18, 0, 7); c.fillStyle = '#fff'; c.shadowColor = '#5b3fd655'; c.shadowBlur = 24; c.fill(); c.restore();
@@ -45,13 +45,13 @@
   c.strokeStyle = '#ffd45c'; c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); c.moveTo(tx - 230, 448); c.quadraticCurveTo(tx, 468, tx + 230, 448); c.stroke();
   c.fillStyle = '#4a4f73'; c.font = `600 27px ${F}`; c.fillText(`đã kiên trì ${dayN} ngày tự học thông minh`, tx, 505); c.fillText(GG.cert_title === 'GIẤY KHEN' ? 'xứng đáng được khen tặng danh hiệu' : 'và chính thức trở thành', tx, 545);
   c.fillStyle = '#12a884'; let bfs = 52; c.font = `800 ${bfs}px ${F}`; while (c.measureText(badgeTxt).width > 660 && bfs > 30) { bfs -= 2; c.font = `800 ${bfs}px ${F}`; } c.fillText(badgeTxt, tx, 615);
-  c.fillStyle = '#7b5cff'; c.font = `italic 700 25px ${F}`; c.fillText('“Tự nghĩ trước – Hỏi AI sau”', tx, 672);
+  c.fillStyle = '#7b5cff'; c.font = `italic 700 25px ${F}`; c.fillText('“Tự nghĩ trước, hỏi AI sau”', tx, 672);
   // con dấu tròn
   const sx = W - 170, sy = H - 165; c.save(); c.translate(sx, sy); c.rotate(-.18); c.beginPath(); c.arc(0, 0, 72, 0, 7); c.fillStyle = '#ffd45c'; c.fill(); c.lineWidth = 5; c.strokeStyle = '#e09b00'; c.setLineDash([6, 5]); c.beginPath(); c.arc(0, 0, 60, 0, 7); c.stroke(); c.setLineDash([]);
   c.fillStyle = '#7a4a00'; c.font = `800 22px ${F}`; c.fillText(dayN + ' NGÀY', 0, -14); c.font = `800 34px ${F}`; c.fillText('🌱✓', 0, 22); c.restore();
   // logo CLB + chân
   if (certLogo) { c.save(); c.beginPath(); c.arc(140, H - 150, 54, 0, 7); c.clip(); c.drawImage(certLogo, 86, H - 204, 108, 108); c.restore(); c.beginPath(); c.arc(140, H - 150, 54, 0, 7); c.lineWidth = 4; c.strokeStyle = '#9a7bff'; c.stroke(); }
-  c.fillStyle = '#6b6894'; c.font = `600 23px ${F}`; c.fillText(`${(DATA.profile && DATA.profile.school) || 'Trường T'} · ${new Date().toLocaleDateString('vi-VN')}`, W / 2, H - 92);
+  c.fillStyle = '#6b6894'; c.font = `600 23px ${F}`; c.fillText(`${(DATA.profile && DATA.profile.school) || 'Trường THCS&THPT Thăng Long'} · ${new Date().toLocaleDateString('vi-VN')}`, W / 2, H - 92);
 }
 
   function addCert(card, g) {
@@ -73,7 +73,7 @@
     var dates = get('cdates', {}); var when = Object.keys(dates).map(function (k) { return dates[k]; }).sort().pop() || todayVN();
     var pf = el('div', 'proof-card'); var nm = el('b', 'proof-name');
     pf.appendChild(el('span', 'proof-kicker', '📣 PHIẾU TUYÊN DƯƠNG')); pf.appendChild(nm); pf.appendChild(el('span', 'proof-line', 'đã kiên trì ' + g.at + ' ngày trong thử thách tự học cùng Mầm'));
-    pf.appendChild(el('small', 'proof-date', ((DATA.profile && DATA.profile.club_name) || 'CLB AI Trường T') + ' · đạt mốc ngày ' + when.split('-').reverse().join('/')));
+    pf.appendChild(el('small', 'proof-date', ((DATA.profile && DATA.profile.club_name) || 'CLB AI Thăng Long') + ' · đạt mốc ngày ' + when.split('-').reverse().join('/')));
     var paint = function () { put('certName', inp.value.trim()); nm.textContent = inp.value.trim() || '(ghi tên của bạn ở trên)'; };
     inp.addEventListener('input', paint); paint(); card.appendChild(pf);
     card.appendChild(el('small', 'hint', '📸 Chụp màn hình phiếu này gửi cô phụ trách CLB để được tuyên dương nhé!'));
