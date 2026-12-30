@@ -1,4 +1,4 @@
-# CLB AI Trường T – Tự học cùng AI
+# CLB AI Thăng Long – Tự học cùng AI
 
 Website: https://clbaithanglong.pages.dev
 
