@@ -229,7 +229,7 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
   function QUICK_ALL() { return [].concat(OK1, OK3, BAD1, BAD2, BAD3, BACK); }
 
   /* ================= GIAO DIỆN BONG BÓNG ================= */
-  var box, ava, face, txt, cta, later, gear, mute, vbtn, panel, timer, hideT, lastQuick = 0;
+  var box, ava, face, txt, cta, later, gear, mute, vbtn, panel, timer, hideT, lastQuick = 0, userOpen = false;
   function build() {
     box = document.createElement('div'); box.className = 'ml-box'; box.hidden = true; box.setAttribute('role', 'status'); box.setAttribute('aria-live', 'polite');
     box.innerHTML = '<div class="ml-ava"><span class="ml-leaf">🌱</span><span class="ml-face">😤</span></div><div class="ml-bub"><div class="ml-top"><b>Mầm lì</b><button type="button" class="ml-v" title="Đổi giọng">🎙️</button><button type="button" class="ml-mute" title="Âm thanh"></button><button type="button" class="ml-gear" title="Đổi mức lì"></button><button type="button" class="ml-x" aria-label="Đóng">×</button></div><p class="ml-txt"></p><div class="ml-act"><button type="button" class="ml-cta"></button><button type="button" class="ml-later">Để sau</button></div><div class="ml-panel" hidden></div></div>';
@@ -265,12 +265,12 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
   }
   function snooze(min) { sput('li_snooze', String(Date.now() + min * 60000)); }
   function snoozed() { return Number(sget('li_snooze') || 0) > Date.now(); }
-  function hide() { if (!box) return; box.classList.remove('in'); clearTimeout(timer); setTimeout(function () { if (!box.classList.contains('in')) box.hidden = true; }, 250); }
-  function showRaw(t, f) { if (!box) build(); panel.hidden = true; box.hidden = false; requestAnimationFrame(function () { box.classList.add('in'); }); txt.textContent = t; face.textContent = f; box.classList.remove('scold', 'praise'); box.querySelector('.ml-act').hidden = true; }
+  function hide() { userOpen = false; document.body.classList.remove('ml-open'); if (!box) return; box.classList.remove('in'); clearTimeout(timer); setTimeout(function () { if (!box.classList.contains('in')) box.hidden = true; }, 250); }
+  function showRaw(t, f) { if (!box) build(); document.body.classList.add('ml-open'); panel.hidden = true; box.hidden = false; requestAnimationFrame(function () { box.classList.add('in'); }); txt.textContent = t; face.textContent = f; box.classList.remove('scold', 'praise'); box.querySelector('.ml-act').hidden = true; }
   function bounce(cls) { ava.classList.remove('shake', 'hop'); void ava.offsetWidth; ava.classList.add(cls); }
   function focusing() { var b = document.querySelector('#uom-mam .x13-timer button'); return !!(b && /Tạm dừng/.test(b.textContent)); }
   function say(why) {
-    if (lv() === 0 || focusing()) return; if (!box) build(); if (document.body.classList.contains('v16-rec')) return;
+    if (!userOpen || (lv() === 0 && why !== 'tap') || focusing()) return; if (!box) build(); if (document.body.classList.contains('v16-rec')) return;
     var L = lines(state(), why);
     showRaw(L[0], pick(['😤', '😾', '🤨', '😒'])); box.classList.add('scold'); bounce('shake'); play('scold', L[0], 'scold');
     clearTimeout(timer); clearTimeout(hideT);
@@ -281,7 +281,7 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
     }, 3200);
   }
   function praise(t) {
-    if (lv() === 0) return; if (!box) build();
+    if (lv() === 0 || !userOpen) return; if (!box) build();
     var s = state(); var wow = pick(['Ơ… làm thật luôn hả? 😳', 'Khoan, ai cho giỏi vậy?! 😤', 'Hứ, giỏi vậy ai chịu nổi! 😤']);
     showRaw(wow, '😳'); box.classList.add('scold'); bounce('shake'); play('tsk', wow); clearTimeout(timer); clearTimeout(hideT);
     timer = setTimeout(function () {
@@ -290,7 +290,7 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
       hideT = setTimeout(hide, 5500);
     }, 1900);
   }
-  function tease(t, f) { if (lv() === 0) return; if (!box) build(); showRaw(t, f || '😏'); box.classList.add('scold'); bounce('shake'); play('laugh', t); clearTimeout(timer); clearTimeout(hideT); hideT = setTimeout(hide, 5000); }
+  function tease(t, f) { if (lv() === 0 || !userOpen) return; if (!box) build(); showRaw(t, f || '😏'); box.classList.add('scold'); bounce('shake'); play('laugh', t); clearTimeout(timer); clearTimeout(hideT); hideT = setTimeout(hide, 5000); }
   /* phản ứng nhanh khi đúng/sai: không chặn màn hình, chỉ nói + đổi chữ trong khung cổ vũ có sẵn */
   function quick(ok, el) {
     if (lv() === 0) return;
@@ -301,7 +301,7 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
     if (ok) m = prevBad >= 2 ? pickV(BACK) : okRun >= 5 && (okRun === 5 || okRun % 5 === 0) ? pickV(OK5) : okRun === 3 ? pickV(OK3) : pickV(OK1);
     else m = badRun >= 3 ? pickV(BAD3) : badRun === 2 ? pickV(BAD2) : pickV(BAD1);
     if (el) { var b = el.querySelector('b'); var s = el.querySelector('span'); if (b) b.textContent = m; if (s) s.textContent = ok ? (okRun >= 3 ? '😳' : '😏') : (badRun >= 3 ? '😡' : '😤'); el.dataset.ml = '1'; el.classList.toggle('ml-angry', !ok && badRun >= 3); }
-    if (!ok && badRun >= 3) { if (!box) build(); showRaw(m, '😡'); box.classList.add('scold'); bounce('shake'); clearTimeout(timer); clearTimeout(hideT); hideT = setTimeout(hide, 4500); }
+    if (!ok && badRun >= 3 && userOpen) { if (!box) build(); showRaw(m, '😡'); box.classList.add('scold'); bounce('shake'); clearTimeout(timer); clearTimeout(hideT); hideT = setTimeout(hide, 4500); }
     if (/haha/i.test(m)) play('laugh', m, 'scold'); else play(ok ? (okRun >= 3 || prevBad >= 2 ? 'praise' : 'pop') : 'tsk', m, ok ? null : 'scold');
   }
   window.MamLi = { play: play, praise: praise, say: say, tease: tease, quick: quick, speak: speak, sfx: sfxRun, level: lv };
@@ -398,7 +398,18 @@ window.__MAM_VIDX = {"ủa bạn mới hả mầm đợi bạn lâu lắm rồi 
     var lazy = function () { document.querySelectorAll('img:not([loading])').forEach(function (im) { var r = im.getBoundingClientRect(); if (r.top > innerHeight * 1.5 || r.width === 0) im.loading = 'lazy'; im.decoding = 'async'; }); };
     lazy(); document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a[href^="#"]')) setTimeout(lazy, 400); }, true);
   }
+
+  /* nút gọi Mầm lì: học sinh cần thì bấm, không cần thì Mầm im lặng */
+  function launcher() {
+    if (document.querySelector('.ml-launch')) return;
+    var st = document.createElement('style'); st.id = 'ml-launch-css'; st.textContent = '.ml-launch{position:fixed;right:24px;bottom:132px;z-index:159;width:54px;height:54px;border-radius:50%;border:0;cursor:pointer;background:radial-gradient(circle at 35% 30%,#d7ffe9,#5fd39f);box-shadow:0 6px 16px rgba(30,120,80,.35),inset 0 -5px 0 rgba(0,0,0,.08);display:grid;place-items:center;padding:0;transition:transform .2s}.ml-launch .ml-leaf{position:absolute;top:-15px;left:50%;transform:translateX(-50%);font-size:22px}.ml-launch .ml-face{font-size:26px;line-height:1}.ml-launch:hover,.ml-launch:focus-visible{transform:translateY(-3px)}body.ml-open .ml-launch{display:none}@media(max-width:600px){.ml-launch{right:14px;bottom:128px;width:46px;height:46px}.ml-launch .ml-face{font-size:22px}.ml-launch .ml-leaf{font-size:18px;top:-12px}}@media print{.ml-launch{display:none!important}}'; document.head.appendChild(st);
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'ml-launch'; b.title = 'Gọi Mầm lì'; b.setAttribute('aria-label', 'Gọi Mầm lì');
+    b.innerHTML = '<span class="ml-leaf" aria-hidden="true">🌱</span><span class="ml-face" aria-hidden="true">😤</span>';
+    b.addEventListener('click', function () { userOpen = true; say('tap'); });
+    document.body.appendChild(b);
+  }
   function start() {
+    launcher();
     if (!document.getElementById('v14-css')) { var st = document.createElement('style'); st.id = 'v14-css'; st.textContent = CSS; document.head.appendChild(st); }
     tidy(); var tn = 0, ti = setInterval(function () { tidy(); if (++tn > 6) clearInterval(ti); }, 3000); watch(); lite();
     var l = lv();
