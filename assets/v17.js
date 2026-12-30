@@ -1,4 +1,4 @@
-/* CLB AI Trường T · v17 – Photobooth CLB AI: chụp 4 tấm, khung ảnh chủ đề AI & CLB, Mầm lì hô tạo dáng, tải ảnh về máy (ảnh không tải lên web) */
+/* CLB AI Thăng Long · v17 – Photobooth CLB AI: chụp 4 tấm, khung ảnh chủ đề AI & CLB, Mầm lì hô tạo dáng, tải ảnh về máy (ảnh không tải lên web) */
 (function () {
   'use strict';
   function h(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; }
@@ -7,7 +7,7 @@
   function say(t, s) { var m = ML(); if (m) m.play(s || 'pop', t); }
 
   var FRAMES = [
-    { id: 'clb', t: '🌱 CLB AI Trường T', bg: ['#7b5cff', '#ff6b9a'], ink: '#fff', top: 'CLB AI TRƯỜNG T', bot: 'Tự nghĩ trước – Hỏi AI sau', st: ['🌱', '✨', '💡', '🤖'] },
+    { id: 'clb', t: '🌱 CLB AI Thăng Long', bg: ['#7b5cff', '#ff6b9a'], ink: '#fff', top: 'CLB AI THĂNG LONG', bot: 'Tự nghĩ trước, hỏi AI sau', st: ['🌱', '✨', '💡', '🤖'] },
     { id: 'robot', t: '🤖 Robot AI', bg: ['#0f2a5c', '#1fb3c9'], ink: '#bff6ff', top: 'I ❤ AI · HỌC THẬT', bot: 'Làm chủ AI – Làm chủ tri thức', st: ['🤖', '⚡', '💻', '🛰️'], circuit: true },
     { id: 'mamli', t: '😤 Mầm lì', bg: ['#1fb488', '#c8f7a0'], ink: '#0b3d2c', top: 'MẦM LÌ ĐANG CANH', bot: 'Không học là Mầm mắng đó nha!', st: ['🌱', '😤', '🔥', '📚'] },
     { id: 'prompt', t: '💬 Prompt xịn', bg: ['#ffb020', '#ffe38a'], ink: '#4a2a00', top: 'CÂU LỆNH XỊN', bot: '“Gợi ý bước tiếp, đừng giải hộ!”', st: ['💬', '🧠', '✍️', '⭐'], bubbles: true },
@@ -102,7 +102,7 @@
     var fy = H - foot + 52; x.fillStyle = F.ink; x.font = '800 30px "Be Vietnam Pro",system-ui,sans-serif'; x.fillText(F.bot, W / 2, fy);
     var d = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10).split('-').reverse().join('/');
     x.font = '700 26px "Be Vietnam Pro",system-ui,sans-serif'; x.fillText((st.cap ? st.cap + ' · ' : '') + '📸 ' + d, W / 2, fy + 46);
-    x.font = '700 20px system-ui'; x.globalAlpha = .8; x.fillText('Photobooth CLB AI Trường T', W / 2, H - 22); x.globalAlpha = 1;
+    x.font = '700 20px system-ui'; x.globalAlpha = .8; x.fillText('Photobooth CLB AI Thăng Long', W / 2, H - 22); x.globalAlpha = 1;
   }
   function save() {
     render(); var name = 'photobooth-clb-ai-' + Date.now() + '.png';
