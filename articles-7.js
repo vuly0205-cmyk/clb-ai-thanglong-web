@@ -251,5 +251,35 @@ window.CLB_ARTICLES=(window.CLB_ARTICLES||[]).concat([
    "ans": 0,
    "explain": "Tập huấn hướng dẫn viết câu lệnh để AI gợi ý từng bước, còn mình tự làm bài."
   }
+ },
+ {
+  "title": "Trường học dạy cách “soi” câu trả lời của AI 🏛️",
+  "summary": "Nhiều trường phổ thông gắn AI với học liệu chuẩn, bảo tàng ảo và dự án học tập, tập cho học sinh thói quen đối chiếu, kiểm chứng câu trả lời của AI.",
+  "body": "Nếu AI trả lời sai một câu hỏi Lịch sử, bạn có phát hiện ra không? Năm học này, nhiều trường phổ thông đang tập cho học sinh đúng kĩ năng ấy: dùng AI, nhưng luôn kiểm chứng.\n\n**📌 Từ thí điểm đến triển khai thật**\nTheo Tạp chí Khoa học và Công nghệ Việt Nam, TP. Hồ Chí Minh đã thí điểm giáo dục AI ở khoảng 170 trường phổ thông từ học kì II năm học 2025–2026 và triển khai đại trà từ năm học 2026–2027. Điểm chung của các mô hình: AI được dùng có kiểm soát, gắn với mục tiêu học tập, không để học sinh lệ thuộc.\n\n**📌 AI đi cùng “kho học liệu chuẩn”**\nThay vì tra cứu tràn lan, nhiều trường gắn công cụ AI với ngân hàng học liệu đã được chọn lọc. Ở Trường THCS Trần Văn Ơn (TP. Hồ Chí Minh), học sinh học Khoa học tự nhiên được hướng dẫn coi AI là công cụ tìm hiểu, không phải “máy giải hộ”. Kết quả AI đưa ra phải được đối chiếu với kiến thức nền và tài liệu tin cậy, rồi học sinh tự diễn đạt lại bằng cách hiểu của mình.\n\n**📌 Bảo tàng ảo và dự án học tập**\nTại Hà Nội, Trường THCS Trưng Vương làm mô hình bảo tàng ảo; Trường THCS Khương Thượng và Trường THCS Minh Châu tổ chức các dự án học tập. Học sinh tự khám phá, tự làm sản phẩm số, còn thầy cô dẫn dắt và kiểm chứng những chỗ AI có dấu hiệu sai lệch.\n\n**✅ Bạn có thể làm gì?**\n• Tự nghĩ trước – Hỏi AI sau: ghi ra câu trả lời của bạn trước khi hỏi AI.\n• Đối chiếu câu trả lời của AI với sách giáo khoa, tài liệu thầy cô giao hoặc trang chính thống.\n• Viết lại bằng lời của mình; chỗ nào không giải thích được là chỗ mình chưa hiểu.\n• Dùng AI thì khai báo: ghi rõ phần nào có AI hỗ trợ.\n• Không đưa họ tên, ảnh hay thông tin cá nhân của mình và bạn bè vào công cụ AI.\n\n🌱 Thử ngay: Hỏi Mầm một câu về sự kiện lịch sử bạn vừa học, rồi mở sách giáo khoa xem Mầm nói đúng được mấy ý nhé!",
+  "category": "Tin giáo dục",
+  "author": "CLB AI Thăng Long",
+  "date": "2027-01-01",
+  "cover": "assets/cover-20270101.svg",
+  "images": [],
+  "video": "",
+  "published": true,
+  "pinned": false,
+  "auto": true,
+  "sources": [
+   {
+    "name": "Tạp chí Khoa học và Công nghệ Việt Nam",
+    "url": "https://vjst.vn/trien-khai-ai-truong-hoc-tu-hoc-lieu-so-den-ren-tu-duy-kiem-chung-cho-hoc-sinh-104732.html"
+   }
+  ],
+  "quiz": {
+   "q": "Theo bài, ở các trường dùng AI có kiểm soát, học sinh làm gì với kết quả AI đưa ra?",
+   "options": [
+    "Chép ngay vào vở vì AI luôn trả lời đúng",
+    "Đối chiếu với tài liệu chuẩn rồi tự diễn đạt lại bằng lời của mình",
+    "Chỉ dùng AI khi thầy cô không có mặt trong lớp"
+   ],
+   "ans": 1,
+   "explain": "Bài nêu học sinh đối chiếu kết quả AI với kiến thức nền, tài liệu tin cậy rồi tự diễn đạt lại theo cách hiểu của mình."
+  }
  }
 ]);
